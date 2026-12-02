@@ -2,7 +2,7 @@
   "schema": 1,
   "recipe": "ea47ff4cde1da3af7e7d58af7827098d6e61c1238f763e9de58ae2df5c771ba5",
   "engine": "Argos Translate",
-  "sourceCommit": "783d1a071f7092f7a55c1c909b3f5f9a035eec96",
+  "sourceCommit": "ed86343f555cf797c71c96c57183a72af9e6d226",
   "documents": [
     {
       "path": "00 Fundamentos/01 Teoría elemental de conjuntos.md",
@@ -113,30 +113,6 @@
       "sourceHash": "800380f8d9bea71d27bc63fd0cc335d6283d7e5ae69f21d2e4e6f71df4bcd0da"
     },
     {
-      "path": "01 Matrices y sistemas/ejercicios/00 Índice de ejercicios.md",
-      "sourceHash": "7ebd98fa2df435cab34f5896e71d261c574861df2ac7cd1218212de98d246731"
-    },
-    {
-      "path": "01 Matrices y sistemas/ejercicios/01 Operaciones, potencias y transposición.md",
-      "sourceHash": "b9ff4feeaf6abfd784436fb420dfd0aea2f03a73703f80656f6f10f403b3dae7"
-    },
-    {
-      "path": "01 Matrices y sistemas/ejercicios/02 Escalonamiento y transformaciones elementales.md",
-      "sourceHash": "ac7d0800c4dcb272e8c8a4704e2ba073e3b2d6e50831b92a33558e0d01527f6b"
-    },
-    {
-      "path": "01 Matrices y sistemas/ejercicios/03 Invertibilidad y rango.md",
-      "sourceHash": "129c91b9cea883da91f068b60e11cc87d8dd3fbb118a53e4cc55c3680ad12f99"
-    },
-    {
-      "path": "01 Matrices y sistemas/ejercicios/04 Sistemas lineales.md",
-      "sourceHash": "b86e661d5abec101277108a353cca31d6b69f298630ece9172b8f89322f9f2b3"
-    },
-    {
-      "path": "01 Matrices y sistemas/ejercicios/05 Sistemas e invertibilidad — ejercicios 35–40.md",
-      "sourceHash": "25c24db0b76346ef3595f34041b7ea1db78aef39fd0cb9ec87468e262ce5d091"
-    },
-    {
       "path": "02 Determinantes/01 Definición y cálculo de determinantes.md",
       "sourceHash": "28e0a619d6d6b68f160da488c344dfec1f6d6ebf5b000e8bf46638cf95fe1f62"
     },
@@ -147,6 +123,10 @@
     {
       "path": "02 Determinantes/03 Interpretación geométrica del determinante.md",
       "sourceHash": "7292b14dced16199963bf6f486c0b539f758a959bc455b07d3dc8397af2fa080"
+    },
+    {
+      "path": "02 Determinantes/Resumen - Determinantes ALGA I.md",
+      "sourceHash": "2ad278744b9b4d74007f3e1656241c9cbd020b46b244d933ac598dfe03140a50"
     },
     {
       "path": "02 Determinantes/assets/01-sarrus.excalidraw.md",
@@ -178,7 +158,7 @@
     },
     {
       "path": "02 Determinantes/ejercicios/00 Índice de ejercicios.md",
-      "sourceHash": "c3a376364cba3bf3726e66aa85cda4b841f4e5b862345e436587c5ef812f36b1"
+      "sourceHash": "0292c3dabe9eff9050f6d273127f356ba4a8c7cfbdd9401e912f56b73dee3c62"
     },
     {
       "path": "02 Determinantes/ejercicios/01 Cálculo y propiedades — ejercicios 41–48.md",
@@ -194,35 +174,51 @@
     },
     {
       "path": "03 Espacios vectoriales/01 Espacios vectoriales y axiomas.md",
-      "sourceHash": "83b2b64b1f94aef4389692749bcfb5ae7f63245fb477db639863ad3734ff87fc"
+      "sourceHash": "ea7a966bcc2bae43978788d91c400f0368e769410b2b3d6f82e95d189466729f"
     },
     {
       "path": "03 Espacios vectoriales/02 Propiedades derivadas de los axiomas.md",
-      "sourceHash": "43cd881cf3cb440ec9a2e8f0e5dcac7d775a03ff241dbe2e2d5bce17236cee85"
+      "sourceHash": "65aefff83b9b53289e3abeeaba65b7773dd151e0d0a534357db296750e3b082b"
     },
     {
-      "path": "03 Espacios vectoriales/03 Subespacios y espacio generado.md",
-      "sourceHash": "13a491f21533d67fb37088e4b9e68c7fd9c456af3d9733a84fdd557110350951"
+      "path": "03 Espacios vectoriales/03 Subespacios vectoriales.md",
+      "sourceHash": "f14dc6b62782f4d0dab7093ab09b0e496f84cc3ad1491841e8e007e1222c6ecd"
     },
     {
-      "path": "03 Espacios vectoriales/04 Independencia, bases y coordenadas.md",
-      "sourceHash": "39789d03d9a2ada89708f18bc0509e4b95eb06c5aa8bd9c9b0c045d955e07332"
+      "path": "03 Espacios vectoriales/04 Combinaciones lineales y espacio generado.md",
+      "sourceHash": "5b8723f8a6fefca1b9d51490465cd7064c504e9640992bd8ab4acbddcbbed5d3"
     },
     {
-      "path": "03 Espacios vectoriales/05 Sumas y espacios asociados a una matriz.md",
-      "sourceHash": "02a2e154becbf9a64598f4b0a026c4bfab193dd2cdece9f6bb3192a83c0f589e"
+      "path": "03 Espacios vectoriales/05 Espacios asociados a una matriz.md",
+      "sourceHash": "f0b918b0bd9379b867e5618b6fdfd59d41c858438d12a9bcd48ac2e54ba6e379"
     },
     {
-      "path": "03 Espacios vectoriales/06 Cuatro subespacios fundamentales.md",
-      "sourceHash": "6fae30b38e4f215113b8e059bddcf4461cb3226651cb79003fdf26eeca3f4b67"
+      "path": "03 Espacios vectoriales/06 Independencia, bases y coordenadas.md",
+      "sourceHash": "179d9d6173f0db062b111bfea6e10934d4722ce3deba6cb27776eeddcf164b3e"
     },
     {
-      "path": "03 Espacios vectoriales/07 Matrices de rango uno.md",
+      "path": "03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz.md",
+      "sourceHash": "ac9c6e5982fc41fad4112d9ae4f2c6db62eb5e04a58526e765bacbd799a873ad"
+    },
+    {
+      "path": "03 Espacios vectoriales/08 Sumas de subespacios y suma directa.md",
+      "sourceHash": "c539728a04b33dc6eea90117a7906c85fc5e453f6a5bcf3680918055efa92f02"
+    },
+    {
+      "path": "03 Espacios vectoriales/09 Cuatro subespacios fundamentales.md",
+      "sourceHash": "09831e205f464476f19cd12f57a8f447b1a75bc2fe0105af6b5847b0c2917427"
+    },
+    {
+      "path": "03 Espacios vectoriales/10 Matrices de rango uno.md",
       "sourceHash": "a84854071e652fe974e45309f7b921912b298bd778b6d223cec7f8473bd1c8c7"
     },
     {
-      "path": "03 Espacios vectoriales/08 Grafos, redes y matrices de incidencia.md",
+      "path": "03 Espacios vectoriales/11 Grafos, redes y matrices de incidencia.md",
       "sourceHash": "ef21b4450b3910fbaa047b91c6818f478ca72a30810182670120690c8826eb2c"
+    },
+    {
+      "path": "03 Espacios vectoriales/Resumen - Espacios Vectoriales ALGA I.md",
+      "sourceHash": "ff16412e0ad3538b6ca41950e0aad184fd3a58cc9c0e30563be15a39c520e57d"
     },
     {
       "path": "03 Espacios vectoriales/assets/01-circunferencia-cierre.excalidraw.md",
@@ -245,6 +241,10 @@
       "sourceHash": "a777b3ce202d778e4fee9e50bff3d304ba074812d6814bc4756f39556ac22835"
     },
     {
+      "path": "03 Espacios vectoriales/assets/05-espacios-asociados-matriz.excalidraw.md",
+      "sourceHash": "78514183e645e42744b0280e72585707c208c38ae42edf8ee4c4ca6f25baf7cb"
+    },
+    {
       "path": "03 Espacios vectoriales/assets/05-sumas-e-intersecciones.excalidraw.md",
       "sourceHash": "a636fe8590c238bab0bc3e2ae42b1316a870e6fb897ad04f4aeaf713936276de"
     },
@@ -258,11 +258,11 @@
     },
     {
       "path": "03 Espacios vectoriales/ejercicios/01 Axiomas y subespacios — ejercicios 59–65.md",
-      "sourceHash": "1e8396e8b5364665164fd8c61576c31cb4a4c2a090ee5f16279e5404d69c7981"
+      "sourceHash": "11bf207cd9d168cad02c9ab5c694ac100cdc2304d8dd3ea5bea3341a75663d43"
     },
     {
       "path": "03 Espacios vectoriales/ejercicios/02 Combinaciones lineales y espacio generado — ejercicios 66–77.md",
-      "sourceHash": "2172080e3373bf5cc9bf2185052a0d742bd0b8e368754940d77cd7bdaf5c55fa"
+      "sourceHash": "380ab1d21c2d149c68c7233324eaa6f4a7f78403409574f23572848830131f47"
     },
     {
       "path": "03 Espacios vectoriales/ejercicios/03 Independencia, bases y coordenadas — ejercicios 78–88.md",
@@ -278,11 +278,11 @@
     },
     {
       "path": "04 Transformaciones lineales/02 Transformaciones, núcleo e imagen.md",
-      "sourceHash": "c0638ca2a66994139e267089825ec1248bbbacc135f8a167ee131a24eb99c943"
+      "sourceHash": "4f7a7af68d085c01387d0e68021060af2e9062200310c993b8e10dbb3a407487"
     },
     {
       "path": "04 Transformaciones lineales/03 Representación matricial e isomorfismos.md",
-      "sourceHash": "981b4858be7f92ac35dc237aebd3cb31ee3c7b97e2807e32a0484e2cad31e626"
+      "sourceHash": "9ad608b405bf55f8d04d3e9d7c16705c48efafb241b3462177191ac93eaa8bc2"
     },
     {
       "path": "04 Transformaciones lineales/04 Transformaciones geométricas y composición.md",
@@ -390,25 +390,25 @@
     },
     {
       "path": "assets/anki/ALGA — Tarjetas de ampliación.md",
-      "sourceHash": "519fec6d7e1705b037f2c807ba45af4f6da9949b9815d171d7448f2f68bb186a"
+      "sourceHash": "1ff21800e72c8d8e4a736ea68a9bbb4d5368ad9a8ccdd3804804e33578092752"
     },
     {
       "path": "index.md",
-      "sourceHash": "8f242d3ba77c1e276922eb47cfe51d90af79b09587dcd52d1fd014b3e3bf58ee"
+      "sourceHash": "8bdbc82434dee3d7a68b0f3555c168da5e1604c481c7b92eb9f5f7b11b05671e"
     }
   ],
   "stats": {
     "en": {
-      "translated": 1689,
-      "reused": 8903,
-      "invalidated": 1966,
-      "total": 10592
+      "translated": 1926,
+      "reused": 9429,
+      "invalidated": 0,
+      "total": 11355
     },
     "pt": {
-      "translated": 4,
-      "reused": 10588,
+      "translated": 1925,
+      "reused": 9430,
       "invalidated": 0,
-      "total": 10592
+      "total": 11355
     }
   }
 }
