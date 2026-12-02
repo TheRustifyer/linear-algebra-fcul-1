@@ -33,18 +33,27 @@ tags:
 
 # Espacios vectoriales y axiomas
 
-Al sumar los polinomios $1+x$ y $2-x$ obtenemos $3$; al multiplicar $1+x$ por $2$, obtenemos $2+2x$. Podemos hacer estas operaciones sin convertir los polinomios en flechas. Con las matrices ocurría algo parecido: sumábamos entradas y multiplicábamos por escalares, aunque el resultado siguiera siendo una matriz.
+Con los [[Matemáticas/Álgebra/Polinomios/Polinomio#Definición y elementos|polinomios]] $1+x$ y $2-x$ podemos hacer estas cuentas:
 
-La definición de [[Matemáticas/Álgebra lineal/Espacios vectoriales/01 Espacios vectoriales — definición y axiomas|espacio vectorial]] recoge las leyes que permiten operar así. Una vez demostrada una consecuencia de esas leyes, podremos utilizarla con polinomios, matrices o funciones sin repetir la prueba para cada clase de objetos.[^base]
+$$
+\begin{aligned}
+(1+x)+(2-x)&=3,\\
+2(1+x)&=2+2x.
+\end{aligned}
+$$
+
+Sumamos coeficientes del mismo grado y multiplicamos cada coeficiente por $2$. En las matrices, la [[Matemáticas/Álgebra lineal/Suma de matrices|suma]] y el [[Matemáticas/Álgebra lineal/Producto de matriz por escalar|producto por un escalar]] se calculan sobre las entradas. Con ambas clases de objetos podemos reagrupar sumas, sumar un elemento nulo o distribuir un escalar sobre una suma.
+
+Un [[Matemáticas/Álgebra lineal/Espacios vectoriales/01 Espacios vectoriales — definición y axiomas|espacio vectorial]] se define mediante esas operaciones y sus leyes. La palabra **vector** designará cualquier elemento del espacio: podrá ser una tupla, una matriz, un polinomio o una función.[^base]
 
 ## Conjunto, escalares y operaciones
 
 ### Cuerpo de escalares
 
 > [!definicion] Cuerpo de escalares
-> El **cuerpo de escalares** $K$ es el cuerpo del que se toman los números que multiplican a los vectores. En este curso será normalmente $\mathbb R$ o $\mathbb C$.
+> El **cuerpo de escalares** $K$ es el [[Matemáticas/Estructuras algebraicas/Cuerpos|cuerpo]] del que se toman los números que multiplican a los vectores. Trabajaremos con $K=\mathbb R$ o $K=\mathbb C$.
 
-En un [[Matemáticas/Estructuras algebraicas/Cuerpos|cuerpo]] cada escalar no nulo tiene inverso multiplicativo. Esa posibilidad de dividir será necesaria, por ejemplo, para deducir $v=0_V$ de $\lambda v=0_V$ cuando $\lambda\ne0_K$.
+Por ejemplo, al considerar matrices reales multiplicamos por números reales. Las sumas y los productos entre esos escalares se efectúan en $\mathbb R$. En un cuerpo, cada escalar distinto de cero tiene [[Matemáticas/Estructuras algebraicas/Operaciones algebraicas#Inverso|inverso multiplicativo]].
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -69,7 +78,7 @@ tags:
 > +:V\times V\longrightarrow V,\qquad (u,v)\longmapsto u+v.
 > $$
 
-La condición de [[Matemáticas/Estructuras algebraicas/Operaciones algebraicas#2. Cerradura y operaciones externas|cierre]] está incluida en el codominio: cada pareja de elementos de $V$ debe tener una suma única que pertenezca a $V$. Por ejemplo, sumar dos matrices $3\times3$ produce otra matriz $3\times3$.
+El [[Matemáticas/Estructuras algebraicas/Operaciones algebraicas#2. Cerradura y operaciones externas|cierre]] exige que el resultado pertenezca a $V$, además de estar definido para cada pareja. Si $V$ es el conjunto de matrices reales $3\times3$, sumar dos de ellas debe producir otra matriz real $3\times3$.
 
 Una [[Matemáticas/Estructuras algebraicas/Operaciones algebraicas#1. 🔗 Operaciones como funciones|operación binaria]] puede obedecer otras reglas. En $\mathbb R$, tanto $a\ast b=a+b+2ab$ como $a\ast b=5$ definen operaciones internas. Esto no las convierte en la suma habitual: para la operación constante ni siquiera existe un neutro, pues $a\ast e=5$ no puede ser igual a todo $a\in\mathbb R$.[^operaciones]
 
@@ -96,7 +105,7 @@ tags:
 > K\times V\longrightarrow V,\qquad (\lambda,v)\longmapsto\lambda v.
 > $$
 
-En $\mathbb R^2$, $3(1,2)=(3,6)$: el primer argumento es un real y el segundo, un vector. El producto debe estar definido para ==todos los escalares del cuerpo elegido==, incluidos el cero y los negativos cuando $K=\mathbb R$.
+En $\mathbb R^2$, el cálculo $3(1,2)=(3,6)$ recibe dos objetos distintos: el número $3$ y el par $(1,2)$. El resultado es otro par real. La operación debe admitir ==todos los escalares del cuerpo elegido==; para $K=\mathbb R$, también $0$ y los números negativos.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -117,7 +126,7 @@ tags:
 > [!definicion] Espacio vectorial sobre $K$
 > Un **espacio vectorial sobre $K$** es un conjunto no vacío $V$ con una suma interna y una multiplicación por escalares de $K$ que satisfacen los ocho axiomas siguientes. Sus elementos se llaman **vectores**; los elementos de $K$, **escalares**.[^base]
 
-Así, en el espacio $M_{3\times3}(\mathbb R)$ los vectores son matrices y los escalares son reales. En $\mathbb R[x]$, los vectores son polinomios. La [[Matemáticas/Álgebra lineal/Espacios vectoriales/01 Espacios vectoriales — definición y axiomas|definición abstracta]] se aplica a las operaciones que acabamos de especificar, no al conjunto aislado.
+En $M_{3\times3}(\mathbb R)$, por ejemplo, un vector es una matriz y un escalar es un número real. En $\mathbb R[x]$, los vectores son polinomios. Para decidir si un conjunto es un espacio vectorial, hay que conocer también qué suma y qué multiplicación por escalares se han definido en él.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -130,12 +139,12 @@ tags:
 > ¿Qué datos y condiciones definen un espacio vectorial sobre $K$?
 ===
 > [!important] Respuesta
-> Un conjunto no vacío $V$, una suma interna que lo hace grupo conmutativo y una acción $K\times V\to V$ que cumple las dos distributividades, la compatibilidad con el producto de escalares y $1_Kv=v$.
+> Un conjunto no vacío $V$ con suma $V\times V\to V$ y multiplicación $K\times V\to V$. La suma es conmutativa y asociativa, tiene neutro y opuestos; la multiplicación cumple las dos distributividades, $(\alpha\beta)v=\alpha(\beta v)$ y $1_Kv=v$.
 ```
 
 ## Los ocho axiomas
 
-En los enunciados, $u,v,w\in V$ y $\alpha,\beta\in K$ son arbitrarios. Conservamos las etiquetas A1–A4 y E1–E4. Las cuatro leyes aditivas hacen de $(V,+)$ un [[Matemáticas/Estructuras algebraicas/Operaciones algebraicas#4. Estructuras definidas por sus leyes|grupo conmutativo]].[^axiomas]
+Los axiomas se exigen para cualesquiera $u,v,w\in V$ y $\alpha,\beta\in K$. A1–A4 describen la suma; E1–E4 relacionan la multiplicación por escalares con la suma de vectores y las operaciones de $K$.[^axiomas]
 
 ### A1. Conmutatividad de la suma
 
@@ -144,7 +153,7 @@ En los enunciados, $u,v,w\in V$ y $\alpha,\beta\in K$ son arbitrarios. Conservam
 > \boxed{u+v=v+u}
 > $$
 
-Se pueden intercambiar los dos sumandos.
+La [[Matemáticas/Estructuras algebraicas/Operaciones algebraicas#Conmutatividad|conmutatividad]] permite cambiar el orden de los sumandos.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -167,7 +176,7 @@ tags:
 > \boxed{(u+v)+w=u+(v+w)}
 > $$
 
-Podemos reagrupar tres sumandos conservando su orden.
+En la [[Matemáticas/Estructuras algebraicas/Operaciones algebraicas#Asociatividad|asociatividad]] cambian los paréntesis, pero se conserva el orden de los tres sumandos.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -190,7 +199,7 @@ tags:
 > \boxed{\exists\,0_V\in V:\quad\forall u\in V,\quad u+0_V=0_V+u=u}
 > $$
 
-El neutro es un elemento de $V$. En $\mathbb R^2$ es $(0,0)$; en un espacio de funciones es la función nula.
+El [[Matemáticas/Estructuras algebraicas/Operaciones algebraicas#Elemento neutro|neutro]] debe pertenecer a $V$. En $\mathbb R^2$ es el par $(0,0)$; en un espacio de funciones es la función que vale cero en todos los puntos de su dominio. Escribimos $0_V$ para distinguirlo del escalar $0_K$.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -213,7 +222,11 @@ tags:
 > \boxed{\forall u\in V,\quad\exists\,(-u)\in V:\quad u+(-u)=(-u)+u=0_V}
 > $$
 
-Por ejemplo, el opuesto de $(2,-3)$ es $(-2,3)$. La unicidad del opuesto se demostrará a partir de estos axiomas.
+Por ejemplo, $(-2,3)$ es el [[Matemáticas/Estructuras algebraicas/Operaciones algebraicas#Inverso|opuesto aditivo]] de $(2,-3)$ porque
+
+$$
+(2,-3)+(-2,3)=(2-2,-3+3)=(0,0).
+$$
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -236,7 +249,7 @@ tags:
 > \boxed{(\alpha\beta)u=\alpha(\beta u)}
 > $$
 
-En $\alpha\beta$ se multiplican dos elementos de $K$; en $\beta u$ actúa un escalar sobre un vector.
+En $(\alpha\beta)u$ calculamos primero el producto de dos números de $K$. En $\alpha(\beta u)$ multiplicamos el vector por $\beta$ y después por $\alpha$. El axioma exige que ambos cálculos den el mismo vector.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -259,7 +272,7 @@ tags:
 > \boxed{\alpha(u+v)=\alpha u+\alpha v}
 > $$
 
-La suma entre paréntesis se efectúa en $V$.
+Aquí $u+v$ es una suma en $V$: se multiplica por $\alpha$ el vector obtenido al sumar $u$ y $v$.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -282,7 +295,7 @@ tags:
 > \boxed{(\alpha+\beta)u=\alpha u+\beta u}
 > $$
 
-Aquí se suman primero dos escalares en $K$.
+En este caso, $\alpha+\beta$ es una suma de números de $K$, mientras que $\alpha u+\beta u$ es una suma de vectores de $V$.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -305,7 +318,7 @@ tags:
 > \boxed{1_Ku=u}
 > $$
 
-La unidad multiplicativa del cuerpo debe dejar fijo a cada vector.
+En particular, para matrices reales se exige $1A=A$, y para polinomios, $1p=p$.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -368,7 +381,7 @@ tags:
 > [!definicion] Espacio coordenado $K^n$
 > Para $n\in\mathbb N$, $n\ge1$, el conjunto $K^n$ está formado por las $n$-tuplas con entradas en $K$, con suma y multiplicación por escalares componente a componente.
 
-Para $u=(u_1,\ldots,u_n)$ y $v=(v_1,\ldots,v_n)$,
+En los [[Matemáticas/Álgebra lineal/Espacios vectoriales/01 Espacios vectoriales — definición y axiomas#Ejemplos y contraejemplos|espacios coordenados]], las entradas pueden ser reales o complejas, según el cuerpo elegido. Para $u=(u_1,\ldots,u_n)$, $v=(v_1,\ldots,v_n)$ y $\lambda\in K$,
 
 $$
 u+v=(u_1+v_1,\ldots,u_n+v_n),
@@ -378,18 +391,36 @@ $$
 \lambda u=(\lambda u_1,\ldots,\lambda u_n).
 $$
 
-En $\mathbb R^2$, $(1,2)+(-3,4)=(-2,6)$ y $2(1,2)=(2,4)$. Cada axioma se comprueba fijando una componente arbitraria y aplicando la correspondiente ley del cuerpo.[^base]
+Por ejemplo, en $\mathbb R^2$,
+
+$$
+(1,2)+(-3,4)=(-2,6),\qquad 2(1,2)=(2,4).
+$$
+
+En cada posición se suman o multiplican elementos de $K$. Para comprobar los axiomas podemos usar las leyes de ese cuerpo, como en la [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/01 Matrices y sistemas/00 Prefacio|demostración por componentes]].[^base]
 
 #### Demostración de la asociatividad en $K^n$
 
 > [!demostracion] Demostración
-> Sean $u,v,w\in K^n$ y fijemos $i\in\{1,\ldots,n\}$ arbitrario. Por la suma por componentes y la asociatividad en $K$,
+> Sean $u,v,w\in K^n$. Ambas sumas, $(u+v)+w$ y $u+(v+w)$, pertenecen a $K^n$. Para una posición arbitraria $i\in\{1,\ldots,n\}$,
 >
 > $$
-> ((u+v)+w)_i=(u_i+v_i)+w_i=u_i+(v_i+w_i)=(u+(v+w))_i.
+> \begin{aligned}
+> ((u+v)+w)_i
+> &=(u_i+v_i)+w_i
+> &&\text{definición de la suma},\\
+> &=u_i+(v_i+w_i)
+> &&\text{asociatividad en }K,\\
+> &=(u+(v+w))_i
+> &&\text{definición de la suma}.
+> \end{aligned}
 > $$
 >
-> Ambos miembros pertenecen a $K^n$ y coinciden en todas las componentes; por tanto, $(u+v)+w=u+(v+w)$. $\blacksquare$
+> Como las componentes correspondientes coinciden para toda posición, el criterio de igualdad de tuplas da
+>
+> $$
+> \boxed{(u+v)+w=u+(v+w).}\qquad\blacksquare
+> $$
 
 El vector cero de este espacio es $(0_K,\ldots,0_K)$.
 
@@ -410,25 +441,32 @@ tags:
 ### Matrices de tamaño fijo
 
 > [!definicion] Espacio matricial
-> $M_{m\times n}(K)$ es el conjunto de matrices de tamaño $m\times n$ y entradas en $K$, con la suma y el producto por escalares habituales.
+> Para $m,n\in\mathbb N$, $m,n\ge1$, $M_{m\times n}(K)$ es el conjunto de [[Matemáticas/Álgebra lineal/Matrices#Entradas y tamaño|matrices de tamaño]] $m\times n$ y entradas en $K$, con la suma y el producto por escalares habituales.
 
 #### Ejemplo trabajado — sumar y escalar matrices
 
-Para estas [[Matemáticas/Álgebra lineal/Matrices|matrices]],
+> [!ejemplo] Dos matrices reales de orden tres
+> Sean las [[Matemáticas/Álgebra lineal/Matrices|matrices]]
+>
+> $$
+> A=\begin{pmatrix}1&0&2\\-1&3&1\\2&1&0\end{pmatrix},
+> $$
+>
+> $$
+> B=\begin{pmatrix}0&2&-1\\4&1&0\\-2&3&5\end{pmatrix}.
+> $$
 
-$$
-A=\begin{pmatrix}1&0&2\\-1&3&1\\2&1&0\end{pmatrix},
-\qquad B=\begin{pmatrix}0&2&-1\\4&1&0\\-2&3&5\end{pmatrix},
-$$
-
-se obtiene
+Al sumarlas y al multiplicar $A$ por $2$, obtenemos
 
 $$
 A+B=\begin{pmatrix}1&2&1\\3&4&1\\0&4&5\end{pmatrix},
-\qquad 2A=\begin{pmatrix}2&0&4\\-2&6&2\\4&2&0\end{pmatrix}.
 $$
 
-Los resultados conservan el tamaño. El neutro es la matriz nula y el opuesto es $-A$. Los axiomas se verifican entrada por entrada como en el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/01 Matrices y sistemas/02 Operaciones|cálculo matricial]].[^base]
+$$
+2A=\begin{pmatrix}2&0&4\\-2&6&2\\4&2&0\end{pmatrix}.
+$$
+
+Tanto $A+B$ como $2A$ son matrices reales $3\times3$. El vector cero de este espacio es la [[Matemáticas/Álgebra lineal/Matriz nula|matriz nula]], y el opuesto de $A$ es $-A$. Las leyes del [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/01 Matrices y sistemas/02 Operaciones|cálculo matricial]] verifican los ocho axiomas.[^base]
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -451,7 +489,7 @@ tags:
 > [!definicion] Espacio de polinomios $K[x]$
 > $K[x]$ es el conjunto de polinomios en $x$ con coeficientes en $K$, con las operaciones usuales.
 
-Cada polinomio tiene un número finito de términos, pero no se fija un grado máximo para todo el conjunto. La suma de dos polinomios y el múltiplo de uno de ellos siguen siendo polinomios; las leyes se verifican en sus coeficientes. El cero es el polinomio cuyos coeficientes son todos nulos.[^polinomios]
+En $K[x]$ caben $1+x$, $x^{10}$ y polinomios de cualquier grado finito. Al sumar dos de ellos o multiplicar uno por un escalar de $K$, el resultado sigue siendo un polinomio. Las leyes de $K$ aplicadas a los coeficientes verifican los axiomas. El vector cero es el polinomio cuyos coeficientes son todos nulos.[^polinomios]
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -464,7 +502,7 @@ tags:
 > ¿Se fija un grado máximo al definir el espacio $K[x]$?
 ===
 > [!important] Respuesta
-> No. Cada polinomio tiene grado finito, pero el conjunto contiene polinomios de grados arbitrariamente altos.
+> No. Cada polinomio no nulo tiene grado finito, pero el conjunto contiene polinomios de grados arbitrariamente altos.
 ```
 
 ### Polinomios de grado acotado
@@ -486,7 +524,7 @@ $$
 3(x^2+2x+1)=3x^2+6x+3.
 $$
 
-La cancelación puede reducir el grado; no puede elevarlo por encima de $2$.[^polinomios]
+La suma ha perdido el término de grado $2$, mientras que el múltiplo lo conserva. En ambos casos el resultado pertenece a $P_2(\mathbb R)$: ninguna de estas operaciones puede introducir potencias superiores a $x^2$.[^polinomios]
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -505,14 +543,28 @@ tags:
 ### Funciones con dominio fijo
 
 > [!definicion] Espacio de funciones $F(X,K)$
-> $F(X,K)$ es el conjunto de funciones $f:X\to K$, con operaciones definidas punto a punto:
+> $F(X,K)$ es el conjunto de [[Matemáticas/Fundamentos/Funciones|funciones]] $f:X\to K$, con operaciones definidas punto a punto:
 >
 > $$
-> (f+g)(x)=f(x)+g(x),\qquad (\lambda f)(x)=\lambda f(x)
-> \quad(\forall x\in X).
+> \begin{aligned}
+> (f+g)(x)&=f(x)+g(x),\\
+> (\lambda f)(x)&=\lambda f(x),
+> \end{aligned}
+> \qquad\forall x\in X,\quad\lambda\in K.
 > $$
 
-Con $X=\mathbb R$ y $K=\mathbb R$ escribiremos $F(\mathbb R)$. Si $f(x)=x^2$ y $g(x)=1-x$, entonces $(f+g)(x)=x^2-x+1$ y $(2f)(x)=2x^2$. El vector cero es la función $x\mapsto0$. Las identidades se comprueban en cada $x$, utilizando las leyes de $K$.[^funciones]
+Todas las funciones de $F(X,K)$ tienen el mismo dominio $X$ y toman valores en el mismo cuerpo $K$. Para sumarlas evaluamos ambas en un mismo punto y sumamos los valores obtenidos.
+
+Con $X=\mathbb R$ y $K=\mathbb R$ escribiremos $F(\mathbb R)$. Tomando $f(x)=x^2$ y $g(x)=1-x$,
+
+$$
+\begin{aligned}
+(f+g)(x)&=x^2+(1-x)=x^2-x+1,\\
+(2f)(x)&=2x^2.
+\end{aligned}
+$$
+
+El vector cero es la función $x\mapsto0$. Para comprobar un axioma, se evalúan sus dos miembros en un punto arbitrario $x\in X$ y se aplican las leyes de $K$ a los valores de las funciones.[^funciones]
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -533,7 +585,9 @@ tags:
 > [!definicion] Espacio $C(\mathbb R)$
 > $C(\mathbb R)$ es el conjunto de funciones continuas $\mathbb R\to\mathbb R$, con las operaciones punto a punto.
 
-La suma de dos funciones continuas y su producto por un real son continuos. Además, la función cero y el opuesto de cada función continua pertenecen al conjunto. Por eso estas operaciones también hacen de $C(\mathbb R)$ un espacio vectorial. Por ejemplo, $x^2+\cos x$ y $-3\cos x$ son continuas.[^funciones]
+Las operaciones son las de $F(\mathbb R)$, restringidas a las funciones continuas. Hay que comprobar que sus resultados sigan siendo continuos: la suma de dos funciones continuas es continua, y también lo es el múltiplo real de una función continua. Por ejemplo, $x^2+\cos x$ y $-3\cos x$ pertenecen a $C(\mathbb R)$.
+
+La función cero es continua, de modo que el conjunto no es vacío. Los ocho axiomas ya se cumplen en $F(\mathbb R)$ y siguen cumpliéndose al operar con estas funciones. Así, $C(\mathbb R)$ es un espacio vectorial con las mismas operaciones; se dice que es un [[Matemáticas/Álgebra lineal/Espacios vectoriales/02 Subespacios vectoriales#El criterio de subespacio|subespacio]] de $F(\mathbb R)$. El opuesto $-f$ de cada función continua también pertenece a él.[^funciones]
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -543,21 +597,35 @@ tags:
   - funciones
 ---
 > [!note] Pregunta
-> ¿Por qué las funciones continuas $\mathbb R\to\mathbb R$ forman un espacio vectorial?
+> ¿Por qué $C(\mathbb R)$ es un subespacio de $F(\mathbb R)$ con las operaciones habituales?
 ===
 > [!important] Respuesta
-> Contienen la función cero y sus opuestos, y la suma y el producto por escalares preservan la continuidad. Las leyes se heredan de las operaciones punto a punto.
+> Contiene la función cero y los opuestos de sus elementos, y la suma y el producto por escalares preservan la continuidad. Las leyes se heredan de las operaciones punto a punto.
 ```
 
 ## El cuerpo forma parte de la estructura
 
-En $\mathbb C$, si admitimos escalares complejos, cualquier $z$ se escribe como $z\cdot1$. Si sólo admitimos escalares reales, necesitamos separar
+El conjunto $\mathbb C$ admite tanto escalares complejos como reales. La suma habitual no cambia; lo que cambia es qué números están permitidos en la multiplicación por escalares. Por ejemplo, $i\cdot1=i$ es una multiplicación admitida sobre $\mathbb C$; sobre $\mathbb R$, $i$ no puede ocupar el lugar del escalar.
 
-$$
-z=a+bi=a\,1+b\,i,\qquad a,b\in\mathbb R.
-$$
-
-Esto anticipa dos [[Matemáticas/Álgebra lineal/Espacios vectoriales/05 Bases y dimensión|dimensiones]] distintas: $\dim_{\mathbb C}\mathbb C=1$ y $\dim_{\mathbb R}\mathbb C=2$. Análogamente, $\dim_{\mathbb C}\mathbb C^n=n$ y $\dim_{\mathbb R}\mathbb C^n=2n$; la justificación mediante bases se desarrolla en [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Independencia, bases y coordenadas|Independencia, bases y coordenadas]].[^cuerpo]
+> [!opcional]- Anticipación: dimensión real y compleja
+> Con escalares complejos, cualquier $z\in\mathbb C$ se escribe como $z\cdot1$. Con escalares reales, escribimos
+>
+> $$
+> z=a+bi=a\,1+b\,i,\qquad a,b\in\mathbb R.
+> $$
+>
+> La [[Matemáticas/Álgebra lineal/Espacios vectoriales/05 Bases y dimensión#La dimensión está bien definida|dimensión]] cuenta los vectores de una base. En estos dos casos,
+>
+> $$
+> \dim_{\mathbb C}\mathbb C=1,\qquad
+> \dim_{\mathbb R}\mathbb C=2.
+> $$
+>
+> Análogamente, $\dim_{\mathbb C}\mathbb C^n=n$ y $\dim_{\mathbb R}\mathbb C^n=2n$. Las bases que justifican estas igualdades se estudian en [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas|Independencia, bases y coordenadas]].[^cuerpo]
+>
+> Al considerar ambos espacios sobre $\mathbb R$, $\mathbb R^n$ es un [[Matemáticas/Álgebra lineal/Espacios vectoriales/02 Subespacios vectoriales#El criterio de subespacio|subespacio]] de $\mathbb C^n$: contiene el vector cero, y sus sumas y múltiplos reales siguen teniendo todas las componentes reales.
+>
+> ![[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/assets/anki/ALGA — Tarjetas de ampliación#^espacios-dimension-cuerpo]]
 
 En cambio, con las operaciones habituales, $\mathbb R^n$ no es un espacio vectorial **sobre $\mathbb C$**: para $e_1=(1,0,\ldots,0)$,
 
@@ -565,7 +633,7 @@ $$
 ie_1=(i,0,\ldots,0)\notin\mathbb R^n.
 $$
 
-Falla el cierre de la multiplicación por escalares complejos. Considerando ambos espacios sobre $\mathbb R$, sí tendremos $\mathbb R^n\le\mathbb C^n$.
+El resultado ya no es una tupla real: falla el [[Matemáticas/Estructuras algebraicas/Operaciones algebraicas#2. Cerradura y operaciones externas|cierre]] para los escalares de $\mathbb C$.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -578,22 +646,7 @@ tags:
 > ¿Por qué $\mathbb R^n$ no es espacio vectorial sobre $\mathbb C$ con las operaciones habituales?
 ===
 > [!important] Respuesta
-> Porque no es cerrado bajo escalares complejos: $ie_1\notin\mathbb R^n$. Sobre $\mathbb R$, sí es subespacio de $\mathbb C^n$.
-```
-
-
-```anki
-deck: Física::Álgebra Lineal::Espacios vectoriales
-tags:
-  - matematicas
-  - algebra-lineal
-  - espacios-vectoriales
----
-> [!note] Pregunta
-> ¿Qué dimensiones tiene $\mathbb C$ sobre $\mathbb C$ y sobre $\mathbb R$?
-===
-> [!important] Respuesta
-> Dimensión compleja $1$, con base $(1)$; dimensión real $2$, con base $(1,i)$.
+> Porque falla el cierre para los escalares complejos. Por ejemplo, $e_1=(1,0,\ldots,0)$ pertenece a $\mathbb R^n$, pero $ie_1=(i,0,\ldots,0)$ no.
 ```
 
 ## Comprobar y descartar una estructura
@@ -650,7 +703,7 @@ tags:
 > ![Suma fuera de la circunferencia](assets/01-circunferencia-cierre-anki.png)
 ```
 
-### Un producto escalar que incumple la unidad
+### Una multiplicación por escalares que incumple la unidad
 
 Conservemos la suma habitual en $\mathbb R^2$ y definamos
 
@@ -674,7 +727,7 @@ tags:
 > La acción de la unidad: $1\odot(1,2)=(1,0)\ne(1,2)$. Que la operación sea cerrada no basta.
 ```
 
-Para comprobar una estructura hay que fijar $K$, $V$ y sus dos operaciones, verificar el cierre y revisar los ocho axiomas. Para descartarla basta un contraejemplo. Las identidades $0_Kv=0_V$ y $(-1_K)v=-v$ se deducirán de los axiomas en [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/02 Propiedades derivadas de los axiomas|la nota siguiente]]; no son condiciones adicionales de la definición.
+En el ejemplo de la circunferencia ha fallado el cierre; en el de $\odot$, el cierre se cumple pero falla E4. Para demostrar que unas operaciones definen un espacio vectorial hay que comprobar todas las condiciones para vectores y escalares arbitrarios. Un cálculo que contradiga una de ellas basta para descartarlo.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -698,7 +751,7 @@ tags:
 
 ## Soluciones razonadas
 
-1. La suma es interna, $V\times V\to V$: suma dos matrices del mismo tamaño y el resultado conserva sus cuatro entradas. El producto por escalares es externo, $\mathbb R\times V\to V$: combina un real y una matriz y devuelve otra matriz $2\times2$.
+1. La suma es interna, $V\times V\to V$: suma dos matrices del mismo tamaño y devuelve otra matriz $2\times2$. El producto por escalares es externo, $\mathbb R\times V\to V$: combina un real y una matriz y devuelve otra matriz $2\times2$.
 2. No. Para $v=(1,2)$, la operación propuesta da $1\odot v=(1,0)\ne v$. Falla el axioma de acción de la unidad, aunque el resultado sí pertenece a $\mathbb R^2$.
 3. La función cero es continua, y la suma de dos funciones continuas y el múltiplo real de una función continua siguen siendo continuos. Así $C(\mathbb R)$ contiene el cero y es cerrado bajo ambas operaciones heredadas de $F(\mathbb R)$.
 
@@ -706,17 +759,17 @@ tags:
 
 ### Material base
 
-[^base]: FCUL, *ALGA 2026/27*, Aula 17, «Espaços vetoriais», 26/10/2026, diapositivas 2–5 y 14–18. Definición, operaciones y espacios coordenados y matriciales.
+[^base]: FCUL, *ALGA 2026/27*, Aula 17, «Espaços vetoriais», 26/10/2026, diapositivas 2–5 y 14–18. Definición, operaciones y espacios coordenados y matriciales. [Aula 17, diap. 2](../course-docs/Aula%2017%20-%20Espa%C3%A7os%20vetoriais.pdf#page=2).
 [^operaciones]: Misma fuente, diapositivas 6–13: operaciones binarias y externas, ejemplos, neutro y opuesto.
-[^axiomas]: Misma fuente, diapositiva 15; etiquetas A1–A4 y E1–E4. Los axiomas se asumen en la definición abstracta; su verificación en casos concretos requiere las operaciones especificadas.
-[^polinomios]: Misma fuente, diapositiva 19: $\mathbb R[x]$ y $\mathbb R_d[x]$. La notación $P_d(K)$ generaliza los coeficientes a un cuerpo.
-[^funciones]: Misma fuente, diapositivas 20–21: funciones reales y funciones continuas. Desarrollo de las operaciones con ejemplos calculados aquí.
-[^cuerpo]: Misma fuente, diapositiva 17; Aula 19, diapositiva 13, para generadores de $\mathbb C^2$ sobre ambos cuerpos. La dimensión se justifica mediante bases.
+[^axiomas]: Misma fuente, diapositiva 15; etiquetas A1–A4 y E1–E4. Los axiomas se asumen en la definición abstracta; su verificación en casos concretos requiere las operaciones especificadas. [Aula 17, diap. 15](../course-docs/Aula%2017%20-%20Espa%C3%A7os%20vetoriais.pdf#page=15).
+[^polinomios]: Misma fuente, diapositiva 19: $\mathbb R[x]$ y $\mathbb R_d[x]$. La notación $P_d(K)$ generaliza los coeficientes a un cuerpo. [Aula 17, diap. 19](../course-docs/Aula%2017%20-%20Espa%C3%A7os%20vetoriais.pdf#page=19).
+[^funciones]: Misma fuente, diapositivas 20–21: funciones reales y funciones continuas. Desarrollo de las operaciones con ejemplos calculados aquí. [Aula 17, diap. 20](../course-docs/Aula%2017%20-%20Espa%C3%A7os%20vetoriais.pdf#page=20).
+[^cuerpo]: Misma fuente, diapositiva 17; Aula 19, diapositiva 13, para generadores de $\mathbb C^2$ sobre ambos cuerpos. La dimensión se justifica mediante bases. [Aula 17, diap. 17](../course-docs/Aula%2017%20-%20Espa%C3%A7os%20vetoriais.pdf#page=17) · [Aula 19, diap. 13](../course-docs/Aula%2019%20-%20Combina%C3%A7ao%20linear.pdf#page=13).
 [^casos]: Aula 17, diapositiva 21: espacio nulo y circunferencia unidad.
 
 ### Contraste académico
 
-[^contraste]: Instituto Superior Técnico, ULisboa, [*Álgebra Linear*](https://fenix.tecnico.ulisboa.pt/downloadFile/563568428979297/ApontamentosInteg.pdf), capítulo 3, definición 3.1 y ejemplos 3.4 y 3.7, pp. 37–40. [Nicholson, §6.1](https://math.libretexts.org/Bookshelves/Linear_Algebra/Linear_Algebra_with_Applications_(Nicholson)/06:_Vector_Spaces/6.01:_Examples_and_Basic_Properties), ejemplos de espacios de matrices, polinomios y funciones. El contraejemplo $\lambda\odot(x,y)=(\lambda x,0)$ es un cálculo de contraste conservado de la versión anterior, no una transcripción de esos ejemplos.
+[^contraste]: Instituto Superior Técnico, ULisboa, [*Álgebra Linear*](https://fenix.tecnico.ulisboa.pt/downloadFile/563568428979297/ApontamentosInteg.pdf), capítulo 3, definición 3.1 y ejemplos 3.4 y 3.7, pp. 37–40. [Nicholson, §6.1](https://math.libretexts.org/Bookshelves/Linear_Algebra/Linear_Algebra_with_Applications_(Nicholson)/06:_Vector_Spaces/6.01:_Examples_and_Basic_Properties), ejemplos de espacios de matrices, polinomios y funciones. El contraejemplo $\lambda\odot(x,y)=(\lambda x,0)$ se comprueba directamente mediante E4; no es una transcripción de esos ejemplos.
 
 ## 🧑‍🏫 Prompt para tutor conversacional
 

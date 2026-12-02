@@ -7,7 +7,7 @@ tipo:
   - preparatoria
 nivel: universitario-introductorio
 capa: curricular
-fsrs_goal: Reconoce espacios y subespacios, decide pertenencia e independencia, obtiene bases y coordenadas y calcula dimensiones, sumas e intersecciones fijando el cuerpo de escalares.
+fsrs_goal: Comprueba subespacios, decide pertenencia e independencia, calcula bases y rangos por reducción, cambia coordenadas entre bases y distingue suma, intersección y suma directa.
 tags:
   - universidad/alga
   - algebra-lineal
@@ -16,15 +16,13 @@ tags:
 
 # Espacios vectoriales — Resumen de ALGA I
 
-> [!info] Referencias y alcance
-> FCUL · Álgebra Linear e Geometria Analítica · Mário Branco · 2026/2027.
-> Síntesis de espacios vectoriales para repasar los [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/ejercicios/00 Índice de ejercicios|ejercicios 59–90]]. Las aulas 17–20 introducen los axiomas, subespacios y sistemas generadores; las referencias generales del final respaldan también bases, dimensión y suma de subespacios.[^aulas][^ist]
+Un plano por el origen se puede describir con una ecuación o con dos vectores que lo generen. La ecuación permite comprobar si un vector pertenece al plano con una sustitución. Los generadores permiten escribir todos sus vectores y, si son independientes, dan una base. Al pasar de una descripción a la otra aparecen los mismos sistemas de ecuaciones que se usan para calcular núcleos, rangos y coordenadas.
 
-Desarrollo completo: [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/01 Espacios vectoriales y axiomas|axiomas]], [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios y espacio generado|subespacios y espacio generado]] y [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Independencia, bases y coordenadas|bases y dimensión]].
+Los títulos enlazan al desarrollo del capítulo. El [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/ejercicios/00 Índice de ejercicios|boletín de ejercicios 59–90]] reúne la práctica correspondiente.[^aulas]
 
-## I. Resumen teórico universitario
+## I. Resumen teórico
 
-### 1. Espacio vectorial (espaço vectorial)
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/01 Espacios vectoriales y axiomas#Conjunto, escalares y operaciones|1. Espacio vectorial (espaço vectorial)]]
 
 Sea $K$ un [[Matemáticas/Estructuras algebraicas/Cuerpos|cuerpo]], habitualmente $\mathbb R$ o $\mathbb C$. Un [[Matemáticas/Álgebra lineal/Espacios vectoriales/01 Espacios vectoriales — definición y axiomas|espacio vectorial sobre]] $K$ es un conjunto no vacío $V$ con una suma interna y un producto por escalares:
 
@@ -49,7 +47,7 @@ El producto por escalares es una [[Matemáticas/Álgebra lineal/Espacios vector
 
 **Comprobación:** verificar el cierre y los [[Matemáticas/Álgebra lineal/Espacios vectoriales/01 Espacios vectoriales — definición y axiomas|axiomas]], justificando los que se hereden de operaciones conocidas. Un solo contraejemplo basta para refutar un axioma. Si se definen $\oplus$ y $\otimes$, hay que usar esas operaciones: el [[Matemáticas/Estructuras algebraicas/Operaciones algebraicas#Elemento neutro|neutro]] se obtiene de $u\oplus e=u$; no tiene por qué ser el número cero.
 
-### 2. Propiedades deducidas de los axiomas
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/02 Propiedades derivadas de los axiomas#Unicidad y cancelación|2. Propiedades deducidas de los axiomas]]
 
 Para $u,v,w\in V$ y $\alpha,\beta\in K$, estas [[Matemáticas/Álgebra lineal/Espacios vectoriales/01 Espacios vectoriales — definición y axiomas#Propiedades deducidas de los axiomas|consecuencias de los axiomas]] se justifican así:
 
@@ -59,7 +57,13 @@ Para $u,v,w\in V$ y $\alpha,\beta\in K$, estas [[Matemáticas/Álgebra lineal/E
 
 - **[[Matemáticas/Álgebra lineal/Espacios vectoriales/01 Espacios vectoriales — definición y axiomas#Unicidad del vector nulo y del opuesto|Unicidad del opuesto]].** Si $u+a=u+b=0_V$, cancelamos $u$ y obtenemos $a=b$; la conmutatividad permite aplicar la cancelación anterior.
 
-- **Multiplicar por el escalar cero:** $0_Ku=0_V$. Por neutralidad y distributividad, $0_Ku+0_V=(0_K+0_K)u=0_Ku+0_Ku$. Cancelando el sumando común $0_Ku$, queda $0_V=0_Ku$.
+- **Multiplicar por el escalar cero.** Escribimos $0_K$ como $0_K+0_K$ y distribuimos:
+
+  $$
+  0_Ku=(0_K+0_K)u=0_Ku+0_Ku.
+  $$
+
+  Al cancelar $0_Ku$ en ambos lados queda $0_V=0_Ku$.
 
 - **Multiplicar el vector nulo:** $\alpha0_V=0_V$. Análogamente, $\alpha0_V+0_V=\alpha(0_V+0_V)=\alpha0_V+\alpha0_V$. Cancelamos $\alpha0_V$ y queda $0_V=\alpha0_V$.
 
@@ -67,11 +71,13 @@ Para $u,v,w\in V$ y $\alpha,\beta\in K$, estas [[Matemáticas/Álgebra lineal/E
 
 - **[[Matemáticas/Álgebra lineal/Espacios vectoriales/01 Espacios vectoriales — definición y axiomas#Propiedades deducidas de los axiomas|Producto nulo]]:** $\alpha u=0_V\iff\alpha=0_K$ o $u=0_V$. Si $\alpha u=0_V$ y $\alpha\ne0_K$, entonces $u=\alpha^{-1}(\alpha u)=\alpha^{-1}0_V=0_V$. Recíprocamente, cualquiera de las dos condiciones da producto cero por las identidades anteriores.
 
+- **Signos y diferencias.** La distributividad da $\alpha u+\alpha(-u)=\alpha 0_V=0_V$, de donde $\alpha(-u)=-(\alpha u)$. Análogamente, $(-\alpha)u=-(\alpha u)$. Sustituir estos opuestos en las distributividades da $\alpha(u-v)=\alpha u-\alpha v$ y $(\alpha-\beta)u=\alpha u-\beta u$.
+
 - **Cancelar un escalar no nulo.** Si $\alpha u=\alpha v$ y $\alpha\ne0_K$, la asociatividad del producto por escalares permite escribir $u=\alpha^{-1}(\alpha u)=\alpha^{-1}(\alpha v)=v$.
 
 - **Cancelar un vector no nulo.** Si $\alpha u=\beta u$ y $u\ne0_V$, la distributividad da $(\alpha-\beta)u=0_V$. Por la propiedad del producto nulo, $\alpha-\beta=0_K$, es decir, $\alpha=\beta$.
 
-### 3. Ejemplos de espacios vectoriales
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/01 Espacios vectoriales y axiomas#Espacios de coordenadas y matrices|3. Ejemplos de espacios vectoriales]]
 
 Con las operaciones usuales de cada conjunto:
 
@@ -86,7 +92,7 @@ Con las operaciones usuales de cada conjunto:
 
 En [[Matemáticas/Álgebra lineal/Espacios vectoriales/01 Espacios vectoriales — definición y axiomas|funciones y sucesiones]], las operaciones son punto a punto. En polinomios se comparan los coeficientes de cada potencia, completando con ceros; en [[Matemáticas/Álgebra lineal/Matrices|matrices]], las entradas de cada posición.
 
-### 4. Subespacio vectorial (subespaço vectorial)
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios vectoriales#Subespacios: operaciones heredadas|4. Subespacio vectorial (subespaço vectorial)]]
 
 Un [[Matemáticas/Álgebra lineal/Espacios vectoriales/02 Subespacios vectoriales|subespacio]] $W\subseteq V$ es un espacio vectorial con el mismo cuerpo y las operaciones heredadas de $V$.
 
@@ -96,7 +102,7 @@ $$
 \boxed{W\subseteq V,\quad 0_V\in W,\quad \forall u,v\in W,\ \forall\alpha,\beta\in K:\ \alpha u+\beta v\in W.}
 $$
 
-Equivalentemente: $W$ es no vacío, cerrado bajo suma y cerrado bajo multiplicación escalar. Si no es vacío y es cerrado bajo combinaciones de dos vectores, el cero se obtiene tomando coeficientes nulos. Los demás axiomas se heredan del espacio ambiente.
+Se puede empezar comprobando que $W$ tiene algún vector $u$. Si $W$ es cerrado bajo el producto por escalares, entonces $0_Ku=0_V$ también pertenece a $W$. Con el cierre bajo la suma, queda comprobado el criterio. Los demás axiomas se heredan de $V$.
 
 #### Ejemplo: un plano por el origen
 
@@ -119,7 +125,9 @@ Sea $W=\{(x,y,z)\in\mathbb R^3:x+z=0\}$. Comprobamos el criterio:
 
 En matrices se comprueba el cierre entrada a entrada. La [[Matemáticas/Álgebra lineal/Conjugada de una matriz|conjugación]] cumple $\overline{\alpha A}=\overline\alpha\,\overline A$: una condición cerrada para escalares reales puede no serlo para complejos. En funciones, las igualdades se exigen para todo argumento. La [[Matemáticas/Álgebra lineal/Espacios vectoriales/09 Aplicaciones lineales|derivación es lineal]] cuando existen las derivadas: $(\alpha f+\beta g)'=\alpha f'+\beta g'$.
 
-### 5. Sistemas homogéneos y subespacios
+Cuando $F$ y $G$ son subespacios, cualquier combinación de dos vectores de $F\cap G$ sigue en ambos. La [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios vectoriales#Cuándo la unión de dos subespacios es subespacio|unión de dos subespacios]] sí puede perder el cierre y solo es subespacio si uno está contenido en el otro.
+
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Núcleo o espacio nulo|5. Sistemas homogéneos y subespacios]]
 
 Para $A\in M_{m\times n}(K)$, el conjunto solución del [[Matemáticas/Álgebra/Sistemas de ecuaciones lineales|sistema homogéneo]] es $S_0=\{x\in K^n:Ax=0\}$. Es el [[Matemáticas/Álgebra lineal/Espacios vectoriales/07 Núcleo, imagen, rango y nulidad|núcleo de]] $A$ y es subespacio de $K^n$: contiene $0$ y
 
@@ -150,7 +158,7 @@ $$
 
 Otra [[Matemáticas/Álgebra/Sistemas de ecuaciones lineales|solución particular]] describe el mismo conjunto. Conviene distinguir el vector $x_p$, el subespacio $S_0$ y el conjunto trasladado $x_p+S_0$.
 
-### 6. Combinación lineal y espacio generado
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Combinación lineal|6. Combinación lineal y espacio generado]]
 
 Sean $v_1,\ldots,v_k\in V$. Una [[Matemáticas/Álgebra lineal/Espacios vectoriales/03 Combinaciones lineales y espacio generado|combinación lineal]] es un vector $\alpha_1v_1+\cdots+\alpha_kv_k$, con $\alpha_i\in K$.
 
@@ -176,9 +184,11 @@ Para polinomios, igualar coeficientes; para matrices, igualar entradas; para fun
 
 **[[Matemáticas/Álgebra lineal/Espacios vectoriales/03 Combinaciones lineales y espacio generado#Operaciones que no cambian el generado|Igualdad de generados]]:** probar que cada generador de un lado pertenece al espacio generado por el otro, y recíprocamente. Así se obtienen las dos inclusiones.
 
-**Geometría:** un vector no nulo genera una recta por el origen; dos vectores independientes en $\mathbb R^3$ generan un plano por el origen; dos proporcionales, con alguno no nulo, generan una sola recta. El vector nulo solo genera $\{0\}$.
+Si un generador es combinación de los demás, se puede retirar. Intercambiar generadores, multiplicar uno por un escalar no nulo o sumarle un múltiplo de otro también conserva el generado: cada [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Transformaciones que conservan el generado|transformación]] se puede deshacer. Para un conjunto cualquiera se toman combinaciones **finitas**. El conjunto vacío genera $\{0_V\}$. En $\mathbb R[x]$, si $d$ es el mayor grado de los polinomios no nulos de una lista finita, ninguna combinación de esa lista alcanza $x^{d+1}$. Una lista de ceros solo genera el polinomio nulo.
 
-### 7. Espacios de filas y columnas
+En $\mathbb R^3$, un vector no nulo genera una recta por el origen. Dos vectores no proporcionales generan un plano. Si ambos están en la misma recta por el origen, añadir el segundo no cambia lo que genera el primero, siempre que éste sea no nulo.
+
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Núcleo, filas y columnas|7. Espacios de filas y columnas]]
 
 Sea $A\in M_{m\times n}(K)$, con filas $l_i$ y columnas $c_j$.
 
@@ -186,22 +196,11 @@ $$
 L(A)=\langle l_1,\ldots,l_m\rangle\subseteq K^n,\qquad C(A)=\langle c_1,\ldots,c_n\rangle\subseteq K^m.
 $$
 
-Si $R$ es una [[Matemáticas/Álgebra lineal/Forma escalonada|forma escalonada]] obtenida mediante [[Matemáticas/Álgebra lineal/Operaciones elementales por filas|operaciones elementales por filas]], entonces $L(A)=L(R)$: las nuevas filas son combinaciones de las anteriores y las operaciones son reversibles. Sus filas no nulas son [[#9. Independencia y dependencia lineales|independientes]], pues los [[Matemáticas/Álgebra lineal/Forma escalonada|pivotes]] obligan a anular sucesivamente los coeficientes de una combinación nula. Forman una [[#10. Bases y coordenadas|base]] de $L(A)$.[^gatech]
+Al operar por filas, cada fila nueva es una combinación de las antiguas. Como las operaciones son reversibles, las antiguas también se recuperan a partir de las nuevas. Por eso se conserva $L(A)$. Las [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Operaciones elementales y conservación de espacios|operaciones elementales por columnas]] conservan $C(A)$ por el mismo argumento.
 
-Para una [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Sumas y espacios asociados a una matriz#Bases por reducción|base de]] $C(A)$, se seleccionan **las columnas de la matriz original $A$** correspondientes a las columnas pivote de $R$. Las operaciones por filas preservan las relaciones entre columnas:
+Si $R$ se obtiene de $A$ por reducción por filas, $Ax=0$ y $Rx=0$ tienen las mismas soluciones, aunque el espacio columna puede cambiar. Esta diferencia determina qué vectores se toman al [[#13. Rango, dimensión y parámetros|calcular sus bases]].
 
-$$
-Ax=0\iff Rx=0.
-$$
-
-Las columnas pivote de $R$ son independientes y generan las demás; esas relaciones se trasladan a las columnas correspondientes de $A$.[^gatech]
-
-> [!important] Las columnas se recuperan de la matriz original
-> En general $C(A)\ne C(R)$. Las operaciones de fila conservan las relaciones entre columnas, no necesariamente su espacio generado concreto. Sí conservan $L(A)$.
-
-Ambos espacios tienen [[#11. Dimensión|dimensión]] $r(A)$, el número de pivotes. Tener la misma dimensión no implica ser el mismo subespacio.
-
-### 8. Descripciones paramétricas e implícitas
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Pertenencia: convertir la pregunta en un sistema|8. Descripciones paramétricas e implícitas]]
 
 Una [[Matemáticas/Álgebra lineal/Espacios vectoriales/03 Combinaciones lineales y espacio generado#Las dos descripciones de un subespacio|descripción paramétrica]] expresa $w=\sum\alpha_iv_i$. Una descripción **implícita** da las ecuaciones homogéneas que deben cumplir sus componentes.
 
@@ -221,7 +220,7 @@ $$
 
 En la segunda línea, $x=s$, $y=t$ y $z=2s-t$; de ahí $2x-y-z=0$. Recíprocamente, esta ecuación da $(x,y,z)=x(1,0,2)+y(0,1,-1)$.
 
-### 9. Independencia y dependencia lineales
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas#Dependencia e independencia lineal|9. Independencia y dependencia lineales]]
 
 El sistema $(v_1,\ldots,v_k)$ es [[Matemáticas/Álgebra lineal/Espacios vectoriales/04 Dependencia e independencia lineal|linealmente independiente (LI)]] si
 
@@ -249,9 +248,15 @@ $$
 
 Si $k=n$, también equivale a $\det(A)\ne0$. Si $k>n$, hay dependencia necesariamente. El [[Matemáticas/Álgebra lineal/Determinantes|determinante]] requiere una matriz cuadrada.
 
-Ejemplo: $(1,0),(0,1),(1,1)$ genera $\mathbb R^2$ pero es dependiente, aunque ninguna pareja de estos vectores sea proporcional.
+Los vectores $(1,0)$ y $(0,1)$ ya generan $\mathbb R^2$. Al añadir $(1,1)$, la relación
 
-### 10. Bases y coordenadas
+$$
+(1,0)+(0,1)-(1,1)=(0,0)
+$$
+
+demuestra dependencia, aunque ninguna pareja sea proporcional. Una relación de dependencia sigue siendo válida al añadir vectores con coeficiente cero. Por la misma razón, quitar vectores de una [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas#Ceros, repeticiones y sublistas|lista independiente]] conserva la independencia.
+
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas#Bases y construcción|10. Bases y coordenadas]]
 
 Una [[Matemáticas/Álgebra lineal/Espacios vectoriales/05 Bases y dimensión|base]] de $V$ es un sistema de vectores que genera $V$ y es linealmente independiente.
 
@@ -264,12 +269,12 @@ Para la base **ordenada** $B=(v_1,\ldots,v_n)$, las [[Matemáticas/Álgebra lin
 $$
 v=\sum_{i=1}^n\alpha_i v_i,
 \qquad
-\boxed{[v]_B=(\alpha_1,\ldots,\alpha_n).}
+\boxed{[v]_B=(\alpha_1,\ldots,\alpha_n)^T.}
 $$
 
 La representación existe porque $B$ genera $V$. Es [[Matemáticas/Álgebra lineal/Espacios vectoriales/05 Bases y dimensión#Representación única|única]]: si $\sum\alpha_i v_i=\sum\beta_i v_i$, entonces $\sum(\alpha_i-\beta_i)v_i=0_V$ y la independencia obliga a $\alpha_i=\beta_i$ para cada $i$.
 
-**[[Matemáticas/Álgebra lineal/Espacios vectoriales/05 Bases y dimensión#Existencia y construcción de bases|Construir una base]]:** de un sistema generador finito, eliminar vectores que sean combinación de otros hasta obtener independencia, sin cambiar el generado. En $K^n$ sirven los [[#7. Espacios de filas y columnas|métodos de filas y columnas]]. Si se parte de $Ax=0$, se asigna $1$ a una variable libre y $0$ a las otras, por turnos: los vectores obtenidos generan las soluciones y son independientes por sus componentes libres.[^gatech]
+**[[Matemáticas/Álgebra lineal/Espacios vectoriales/05 Bases y dimensión#Existencia y construcción de bases|Construir una base]]:** de un sistema generador finito, eliminar vectores que sean combinación de otros hasta obtener independencia, sin cambiar el generado. En $K^n$, pueden ponerse los generadores en columnas y [[#13. Rango, dimensión y parámetros|seleccionar los correspondientes a pivotes]]. Para completar una lista independiente hasta obtener una base, se añade un vector fuera de su generado cada vez.
 
 #### Ejemplo: coordenadas en una base no canónica
 
@@ -277,16 +282,41 @@ Para $B=((1,1),(1,-1))$ y $u=(4,2)$,
 
 $$
 u=3(1,1)+(1,-1)=(4,2),
-\qquad [u]_B=(3,1).
+\qquad [u]_B=\begin{pmatrix}3\\1\end{pmatrix}.
 $$
 
 Las coordenadas usuales de $u$ son $(4,2)$; los números $(3,1)$ indican cuánto multiplica a cada vector de $B$.
 
 ![La base C está formada por (1,1) y (1,-1); el vector v=(3,1) se descompone como dos veces el primer vector más una vez el segundo.](assets/04-bases-y-coordenadas.svg)
 
-*La figura usa la misma pareja ordenada, llamada $C$, para otro vector: $v=(3,1)=2(1,1)+(1,-1)$, de modo que $[v]_C=(2,1)$.* [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/assets/04-bases-y-coordenadas.excalidraw|Dibujo editable]].
+*La figura usa la misma pareja ordenada, llamada $C$, para otro vector: $v=(3,1)=2(1,1)+(1,-1)$, de modo que $[v]_C=(2,1)^T$.* [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/assets/04-bases-y-coordenadas.excalidraw|Dibujo editable]].
 
-### 11. Dimensión
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas#Matrices de cambio de base|11. Cambio de base]]
+
+El vector $u=(4,2)$ del ejemplo anterior tiene columna $(3,1)^T$ en $B$ y columna $(4,2)^T$ en la base canónica $E$. Para pasar de la primera a la segunda, ponemos los vectores de $B$ en columnas, escritos en $E$:
+
+$$
+[u]_E=
+\underbrace{\begin{pmatrix}1&1\\1&-1\end{pmatrix}}_{P_{E\leftarrow B}}
+\begin{pmatrix}3\\1\end{pmatrix}
+=\begin{pmatrix}4\\2\end{pmatrix}.
+$$
+
+En general, si $B=(b_1,\dots,b_n)$ y $C$ son bases ordenadas de un mismo espacio, la columna $j$ de la [[Matemáticas/Álgebra lineal/Espacios vectoriales/06 Coordenadas y cambio de base#La matriz de cambio de base|matriz de cambio]] $P_{C\leftarrow B}$ es $[b_j]_C$. Multiplicamos cada columna por la coordenada correspondiente de $[u]_B$ y sumamos para obtener $[u]_C$.[^cambio-directa]
+
+$$
+[u]_C=P_{C\leftarrow B}[u]_B.
+$$
+
+Para pasar de $B$ a $C$ por una tercera base $D$, la matriz que actúa primero se escribe a la derecha. Para deshacer el cambio, se usa la inversa:
+
+$$
+P_{C\leftarrow B}=P_{C\leftarrow D}P_{D\leftarrow B},
+\qquad
+P_{B\leftarrow C}=P_{C\leftarrow B}^{-1}.
+$$
+
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas#Dimensión|12. Dimensión]]
 
 Un espacio es de [[Matemáticas/Álgebra lineal/Espacios vectoriales/05 Bases y dimensión#La dimensión está bien definida|dimensión finita]] si admite un sistema generador finito. Todas sus bases tienen el mismo número de elementos: su dimensión. El [[Matemáticas/Álgebra lineal/Espacios vectoriales/02 Subespacios vectoriales#Subespacios triviales y primeros ejemplos|espacio nulo]] tiene base vacía y dimensión cero.[^ist]
 
@@ -322,19 +352,23 @@ En efecto, $(a+bi,c+di)=ae_1+b(ie_1)+ce_2+d(ie_2)$, con $a,b,c,d\in\mathbb R$.[^
 
 Los espacios de todas las funciones y de todas las sucesiones no son de dimensión finita: contienen sistemas independientes de tamaño arbitrario (monomios distintos y sucesiones que valen 1 en una única posición, respectivamente).
 
-### 12. Rango, dimensión y parámetros
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz#Bases por reducción|13. Rango, dimensión y parámetros]]
 
-El [[Matemáticas/Álgebra lineal/Espacios vectoriales/07 Núcleo, imagen, rango y nulidad#El teorema rango-nulidad|teorema rango-nulidad]] y la [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Sumas y espacios asociados a una matriz#Igualdad de los rangos fila y columna|igualdad de los rangos fila y columna]] dan, para $A\in M_{m\times n}(K)$,
+El [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz#Dimensión y base del núcleo|cálculo de la dimensión del núcleo]] y la [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz#Igualdad de los rangos fila y columna|igualdad de los rangos fila y columna]] dan, para $A\in M_{m\times n}(K)$,
 
 $$
 \dim L(A)=\dim C(A)=r(A),\qquad \dim S_0=n-r(A).
 $$
 
-Hay $n-r(A)$ [[Matemáticas/Álgebra lineal/Forma escalonada reducida|variables libres]] en $Ax=0$; sus vectores paramétricos forman una base de $S_0$. Si $Ax=b$ es compatible, tiene ese mismo número de parámetros libres. Cuando $b\ne0$, su conjunto solución no es un espacio vectorial.
+Si $R$ es una [[Matemáticas/Álgebra lineal/Forma escalonada|forma escalonada]] de $A$, las filas no nulas de $R$ forman una base de $L(A)$. En una combinación nula de esas filas, el primer pivote obliga a que el primer coeficiente sea cero. Los demás pivotes anulan los coeficientes siguientes, uno por uno.
+
+Para $C(A)$, se anotan las posiciones de las columnas pivote en $R$ y se toman las columnas de **$A$** en esas posiciones. Esto funciona porque $Ax=0\iff Rx=0$: las relaciones entre las columnas de $R$ son las mismas que entre las columnas correspondientes de $A$.[^gatech]
+
+Para $N(A)=S_0$, resolvemos $Ax=0$. Cada una de las $n-r(A)$ [[Matemáticas/Álgebra lineal/Forma escalonada reducida|variables libres]] da un vector de la base al ponerla igual a $1$ y dejar las demás a $0$. Estos vectores generan todas las soluciones y son independientes por sus componentes libres. Si $Ax=b$ es compatible, también tiene $n-r(A)$ parámetros libres: sus soluciones son una traslación de ese núcleo.
 
 **Con parámetros:** formar la matriz de generadores y calcular su [[Matemáticas/Álgebra lineal/Rango de una matriz|rango]] según $\lambda$. Separar los valores que anulan un pivote antes de dividir. Si la matriz es cuadrada, $\det(A)\ne0$ garantiza rango máximo; donde $\det(A)=0$, hay que calcular cuánto disminuye.
 
-### 13. Suma e intersección de subespacios
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Sumas de subespacios y suma directa#Suma e intersección|14. Suma e intersección de subespacios]]
 
 Sean $F,G\subseteq V$ subespacios sobre el mismo cuerpo $K$. Su [[Matemáticas/Álgebra lineal/Espacios vectoriales/08 Suma, intersección y suma directa#La intersección siempre funciona|intersección]] y su [[Matemáticas/Álgebra lineal/Espacios vectoriales/08 Suma, intersección y suma directa#La suma repara el fallo|suma]] son
 
@@ -378,7 +412,70 @@ $$
 
 Ejemplo: en $\mathbb R^3$, los planos $xy$ y $xz$ se cortan en el eje $x$ y suman todo $\mathbb R^3$: $2+2-1=3$.
 
-## II. Síntesis de bolsillo
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Sumas de subespacios y suma directa#Suma directa|15. Suma directa y subespacios suplementarios]]
+
+Si $x=f+g=f'+g'$ con $f,f'\in F$ y $g,g'\in G$, el vector que se resta de un sumando y se añade al otro debe pertenecer a ambos subespacios:
+
+$$
+f-f'=g'-g\in F\cap G.
+$$
+
+Cuando la intersección es $\{0_V\}$, los dos sumandos son únicos y la [[Matemáticas/Álgebra lineal/Espacios vectoriales/08 Suma, intersección y suma directa#Suma directa y unicidad de la descomposición|suma es directa]]. Se escribe $F\oplus G$. Si la intersección contiene un $h\ne0_V$, las parejas $(f,g)$ y $(f+h,g-h)$ dan el mismo vector. Llamamos **suplementarios en $V$** a $F$ y $G$ cuando la suma es directa y abarca todo $V$.[^cambio-directa]
+
+En $\mathbb R^3$, el plano $xy$ es suplementario del eje $z$: cada vector se escribe de manera única como $(x,y,0)+(0,0,z)$. Los planos $xy$ y $xz$ del apartado anterior también suman todo $\mathbb R^3$, pero su suma no es directa porque comparten el eje $x$.
+
+## II. Ampliaciones
+
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/09 Cuatro subespacios fundamentales#Complementos ortogonales de los espacios de una matriz|Los cuatro subespacios fundamentales]]
+
+Para una matriz real $A$ de tamaño $m\times n$ y rango $r$, las ecuaciones $Ax=0$ y $A^Ty=0$ viven en espacios distintos. La primera aplica las filas de $A$ a $x\in\mathbb R^n$. La segunda aplica las columnas de $A$ a $y\in\mathbb R^m$. Con el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/09 Cuatro subespacios fundamentales#Producto escalar euclídeo|producto escalar euclídeo]], pedir que todos esos productos sean cero equivale a pedir ortogonalidad con los generadores del espacio fila o columna.[^ortogonal]
+
+| Espacio ambiente | Espacio generado | Su complemento ortogonal |
+|---|---|---|
+| $\mathbb R^n$ | $L(A)$, dimensión $r$ | $N(A)$, dimensión $n-r$ |
+| $\mathbb R^m$ | $C(A)$, dimensión $r$ | $N(A^T)$, dimensión $m-r$ |
+
+En la matriz
+
+$$
+A=\begin{pmatrix}1&1\\2&2\end{pmatrix},
+$$
+
+las dos filas dan la misma condición, $x_1+x_2=0$. Así, $N(A)$ es la recta generada por $(1,-1)$, perpendicular a la fila $(1,1)$. Las dos columnas, en cambio, dan la condición $y_1+2y_2=0$. El núcleo izquierdo es la recta generada por $(-2,1)$, perpendicular a la columna $(1,2)$.
+
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/09 Cuatro subespacios fundamentales#Soluciones de un sistema compatible|La solución de norma mínima]]
+
+Si $Ax=b$ es compatible, cualquier solución se puede descomponer como $x=x_L+z$, con $x_L\in L(A)$ y $z\in N(A)$. Como $Az=0$, quitar $z$ deja otra solución: $Ax_L=b$. Esa solución en $L(A)$ es única, pues dos de ellas diferirían en un vector de $L(A)\cap N(A)=\{0\}$.
+
+Las demás soluciones se obtienen añadiendo $z\in N(A)$. Por ortogonalidad,
+
+$$
+\|x_L+z\|^2=\|x_L\|^2+\|z\|^2.
+$$
+
+El mínimo se alcanza únicamente cuando $z=0$.[^ortogonal]
+
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/09 Cuatro subespacios fundamentales#Alcance real y caso complejo|La matriz de Gram en el caso real y complejo]]
+
+En el caso real, $x^TA^TAx=\|Ax\|^2$. Si $A^TAx=0$, esa identidad da $Ax=0$; el otro sentido se obtiene directamente multiplicando $Ax=0$ por $A^T$. Por tanto, $A^TA$ es invertible exactamente cuando las columnas de $A$ son independientes.[^gram]
+
+Para una matriz compleja, el [[Matemáticas/Álgebra lineal/Conjugada transpuesta de una matriz|adjunto]] $A^*=\overline A^T$ sustituye a la traspuesta. Con el producto hermítico se tiene $N(A)=C(A^*)^\perp$, $N(A^*)=C(A)^\perp$ y $x^*A^*Ax=\|Ax\|^2$. Por ejemplo, la columna $(1,i)^T$ da $A^TA=0$ pero $A^*A=2$.[^ortogonal]
+
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/10 Matrices de rango uno#Completitud|Matrices de rango uno]]
+
+*Ampliación del MIT. Desarrollo completo pendiente.*
+
+Si $A$ tiene rango uno, basta elegir una columna no nula $u$: todas las columnas son múltiplos de ella. Si la columna $j$ es $v_j u$, la fila $v^T=(v_1,\ldots,v_n)$ recoge esos múltiplos y $A=uv^T$. Recíprocamente, con $u$ y $v$ no nulos, $uv^T$ tiene como espacio columna el generado por $u$.[^mit-rango-uno]
+
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/11 Grafos, redes y matrices de incidencia#Completitud|Grafos, redes y matrices de incidencia]]
+
+*Ampliación del MIT. Desarrollo completo pendiente.*
+
+Con una fila por arista y una columna por nodo, la fila de la arista $i\to j$ tiene $-1$ en $i$, $1$ en $j$ y ceros en las demás columnas. Para una columna $x$ de potenciales, la entrada correspondiente de $Ax$ es $x_j-x_i$. La ecuación $Ax=0$ pide que el potencial sea constante en cada componente conexa. Si hay $n$ nodos y $c$ componentes, se pueden elegir $c$ constantes y el rango es $n-c$.
+
+Para un vector $y$ de corrientes en las aristas, $A^Ty=0$ expresa que en cada nodo se compensan las corrientes entrantes y salientes. Un ciclo admite una corriente de ese tipo, con signos según la orientación de sus aristas. Con $m$ aristas, el espacio de estas corrientes tiene dimensión $m-n+c$.[^mit-grafos]
+
+## III. Síntesis de bolsillo
 
 | Concepto / símbolo | Definición o criterio |
 |---|---|
@@ -409,10 +506,10 @@ Ejemplo: en $\mathbb R^3$, los planos $xy$ y $xz$ se cortan en el eje $x$ y suma
 | [[Matemáticas/Álgebra lineal/Espacios vectoriales/03 Combinaciones lineales y espacio generado\|Sistema generador]] | Sistema cuyo espacio generado es el espacio considerado. |
 | [[Matemáticas/Álgebra lineal/Espacios vectoriales/03 Combinaciones lineales y espacio generado#Decidir la pertenencia a un generado\|Pertenencia]] $w\in\langle v_i\rangle$ | Existe solución de $A\alpha=w$, con generadores como columnas. |
 | [[Matemáticas/Álgebra lineal/Espacios vectoriales/03 Combinaciones lineales y espacio generado#Operaciones que no cambian el generado\|Igualdad de espacios generados]] | Probar las dos inclusiones verificando los generadores. |
-| [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Sumas y espacios asociados a una matriz#Espacio fila\|Espacio fila]] $L(A)$ | Espacio generado por las filas de $A$; vive en $K^n$. |
-| [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Sumas y espacios asociados a una matriz#Espacio columna\|Espacio columna]] $C(A)$ | Espacio generado por las columnas de $A$; vive en $K^m$. |
-| [[#7. Espacios de filas y columnas\|Base de]] $L(A)$ | Filas no nulas de una forma escalonada por filas. |
-| [[#7. Espacios de filas y columnas\|Base de]] $C(A)$ | Columnas de $A$ original correspondientes a los pivotes. |
+| [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Espacio fila\|Espacio fila]] $L(A)$ | Espacio generado por las filas de $A$; vive en $K^n$. |
+| [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Espacio columna\|Espacio columna]] $C(A)$ | Espacio generado por las columnas de $A$; vive en $K^m$. |
+| [[#13. Rango, dimensión y parámetros\|Base de]] $L(A)$ | Filas no nulas de una forma escalonada por filas. |
+| [[#13. Rango, dimensión y parámetros\|Base de]] $C(A)$ | Columnas de $A$ original correspondientes a los pivotes. |
 | [[Matemáticas/Álgebra lineal/Rango de una matriz\|Rango]] $r(A)$ | Rango o característica: número de pivotes, dimensión de $L(A)$ y $C(A)$. |
 | [[Matemáticas/Álgebra lineal/Matriz ampliada\|Matriz ampliada]] $[A\mid b]$ | Matriz ampliada; compatibilidad si $r(A)=r([A\mid b])$. |
 | [[Matemáticas/Álgebra lineal/Espacios vectoriales/07 Núcleo, imagen, rango y nulidad\|Soluciones homogéneas]] $S_0$ | Conjunto solución del sistema homogéneo $Ax=0$. |
@@ -425,7 +522,7 @@ Ejemplo: en $\mathbb R^3$, los planos $xy$ y $xz$ se cortan en el eje $x$ y suma
 | [[Matemáticas/Álgebra lineal/Determinantes\|Criterio por determinante]] | Los $n$ vectores de $K^n$ colocados como columnas de $A$ son LI si y solo si $\det(A)\ne0$. |
 | [[Matemáticas/Álgebra lineal/Espacios vectoriales/05 Bases y dimensión\|Base]] $B$ | Sistema generador y linealmente independiente. |
 | [[Matemáticas/Álgebra lineal/Espacios vectoriales/06 Coordenadas y cambio de base#La aplicación de coordenadas\|Coordenadas]] $[v]_B$ | Coeficientes únicos de $v$ en la base ordenada $B$. |
-| [[#11. Dimensión\|Base canónica]] | Vectores coordenados $e_i$, matrices $E_{ij}$ o monomios, según el espacio. |
+| [[#12. Dimensión\|Base canónica]] | Vectores coordenados $e_i$, matrices $E_{ij}$ o monomios, según el espacio. |
 | [[Matemáticas/Álgebra lineal/Espacios vectoriales/05 Bases y dimensión#La dimensión está bien definida\|Dimensión]] $\dim V$ | Número de vectores de cualquier base finita de $V$. |
 | [[Matemáticas/Álgebra lineal/Espacios vectoriales/07 Núcleo, imagen, rango y nulidad#El teorema rango-nulidad\|Dimensión del homogéneo]] | $n-r(A)$ si $A$ tiene $n$ columnas. |
 | [[Matemáticas/Álgebra lineal/Espacios vectoriales/08 Suma, intersección y suma directa#La intersección siempre funciona\|Intersección]] $F\cap G$ | Vectores que pertenecen a los dos subespacios. |
@@ -433,8 +530,12 @@ Ejemplo: en $\mathbb R^3$, los planos $xy$ y $xz$ se cortan en el eje $x$ y suma
 | [[Matemáticas/Álgebra lineal/Espacios vectoriales/08 Suma, intersección y suma directa#La fórmula de Grassmann\|Fórmula de dimensiones]] | $\dim(F+G)=\dim F+\dim G-\dim(F\cap G)$ en dimensión finita. |
 | [[Matemáticas/Álgebra lineal/Espacios vectoriales/08 Suma, intersección y suma directa\|Unión]] $F\cup G$ | Unión de conjuntos; no es necesariamente subespacio. |
 | [[Matemáticas/Álgebra lineal/Espacios vectoriales/01 Espacios vectoriales — definición y axiomas#El cuerpo de escalares\|Cuerpo de escalares]] | Debe fijarse antes de comprobar cierre, independencia, base o dimensión. |
+| [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas#Matrices de cambio de base\|Cambio de base]] | La columna $j$ de $P_{C\leftarrow B}$ es $[b_j]_C$. |
+| [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Sumas de subespacios y suma directa#Intersección trivial y unicidad\|Suma directa]] | $F\oplus G$ cuando $F\cap G=\{0_V\}$; cada descomposición es única. |
+| [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Sumas de subespacios y suma directa#Subespacios suplementarios\|Suplementarios]] | $F$ y $G$ son suplementarios en $V$ si $V=F\oplus G$. |
+| [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Núcleo izquierdo\|Núcleo izquierdo]] | $N(A^T)\subseteq\mathbb R^m$ tiene dimensión $m-r(A)$ y es perpendicular a $C(A)$ si $A$ es real. |
 
-## III. Mapa de ejercicios oficiales
+## IV. Mapa de ejercicios oficiales
 
 | Ejercicios | Qué comprobar o calcular |
 |---|---|
@@ -445,17 +546,17 @@ Ejemplo: en $\mathbb R^3$, los planos $xy$ y $xz$ se cortan en el eje $x$ y suma
 | 66–69 | [[#6. Combinación lineal y espacio generado\|Combinaciones lineales]] y sistemas de coeficientes. |
 | 70–71 | [[#6. Combinación lineal y espacio generado\|Pertenencia, igualdad e inclusión de generados]]. |
 | 72–73 | Geometría y [[#7. Espacios de filas y columnas\|espacios de filas y columnas]]. |
-| 74–75 | [[#12. Rango, dimensión y parámetros\|Pertenencia con parámetros]]. |
+| 74–75 | [[#13. Rango, dimensión y parámetros\|Pertenencia con parámetros]]. |
 | 76–77 | [[#8. Descripciones paramétricas e implícitas\|Ecuaciones implícitas]] e intersecciones. |
-| 78–79 | [[#9. Independencia y dependencia lineales\|Independencia]], redundancia y [[#7. Espacios de filas y columnas\|bases por reducción]]. |
+| 78–79 | [[#9. Independencia y dependencia lineales\|Independencia]], redundancia y [[#13. Rango, dimensión y parámetros\|bases por reducción]]. |
 | 80–84 | [[#10. Bases y coordenadas\|Bases de subespacios y comprobación de bases]]. |
 | 85 | Base de matrices y [[#10. Bases y coordenadas\|coordenadas]]. |
 | 86 | [[#6. Combinación lineal y espacio generado\|Espacios generados por funciones]]. |
-| 87–88 | [[#11. Dimensión\|Dimensión real y compleja]]; operaciones no usuales. |
-| 89 | [[#12. Rango, dimensión y parámetros\|Dimensión según un parámetro]]. |
-| 90 | [[#13. Suma e intersección de subespacios\|Bases y dimensiones de suma e intersección]]. |
+| 87–88 | [[#12. Dimensión\|Dimensión real y compleja]]; operaciones no usuales. |
+| 89 | [[#13. Rango, dimensión y parámetros\|Dimensión según un parámetro]]. |
+| 90 | [[#14. Suma e intersección de subespacios\|Bases y dimensiones de suma e intersección]]. |
 
-## IV. Errores frecuentes
+## V. Errores frecuentes
 
 - En axiomas, el neutro y el opuesto dependen de las operaciones; no se presuponen.
 - En subespacios, comprobar pertenencia al espacio ambiente, cero y cierres; un solo contraejemplo refuta, varios ejemplos positivos no demuestran.
@@ -472,6 +573,12 @@ Ejemplo: en $\mathbb R^3$, los planos $xy$ y $xz$ se cortan en el eje $x$ y suma
 ## 📚 Fuentes
 
 [^aulas]: Mário Branco, FCUL, *Álgebra Linear e Geometria Analítica*, aulas 17–20, 2026/2027: Aula 17, pp. 2–3 y 20, tuplas, axiomas y funciones; Aula 18, pp. 2–3 y 14, consecuencias de los axiomas e intersección; Aula 19, pp. 2 y 13, sistemas ordenados y elección del cuerpo; Aula 20, pp. 2–3 y 13, generadores y sistemas de coeficientes. El [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/ejercicios/00 Índice de ejercicios|índice de ejercicios 59–90]] organiza los enunciados correspondientes.
-[^ist]: ULisboa, Instituto Superior Técnico, *Álgebra Linear*, [apuntes integrados](https://fenix.tecnico.ulisboa.pt/downloadFile/563568428979297/ApontamentosInteg.pdf), p. 37, definición 3.1; pp. 46–50, bases, coordenadas, intercambio y dimensión. Respaldo de las definiciones y del argumento de invariancia del número de vectores de una base.
+[^ist]: ULisboa, Instituto Superior Técnico, *Álgebra Linear*, [apuntes integrados](https://fenix.tecnico.ulisboa.pt/downloadFile/563568428979297/ApontamentosInteg.pdf), §§3.1–3.37, pp. 37–53: espacios, subespacios, generado, independencia, bases y dimensión. Respaldo de las definiciones y del argumento de invariancia del número de vectores de una base.
 [^gatech]: Georgia Institute of Technology, *Interactive Linear Algebra*, [§2.7, «Basis and Dimension»](https://textbooks.math.gatech.edu/ila/dimension.html): bases, dimensión y métodos de cálculo mediante reducción.
 [^grassmann]: ULisboa, IST, *Álgebra Linear*, mismos apuntes, p. 239, ejercicio 3.51.21(c): fórmula de dimensiones de la suma, mediante ampliación de una base de la intersección. Se conserva aquí el argumento en forma abreviada.
+
+[^cambio-directa]: Instituto Superior Técnico, *Álgebra Linear*, apuntes citados arriba, §§3.38–3.42, pp. 53–55, y continuación de §3.42: suma directa y cambios de coordenadas.
+[^ortogonal]: Margalit y Rabinoff, *Interactive Linear Algebra*, [§6.2, «Orthogonal Complements»](https://textbooks.math.gatech.edu/ila/orthogonal-complements.html); Instituto Superior Técnico, *Álgebra Linear*, §§4.37 y 7.1, 7.26 y 7.35: soluciones de ecuaciones lineales, producto interno y proyección ortogonal. El ejemplo de tamaño $2\times2$ procede de la nota ampliada del capítulo.
+[^gram]: Margalit y Rabinoff, *Interactive Linear Algebra*, [§6.5, «The Method of Least Squares»](https://textbooks.math.gatech.edu/ila/least-squares.html): relación entre independencia de las columnas e invertibilidad de $A^TA$.
+[^mit-rango-uno]: Gilbert Strang, MIT OpenCourseWare, *18.06SC*, [sesión 11, «Matrix Spaces; Rank 1; Small World Graphs»](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/732789d4b5c1247ccab5faf13b6f29d2_MIT18_06SCF11_Ses1.11sum.pdf), pp. 2–3: rango uno y producto exterior de dos vectores.
+[^mit-grafos]: Gilbert Strang, MIT OpenCourseWare, *18.06SC*, [sesión 12, «Graphs, Networks, Incidence Matrices»](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/d71b25b942dd3dec0ede49d712deb4b0_MIT18_06SCF11_Ses1.12sum.pdf), pp. 1–3: convención de la matriz de incidencia, ciclos, rango y ley de corrientes.

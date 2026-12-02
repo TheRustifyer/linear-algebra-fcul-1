@@ -17,6 +17,7 @@ const languages = JSON.parse(await fs.readFile(path.join(root, ".site/languages.
 const extensions = new Set([".md", ".pdf", ".tex", ".bib", ".png", ".jpg", ".jpeg", ".svg", ".webp", ".gif", ".avif", ".mp3", ".ogg", ".wav", ".mp4", ".webm"]);
 const oldIndex = "Álgebra Lineal y Geometría Analítica — índice de contenidos";
 const vaultPrefix = "Física/Grado/1º/Álgebra Lineal y Geometría Analítica/";
+const privateSourceDir = "course-docs";
 const posix = (p) => p.split(path.sep).join("/");
 const norm = (s) => s.normalize("NFC");
 const decode = (s) => { try { return decodeURIComponent(s); } catch { return s; } };
@@ -29,6 +30,7 @@ async function sources(dir = root) {
   const found = [];
   for (const entry of await fs.readdir(dir, {withFileTypes: true})) {
     if (entry.name.startsWith(".") || ["node_modules", "public"].includes(entry.name)) continue;
+    if (dir === root && entry.name === privateSourceDir) continue;
     const file = path.join(dir, entry.name);
     if (dir === root && entry.name === "README.md") continue; // Repository introduction; the course index is the website home.
     if (entry.isDirectory()) found.push(...await sources(file));
@@ -111,6 +113,9 @@ async function prepare() {
     text = text.replace(/(!?)\[([^\]\n]*)\]\((<[^>]+>|[^)\n]+)\)/g, (all, embed, label, raw) => {
       const url = raw.replace(/^<|>$/g, "");
       if (/^(https?:|mailto:|data:|#)/i.test(url)) return all;
+      // Local course citations keep their label in the public edition.
+      const sourcePath = path.posix.normalize(path.posix.join(path.posix.dirname(entry.source), decode(url.split("#", 1)[0])));
+      if (sourcePath.startsWith(privateSourceDir + "/")) return label;
       const resolved = resolveTarget(url, entry);
       if (!resolved) {
         missing.push({source: entry.source, target: url});

@@ -1,7 +1,8 @@
 ---
 schema: nabla-phi-note/v1
-title: Cuatro subespacios fundamentales
+title: Ortogonalidad
 aliases:
+  - Cuatro subespacios fundamentales
   - Los cuatro subespacios fundamentales de una matriz
   - Espacio nulo izquierdo
 asignatura: Álgebra Lineal y Geometría Analítica
@@ -15,10 +16,9 @@ estado: borrador
 capa: curricular
 alcance: ampliación curricular externa
 requiere:
-  - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Sumas y espacios asociados a una matriz|Sumas y espacios asociados a una matriz]]"
-  - "[[Matemáticas/Álgebra lineal/Espacios vectoriales/07 Núcleo, imagen, rango y nulidad|Núcleo, imagen, rango y nulidad]]"
-desbloquea:
-  - "[[Matemáticas/Álgebra lineal/Espacios vectoriales/09 Aplicaciones lineales|Aplicaciones lineales]]"
+  - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Sumas de subespacios y suma directa|Sumas de subespacios y suma directa]]"
+  - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz|Bases y rango de los espacios asociados a una matriz]]"
+  - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz|Espacios asociados a una matriz]]"
 relacionado:
   - "[[Matemáticas/Álgebra lineal/Matrices|Matrices]]"
 fsrs_goal: Identifica los cuatro subespacios de una matriz y sus espacios ambiente, calcula sus dimensiones y ortogonalidades, justifica la igualdad de rangos y determina cuándo A^T A es invertible y cuál es la única solución en Row(A) para un sistema compatible.
@@ -31,186 +31,22 @@ tags:
 ---
 
 
-# Cuatro subespacios fundamentales
+# Ortogonalidad
 
-Para
-
-$$
-A=\begin{pmatrix}1&1\\2&2\end{pmatrix},
-$$
-
-el producto $Ax$ sólo depende de la suma de las componentes de $x$:
+Si un sistema $Ax=b$ tiene varias soluciones, ¿cuál queda más cerca del origen? La respuesta sale de comparar el núcleo con el espacio fila. La matriz
 
 $$
-Ax=\begin{pmatrix}x_1+x_2\\2(x_1+x_2)\end{pmatrix}.
+A=\begin{pmatrix}1&1\\2&2\end{pmatrix}
 $$
 
-Las salidas están en la recta generada por $(1,2)$, mientras que los vectores $(t,-t)$ se envían a cero. El [[Matemáticas/Álgebra lineal/Espacios vectoriales/07 Núcleo, imagen, rango y nulidad|espacio columna y el núcleo]] describen esas dos condiciones. Al estudiar la [[Matemáticas/Álgebra lineal/Transpuesta de una matriz|traspuesta]] aparecen el espacio fila y el núcleo izquierdo.[^cuatro]
+da un ejemplo sencillo: para $b=(3,6)^T$, las soluciones forman la recta $x_1+x_2=3$. En el [[#Ejemplo trabajado — los cuatro espacios de la matriz inicial|cálculo final]] se ve cómo el espacio fila permite escoger un solo punto de esa recta.
 
 > [!contexto] Ampliación curricular
-> Esta síntesis utiliza ortogonalidad, que pertenece a una unidad posterior del programa. Trabajamos sobre $\mathbb R$ con el producto escalar euclídeo. Las extensiones complejas requieren conjugación, como se precisa al final.
+> Esta ampliación de la unidad 03 usa el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/06 Espacios euclídeos/01 Producto interno, norma y ángulo#Producto interno real|producto interno y la norma]] para relacionar los espacios de una matriz. Trabajamos sobre $\mathbb R$ con el producto escalar euclídeo. Las extensiones complejas requieren conjugación, como se precisa al final.
 
-## Los cuatro subespacios y sus ambientes
+## Complementos ortogonales de los espacios de una matriz
 
-Sea $A\in M_{m\times n}(\mathbb R)$. El producto $x\mapsto Ax$ es una [[Matemáticas/Álgebra lineal/Espacios vectoriales/09 Aplicaciones lineales|aplicación lineal]] de $\mathbb R^n$ a $\mathbb R^m$.
-
-### Espacio columna
-
-> [!definicion] Espacio columna
-> $\operatorname{Col}(A)=\{Ax:x\in\mathbb R^n\}\le\mathbb R^m$ es el generado de las columnas de $A$.
-
-En el ejemplo inicial es $\langle(1,2)\rangle$: $Ax=(x_1+x_2)(1,2)$. Para todo $t\in\mathbb R$, $A(t,0)^T=t(1,2)^T$, de modo que se alcanza la recta completa.
-
-```anki
-deck: Física::Álgebra Lineal::Espacios vectoriales
-tags:
-  - matematicas
-  - algebra-lineal
-  - cuatro-subespacios
----
-> [!note] Pregunta
-> ¿Qué vectores forman el espacio columna de una matriz real $m\times n$?
-===
-> [!important] Respuesta
-> Las salidas $Ax$, equivalentes a las combinaciones de sus columnas. Es un subespacio de $\mathbb R^m$.
-```
-
-### Espacio nulo o núcleo
-
-> [!definicion] Espacio nulo
-> $\operatorname{Nul}(A)=\{x\in\mathbb R^n:Ax=0\}\le\mathbb R^n$.
-
-Para la matriz inicial, $Ax=0$ equivale a $x_1+x_2=0$. Tomando $x_2=t$, obtenemos $x=t(-1,1)$. Por tanto $\operatorname{Nul}(A)=\langle(-1,1)\rangle$.
-
-```anki
-deck: Física::Álgebra Lineal::Espacios vectoriales
-tags:
-  - matematicas
-  - algebra-lineal
-  - cuatro-subespacios
----
-> [!note] Pregunta
-> ¿Qué contiene el núcleo de una matriz y dónde vive?
-===
-> [!important] Respuesta
-> Las soluciones de $Ax=0$; si $A$ tiene $n$ columnas, su núcleo es subespacio de $\mathbb R^n$.
-```
-
-### Espacio fila
-
-> [!definicion] Espacio fila
-> $\operatorname{Row}(A)=\operatorname{Col}(A^T)\le\mathbb R^n$ es el generado de las filas de $A$, interpretadas como vectores de coordenadas.
-
-En el ejemplo, $(2,2)=2(1,1)$, por lo que $\operatorname{Row}(A)=\langle(1,1)\rangle$.
-
-```anki
-deck: Física::Álgebra Lineal::Espacios vectoriales
-tags:
-  - matematicas
-  - algebra-lineal
-  - cuatro-subespacios
----
-> [!note] Pregunta
-> ¿Cómo se relaciona el espacio fila de $A$ con su traspuesta?
-===
-> [!important] Respuesta
-> $\operatorname{Row}(A)=\operatorname{Col}(A^T)\le\mathbb R^n$.
-```
-
-### Núcleo izquierdo
-
-> [!definicion] Núcleo izquierdo
-> El **núcleo izquierdo** de $A$ es
->
-> $$
-> \operatorname{Nul}(A^T)=\{y\in\mathbb R^m:A^Ty=0\}
-> =\{y\in\mathbb R^m:y^TA=0\}.
-> $$
-
-El nombre procede de $y^TA$, donde $y^T$ multiplica por la izquierda. Sus vectores describen relaciones entre filas: $y^TA=\sum_i y_if_i=0$. En el ejemplo, $A^Ty=0$ exige $y_1+2y_2=0$, así que $\operatorname{Nul}(A^T)=\langle(-2,1)\rangle$.[^cuatro]
-
-```anki
-deck: Física::Álgebra Lineal::Espacios vectoriales
-tags:
-  - matematicas
-  - algebra-lineal
-  - cuatro-subespacios
----
-> [!note] Pregunta
-> ¿Qué es el núcleo izquierdo de una matriz real $A$?
-===
-> [!important] Respuesta
-> $\operatorname{Nul}(A^T)=\{y:A^Ty=0\}$, equivalentemente $y^TA=0$. Vive en $\mathbb R^m$ y expresa relaciones entre las filas de $A$.
-```
-
-## Dimensiones y rango
-
-### Rango y nulidad
-
-#### Propiedad
-
-> [!teorema] Rango y nulidad
-> Para $A\in M_{m\times n}(\mathbb R)$ de rango $r$,[^nulidad]
->
-> $$
-> \boxed{\dim\operatorname{Nul}(A)=n-r.}
-> $$
-
-#### Demostración
-
-> [!demostracion] Demostración
-> Sean $k_1,\ldots,k_s$ una base del núcleo. La completamos hasta una base $(k_1,\ldots,k_s,u_1,\ldots,u_t)$ de $\mathbb R^n$, de modo que $s+t=n$.
->
-> Los vectores $Au_1,\ldots,Au_t$ generan $\operatorname{Col}(A)$: al expandir cualquier $x$ en la base anterior y aplicar $A$, desaparecen los términos $Ak_i=0$.
->
-> Son independientes. Si $\sum_j a_jAu_j=0$, entonces $\sum_j a_ju_j$ pertenece al núcleo, por lo que se escribe $\sum_i b_ik_i$. Restar ambas expresiones produce una relación entre los vectores de la base completa. Su independencia fuerza todos los $a_j$ y $b_i$ a cero.
->
-> Así, $(Au_1,\ldots,Au_t)$ es base de la imagen y $t=r$. De $s+t=n$ obtenemos $s=n-r$. $\blacksquare$
-
-
-```anki
-deck: Física::Álgebra Lineal::Espacios vectoriales
-tags:
-  - matematicas
-  - algebra-lineal
-  - cuatro-subespacios
----
-> [!note] Pregunta
-> ¿Qué afirma el teorema rango–nulidad para una matriz con $n$ columnas?
-===
-> [!important] Respuesta
-> $r(A)+\dim\ker A=n$: cuenta la dimensión del dominio, no el número de filas.
-```
-
-### Las cuatro dimensiones
-
-La [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Sumas y espacios asociados a una matriz#Igualdad de los rangos fila y columna|igualdad de rango fila y columna]] da $r(A^T)=r(A)=r$. Aplicando rango–nulidad también a $A^T$, que tiene $m$ columnas, obtenemos:[^cuatro]
-
-| Subespacio | Ambiente | Dimensión |
-|---|---|---|
-| $\operatorname{Row}(A)$ | $\mathbb R^n$ | $r$ |
-| $\operatorname{Nul}(A)$ | $\mathbb R^n$ | $n-r$ |
-| $\operatorname{Col}(A)$ | $\mathbb R^m$ | $r$ |
-| $\operatorname{Nul}(A^T)$ | $\mathbb R^m$ | $m-r$ |
-
-En el **mismo ambiente**, fila y núcleo suman dimensiones $n$; columna y núcleo izquierdo suman dimensiones $m$. Rango–nulidad también suma $\dim\operatorname{Nul}(A)+\dim\operatorname{Col}(A)=n$, aunque esos dos espacios viven en ambientes distintos: esa igualdad numérica no los convierte en una suma directa.
-
-```anki
-id: null
-deck: Física::Álgebra Lineal::Espacios vectoriales
-tags:
-  - matematicas
-  - algebra-lineal
-  - cuatro-subespacios
----
-> [!note] Pregunta
-> Si $A\in M_{m\times n}(\mathbb R)$ tiene rango $r$, ¿cuáles son las dimensiones de $\operatorname{Nul}(A)$ y $\operatorname{Nul}(A^T)$?
-===
-> [!important] Respuesta
-> $\dim\operatorname{Nul}(A)=n-r$ y $\dim\operatorname{Nul}(A^T)=m-r$.
-```
-
-## Ortogonalidad
+Para una matriz real $A$ de tamaño $m\times n$ hay dos pares que podemos comparar. En $\mathbb R^n$ están el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Espacio fila|espacio fila]] y el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Núcleo o espacio nulo|núcleo]]. En $\mathbb R^m$ están el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Espacio columna|espacio columna]] y el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Núcleo izquierdo|núcleo izquierdo]]. Ya conocemos [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz#Las cuatro dimensiones|sus dimensiones]]; el producto escalar permite averiguar cómo quedan situados.[^cuatro]
 
 ### Producto escalar euclídeo
 
@@ -367,36 +203,9 @@ tags:
 
 ### Todas las soluciones difieren en un vector del núcleo
 
-#### Propiedad
+Si $Ax_0=b$, todas las soluciones se obtienen sumando a $x_0$ un elemento del núcleo: $x=x_0+z$, con $z\in N(A)$. La [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/01 Matrices y sistemas/08 Sistemas de ecuaciones lineales#Solución general como particular más homogénea|demostración de la fórmula de solución general]] verifica las dos direcciones.[^soluciones]
 
-> [!teorema] Todas las soluciones difieren en un vector del núcleo
-> Si $Ax_0=b$, el conjunto de soluciones de $Ax=b$ es[^soluciones]
->
-> $$
-> \boxed{x_0+\operatorname{Nul}(A).}
-> $$
-
-#### Demostración
-
-> [!demostracion] Demostración
-> Si $Ax=b$, entonces $A(x-x_0)=b-b=0$, luego $x-x_0$ pertenece al núcleo y $x=x_0+z$ para algún $z\in\operatorname{Nul}(A)$.
->
-> Recíprocamente, para cualquier $z$ del núcleo, $A(x_0+z)=Ax_0+Az=b+0=b$. Así se obtienen todas las soluciones y sólo ellas. $\blacksquare$
-
-
-```anki
-deck: Física::Álgebra Lineal::Espacios vectoriales
-tags:
-  - matematicas
-  - algebra-lineal
-  - cuatro-subespacios
----
-> [!note] Pregunta
-> ¿Cómo se describen todas las soluciones de un sistema compatible a partir de una solución $x_0$?
-===
-> [!important] Respuesta
-> Como $x_0+z$, con $z\in\ker A$. La diferencia entre dos soluciones pertenece al núcleo.
-```
+Con esa descripción podemos buscar una solución con una condición adicional: que pertenezca al espacio fila. La descomposición que sigue permite encontrarla a partir de cualquier solución particular.
 
 ### Descomposición ortogonal del dominio
 
@@ -414,7 +223,7 @@ tags:
 > [!demostracion] Demostración
 > La intersección es trivial: si $x$ está en ambos subespacios, es ortogonal a todo el espacio fila y en particular a sí mismo. Entonces $x^Tx=\sum_i x_i^2=0$, lo que sobre $\mathbb R$ obliga a $x=0$.
 >
-> Las dimensiones suman $r+(n-r)=n$. Por [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Sumas y espacios asociados a una matriz#Dimensión de una suma|Grassmann]], la suma tiene dimensión $n$; como es subespacio de $\mathbb R^n$, coincide con él. La intersección trivial hace que la suma sea directa. $\blacksquare$
+> Si $r=r(A)$, las [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz#Las cuatro dimensiones|dimensiones del espacio fila y del núcleo]] suman $r+(n-r)=n$. Por [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Sumas de subespacios y suma directa#Dimensión de una suma|Grassmann]], la suma tiene dimensión $n$; como es subespacio de $\mathbb R^n$, coincide con él. La intersección trivial hace que la suma sea directa. $\blacksquare$
 
 
 ```anki
@@ -630,15 +439,14 @@ tags:
 
 ### Alcance
 
-Ampliación sobre los espacios de matrices de la unidad 3. Las aulas 17–20 disponibles no contienen esta síntesis ortogonal; su desarrollo se apoya en las fuentes siguientes.
+Ampliación sobre las relaciones ortogonales entre los espacios de una matriz. Las definiciones, las bases y sus dimensiones se recuperan desde las notas correspondientes.
 
 ### Fuentes académicas
 
 [^cuatro]: Gilbert Strang, MIT OpenCourseWare, [*The Four Fundamental Subspaces*, resumen de la sesión 10](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/62a9db9eeab190694d40afe4734068ca_MIT18_06SCF11_Ses1.10sum.pdf), pp. 1–2: definiciones, ambientes, bases y dimensiones. El ejemplo $A=((1,1),(2,2))$ se conserva y calcula aquí.
-[^nulidad]: Instituto Superior Técnico, ULisboa, [*Álgebra Linear*](https://fenix.tecnico.ulisboa.pt/downloadFile/563568428979297/ApontamentosInteg.pdf), teorema 4.28 y demostración por completar una base del núcleo. Se adapta al caso matricial $x\mapsto Ax$.
 [^ortogonal]: Dan Margalit y Joseph Rabinoff, [*Interactive Linear Algebra*, §6.2](https://textbooks.math.gatech.edu/ila/orthogonal-complements.html), proposición sobre el complemento ortogonal de un espacio columna, propiedades de $S^\perp$ y relación con el espacio fila. Adaptación del argumento por productos escalares con generadores; las dimensiones completan la descomposición directa.
-[^soluciones]: IST, §4.37, proposición 4.39: soluciones de una ecuación lineal como solución particular más núcleo. La existencia y unicidad de la solución del espacio fila se deduce aquí de la descomposición ortogonal ya demostrada.
-[^minima]: IST, §7.35, proposición 7.40, p. 173, y argumento pitagórico para el mínimo de distancia, p. 174. La prueba incluida aplica la identidad pitagórica al conjunto de soluciones; se explicita su cálculo y no se atribuye a la fuente el ejemplo numérico.
+[^soluciones]: FCUL, Aula 10, diapositiva 4: solución particular más soluciones del homogéneo. Desarrollo previo en [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/01 Matrices y sistemas/08 Sistemas de ecuaciones lineales#Solución general como particular más homogénea|Solución general como particular más homogénea]]. La existencia y unicidad de la solución del espacio fila se deduce de su descomposición ortogonal. [Aula 10, diap. 4](../course-docs/ALGA-2026-27-AulasTeo-slides-Aula10-Sistemas-impressao.pdf#page=4).
+[^minima]: [Instituto Superior Técnico, *Álgebra Linear*](https://fenix.tecnico.ulisboa.pt/downloadFile/563568428979297/ApontamentosInteg.pdf), §7.35, proposición 7.40, p. 173, y argumento pitagórico para el mínimo de distancia, p. 174. La prueba incluida aplica la identidad pitagórica al conjunto de soluciones; se explicita su cálculo y no se atribuye a la fuente el ejemplo numérico.
 [^gram]: Margalit y Rabinoff, [*Interactive Linear Algebra*, §6.5](https://textbooks.math.gatech.edu/ila/least-squares.html), equivalencia entre columnas independientes e invertibilidad de $A^TA$. La igualdad de núcleos se desarrolla aquí mediante positividad de $\|Ax\|^2$.
 [^complejo]: IST, §7.1, definición del producto interno complejo y §7.35, complemento ortogonal y proyección; el adjunto conjugado adapta las identidades reales a ese producto. El contraejemplo con $(1,i)^T$ se calcula aquí.
 

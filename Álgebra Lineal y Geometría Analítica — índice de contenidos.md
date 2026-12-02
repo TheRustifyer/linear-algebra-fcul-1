@@ -202,13 +202,15 @@ Complemento geométrico externo; no se atribuye a las aulas de determinantes.[^1
 
 ## Unidad 3. Espacios vectoriales
 
-Alcance oficial: espacios vectoriales abstractos, subespacios, bases y dimensión, coordenadas, espacios fila y columna, suma y suma directa y cambio de base.[^1] Las aulas 17–20 disponibles desarrollan axiomas, consecuencias, subespacios, generadores y espacios asociados a matrices. Las bases y el cambio de base se completan con apuntes académicos de ULisboa; la síntesis ortogonal de la nota 06 queda como ampliación.[^ev3]
+Alcance oficial: espacios vectoriales abstractos, subespacios, bases y dimensión, coordenadas, espacios fila y columna, suma y suma directa y cambio de base.[^1] Las aulas 17–20 desarrollan axiomas, consecuencias, subespacios, generadores y los primeros espacios asociados a matrices.[^ev3] El recorrido continúa con independencia, bases y dimensión, después bases de los espacios asociados a matrices y, finalmente, sumas de subespacios, siguiendo las aulas 21–24.[^ev-orden] La síntesis ortogonal de la nota 09 queda como ampliación.
+
+[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/Resumen - Espacios Vectoriales ALGA I|Resumen de espacios vectoriales]] · teoría, criterios de cálculo y guía de los ejercicios 59–90.
 
 ### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/01 Espacios vectoriales y axiomas|Espacios vectoriales y axiomas]]
 
 * [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/01 Espacios vectoriales y axiomas#Conjunto, escalares y operaciones|Distinguir el cuerpo, el conjunto de vectores y los dominios de las dos operaciones.]]
 * [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/01 Espacios vectoriales y axiomas#Los ocho axiomas|Enunciar A1–A4 y E1–E4 y distinguir los dos ceros y las dos distributividades.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/01 Espacios vectoriales y axiomas#Polinomios y funciones|Reconocer espacios de matrices, polinomios y funciones con sus operaciones.]]
+* [ ] Reconocer [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/01 Espacios vectoriales y axiomas#Espacios de coordenadas y matrices|espacios de matrices]] y [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/01 Espacios vectoriales y axiomas#Polinomios y funciones|espacios de polinomios y funciones]] con sus operaciones.
 * [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/01 Espacios vectoriales y axiomas#El cuerpo forma parte de la estructura|Comparar las estructuras real y compleja y localizar un fallo de cierre.]]
 * [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/01 Espacios vectoriales y axiomas#Comprobar y descartar una estructura|Comprobar axiomas o exhibir un contraejemplo concreto.]]
 
@@ -233,50 +235,78 @@ flowchart LR
     click C "https://prometeo.matem.unam.mx/recursos/VariosNiveles/iCartesiLibri/recursos/Algebra_Lineal_Interactiva/index.html" "Abrir recurso de la UNAM"
 ```
 
-### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios y espacio generado|Subespacios y espacio generado]]
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios vectoriales|Subespacios vectoriales]]
 
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios y espacio generado#Subespacios: operaciones heredadas|Definir subespacio y demostrar sus criterios equivalentes.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios y espacio generado#Comprobar condiciones y encontrar un fallo|Verificar cierres con vectores arbitrarios y refutar mediante un testigo.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios y espacio generado#Combinaciones lineales|Distinguir sistema ordenado, coeficientes y combinación lineal; reconocer su posible falta de unicidad.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios y espacio generado#Espacio generado|Probar la propiedad mínima y justificar por qué los polinomios sin cota no son finitamente generados.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios y espacio generado#Comparar y simplificar generadores|Demostrar los criterios de inclusión e igualdad; resolver los TPC de eliminación y transformaciones de generadores.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios y espacio generado#Pertenencia: convertir la pregunta en un sistema|Relacionar pertenencia, compatibilidad e igualdad de rangos y resolver el TPC de las aulas 19–20.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios y espacio generado#Intersecciones y uniones|Resolver el TPC de intersección y explicar cuándo una unión es subespacio.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios vectoriales#Subespacios: operaciones heredadas|Definir subespacio y demostrar sus criterios equivalentes.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios vectoriales#Comprobar condiciones y encontrar un fallo|Verificar cierres con vectores arbitrarios y refutar mediante un testigo.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios vectoriales#Intersecciones y uniones|Resolver el TPC de intersección y explicar cuándo una unión es subespacio.]]
+
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado|Combinaciones lineales y espacio generado]]
+
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Combinación lineal|Distinguir sistema ordenado, coeficientes y combinación lineal; reconocer su posible falta de unicidad.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Subespacio vectorial generado|Probar la propiedad mínima y justificar por qué los polinomios sin cota no son finitamente generados.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Comparar y simplificar generadores|Demostrar los criterios de inclusión e igualdad; resolver los TPC de eliminación y transformaciones de generadores.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Pertenencia: convertir la pregunta en un sistema|Relacionar pertenencia, compatibilidad e igualdad de rangos y resolver el TPC de las aulas 19–20.]]
 
 > [!note] Criterios y tareas de generadores
-> Los criterios de [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios y espacio generado#Inclusión de espacios generados|inclusión]] e [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios y espacio generado#Igualdad de espacios generados|igualdad]] son consecuencias del curso, no TPC asignados. La [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios y espacio generado#Eliminar un generador redundante|eliminación de un generador]] sí lleva ese encargo. Para los polinomios sin cota de grado se pide una justificación, sin el rótulo TPC.[^alcance-generadores]
+> Los criterios de [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Inclusión de espacios generados|inclusión]] e [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Igualdad de espacios generados|igualdad]] son consecuencias del curso, no TPC asignados. La [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Eliminar un generador redundante|eliminación de un generador]] sí lleva ese encargo. Para los polinomios sin cota de grado se pide una justificación, sin el rótulo TPC.[^alcance-generadores]
 
-### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Independencia, bases y coordenadas|Independencia, bases y coordenadas]]
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz|Espacios asociados a una matriz]]
 
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Independencia, bases y coordenadas#Dependencia e independencia lineal|Decidir independencia y dependencia mediante relaciones no triviales o sistemas homogéneos.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Independencia, bases y coordenadas#Bases y construcción|Extraer bases y completar listas independientes justificando cada incorporación.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Independencia, bases y coordenadas#Dimensión|Demostrar la cota de intercambio y la igualdad de longitudes de las bases; calcular dimensiones.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Independencia, bases y coordenadas#Coordenadas en una base|Demostrar existencia y unicidad y calcular columnas de coordenadas.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Independencia, bases y coordenadas#Matrices de cambio de base|Construir las columnas, fijar el sentido del cambio y demostrar composición e inversa.]]
+Aula 20 · sistemas homogéneos, espacios nulo, fila y columna y conservación por operaciones elementales.[^ev-orden]
 
-### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Sumas y espacios asociados a una matriz|Sumas y espacios asociados a una matriz]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Núcleo, filas y columnas|Definir núcleo, espacio fila y espacio columna; distinguir sus espacios ambientes y las operaciones que conservan cada generado.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#El conjunto solución de un sistema homogéneo|Justificar que las soluciones de un homogéneo forman un subespacio y obtener un generador por variable libre.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Núcleo izquierdo|Ampliación MIT: interpretar el núcleo izquierdo mediante las relaciones lineales entre filas.]]
 
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Sumas y espacios asociados a una matriz#Suma e intersección|Calcular sumas reuniendo generadores e intersecciones mediante condiciones simultáneas.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Sumas y espacios asociados a una matriz#Suma directa|Demostrar la equivalencia entre unicidad e intersección trivial y distinguir suplementariedad.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Sumas y espacios asociados a una matriz#Fórmula de Grassmann|Demostrar Grassmann por extensión de bases y aplicarla con dimensiones finitas.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Sumas y espacios asociados a una matriz#Espacios asociados a una matriz|Calcular núcleo, fila, columna y rango; distinguir ambientes, notaciones e invariancias.]]
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas|Independencia, bases y coordenadas]]
 
-### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Cuatro subespacios fundamentales|Ampliación — Cuatro subespacios fundamentales]]
+Independencia, bases, coordenadas y dimensión · aulas 21–23. Matrices de cambio de coordenadas · ampliación a partir del IST.[^ev-orden]
 
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Cuatro subespacios fundamentales#Los cuatro subespacios y sus ambientes|Identificar columna, núcleo, fila y núcleo izquierdo en sus espacios respectivos.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Cuatro subespacios fundamentales#Dimensiones y rango|Demostrar rango–nulidad y obtener las cuatro dimensiones.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Cuatro subespacios fundamentales#Ortogonalidad|Justificar las relaciones ortogonales por productos con filas o columnas.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Cuatro subespacios fundamentales#Soluciones de un sistema compatible|Obtener la solución única del espacio fila y demostrar que tiene norma mínima.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Cuatro subespacios fundamentales#Invertibilidad de $A^TA$|Justificar la igualdad de núcleos y el criterio de rango completo por columnas.]]
-* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Cuatro subespacios fundamentales#Alcance real y caso complejo|Usar el adjunto y el producto hermítico para matrices complejas.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas#Dependencia e independencia lineal|Decidir independencia y dependencia mediante relaciones no triviales o sistemas homogéneos.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas#Ceros, repeticiones y sublistas|Aplicar los criterios de dependencia e independencia al encontrar ceros, repeticiones o al añadir, retirar y reordenar vectores.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas#Bases y construcción|Extraer bases y completar listas independientes justificando cada incorporación.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas#Dimensión|Demostrar la cota de intercambio y la igualdad de longitudes de las bases; calcular dimensiones.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas#Sustituir un generador|Sustituir un generador conservando el subespacio generado.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas#Dimensión de un subespacio|Comparar dimensiones de subespacios y justificar el caso de igualdad.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas#Coordenadas en una base|Demostrar existencia y unicidad y calcular columnas de coordenadas.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas#Matrices de cambio de base|Ampliación IST: construir la matriz de cambio de base y demostrar composición e inversa.]]
 
-### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Matrices de rango uno|Matrices de rango uno]] · pendiente
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz|Bases y rango de los espacios asociados a una matriz]]
+
+Aula 23, segunda parte · después de definir independencia, bases y dimensión.[^ev-orden]
+
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz#Igualdad de los rangos fila y columna|Relacionar el rango con las dimensiones de los espacios fila y columna y con el rango de la traspuesta.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz#Bases por reducción|Obtener bases de los espacios fila y columna mediante reducción y elegir las columnas en la matriz original.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz#Dimensión y base del núcleo|Demostrar que las variables libres dan una base y que la dimensión del núcleo es el número de columnas menos el rango.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz#Multiplicación por la derecha|Expresar una operación elemental por columnas como producto por la derecha.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz#Las cuatro dimensiones|Ampliación MIT: obtener las cuatro dimensiones a partir del rango de la matriz y de su traspuesta.]]
+
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Sumas de subespacios y suma directa|Sumas de subespacios y suma directa]]
+
+Aula 24 · suma, suma directa, suplementarios y teorema de las dimensiones.[^ev-orden]
+
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Sumas de subespacios y suma directa#Suma e intersección|Calcular sumas reuniendo generadores e intersecciones mediante condiciones simultáneas.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Sumas de subespacios y suma directa#Propiedades de la suma|Demostrar el cierre y las propiedades de la suma de subespacios.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Sumas de subespacios y suma directa#Suma directa|Demostrar la equivalencia entre unicidad e intersección trivial y distinguir suplementariedad.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Sumas de subespacios y suma directa#Bases y dimensión de una suma directa|Reconocer una suma directa por sus bases o sus dimensiones.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Sumas de subespacios y suma directa#Construir un suplementario|Construir un suplementario completando una base.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Sumas de subespacios y suma directa#Fórmula de Grassmann|Demostrar Grassmann por extensión de bases y aplicarla con dimensiones finitas.]]
+
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/09 Cuatro subespacios fundamentales|Ampliación — Ortogonalidad]]
+
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/09 Cuatro subespacios fundamentales#Complementos ortogonales de los espacios de una matriz|Justificar las relaciones ortogonales por productos con filas o columnas.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/09 Cuatro subespacios fundamentales#Soluciones de un sistema compatible|Obtener la solución única del espacio fila y demostrar que tiene norma mínima.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/09 Cuatro subespacios fundamentales#Invertibilidad de $A^TA$|Justificar la igualdad de núcleos y el criterio de rango completo por columnas.]]
+* [ ] [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/09 Cuatro subespacios fundamentales#Alcance real y caso complejo|Usar el adjunto y el producto hermítico para matrices complejas.]]
+
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/10 Matrices de rango uno|Matrices de rango uno]] · pendiente
 
 Ampliación del currículo del MIT.[^mit-rango-uno]
 
 * [ ] Representar matrices de rango uno mediante productos exteriores.
 
-### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Grafos, redes y matrices de incidencia|Grafos, redes y matrices de incidencia]] · pendiente
+### [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/11 Grafos, redes y matrices de incidencia|Grafos, redes y matrices de incidencia]] · pendiente
 
 Ampliación del currículo del MIT.[^mit-grafos]
 
@@ -623,3 +653,5 @@ La bibliografía oficial de FCUL se recoge en las fichas de 2025/2026 y 2026/202
 [^alcance-determinantes]: FCUL, aula 14, diapositivas 12 y 13: aditividad por filas y columnas, por separado; diapositiva 14: homogeneidad en filas y columnas en una sola proposición TPC. Aula 15, diapositiva 9: un único TPC para filas y columnas proporcionales.
 
 [^alcance-generadores]: FCUL, aula 20, diapositiva 2: criterios de inclusión/igualdad como consecuencias inmediatas, seguidos de una proposición TPC de eliminación de generador redundante. Aula 19, diapositiva 14: encargo «justifique» sobre $\mathbb R[x]$, sin rótulo TPC.
+
+[^ev-orden]: FCUL, *ALGA 2026/27*: Aula 20, «Subespaços de $K^n$», diapositivas 5–12; Aula 21, «Independência linear — Base», diapositiva 6 para independencia y rango, 7 para el TPC de un solo vector, 10 para sublistas y 11–16 para bases; Aula 22 y Aula 23, primera parte, «Bases e dimensão»; Aula 23, segunda parte, «Subespaços de $K^n$», diapositivas 2–15 para bases y rango de los espacios asociados; Aula 24, «Soma de subespaços», para suma, suma directa y suplementarios.

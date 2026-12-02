@@ -367,3 +367,63 @@ tags:
 
 ^sistema-homogeneo
 
+## Espacios vectoriales — dimensión y cuerpo de escalares
+
+[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/01 Espacios vectoriales y axiomas#El cuerpo forma parte de la estructura|Desarrollo del concepto]].
+
+```anki
+deck: Física::Álgebra Lineal::Espacios vectoriales
+tags:
+  - matematicas
+  - algebra-lineal
+  - espacios-vectoriales
+---
+> [!note] Pregunta
+> ¿Qué dimensiones tiene $\mathbb C$ sobre $\mathbb C$ y sobre $\mathbb R$?
+===
+> [!important] Respuesta
+> Dimensión compleja $1$, con base $(1)$; dimensión real $2$, con base $(1,i)$.
+```
+
+^espacios-dimension-cuerpo
+
+## Espacios asociados — núcleo izquierdo
+
+[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Núcleo izquierdo|Desarrollo del concepto]].
+
+```anki
+deck: Física::Álgebra Lineal::Espacios vectoriales
+tags:
+  - matematicas
+  - algebra-lineal
+  - cuatro-subespacios
+---
+> [!note] Pregunta
+> ¿Qué es el núcleo izquierdo de una matriz real $A$?
+===
+> [!important] Respuesta
+> $\operatorname{Nul}(A^T)=\{y:A^Ty=0\}$, equivalentemente $y^TA=0$. Vive en $\mathbb R^m$ y expresa relaciones entre las filas de $A$.
+```
+
+^nucleo-izquierdo
+
+## Espacios asociados — cuatro dimensiones
+
+[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz#Las cuatro dimensiones|Desarrollo del concepto]].
+
+```anki
+id: null
+deck: Física::Álgebra Lineal::Espacios vectoriales
+tags:
+  - matematicas
+  - algebra-lineal
+  - cuatro-subespacios
+---
+> [!note] Pregunta
+> Si $A\in M_{m\times n}(\mathbb R)$ tiene rango $r$, ¿cuáles son las dimensiones de $\operatorname{Nul}(A)$ y $\operatorname{Nul}(A^T)$?
+===
+> [!important] Respuesta
+> $\dim\operatorname{Nul}(A)=n-r$ y $\dim\operatorname{Nul}(A^T)=m-r$.
+```
+
+^cuatro-dimensiones

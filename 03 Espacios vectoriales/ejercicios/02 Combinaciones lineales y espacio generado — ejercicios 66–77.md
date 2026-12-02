@@ -9,7 +9,7 @@ nivel: universitario-introductorio
 estado: revisado
 fsrs_goal: Decide pertenencias mediante sistemas de coeficientes en vectores, polinomios, matrices y funciones; compara espacios generados, distingue todos los casos de parámetros y transforma generadores en ecuaciones para calcular intersecciones.
 requiere:
-  - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios y espacio generado|Subespacios y espacio generado]]"
+  - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado|Combinaciones lineales y espacio generado]]"
   - "[[Matemáticas/Álgebra lineal/Espacios vectoriales/03 Combinaciones lineales y espacio generado|Combinaciones lineales y espacio generado]]"
 relacionado:
   - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/ejercicios/01 Axiomas y subespacios — ejercicios 59–65|Ejercicios 59–65]]"

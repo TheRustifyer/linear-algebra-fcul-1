@@ -606,12 +606,12 @@ tags:
 
 ### Material base
 
-[^aditivos]: FCUL, *ALGA 2026/27*, Aula 17, 26/10/2026, diapositivas 9 y 11. Pruebas de unicidad del neutro y del opuesto. Adaptación a la suma vectorial; coinciden con los argumentos de IST, pp. 37–38 y solución del ejercicio 3.51.8(iv), p. 228.
-[^cero-vector]: Aula 18, 28/10/2026, diapositivas 2–3, propiedad 1: prueba incluida en las slides, adaptada usando la cancelación previamente demostrada; también publicada en IST, solución del ejercicio 3.51.8(iii), p. 228.
-[^cero-escalar]: Misma fuente, diapositiva 3, propiedad 2: TPC resuelto. Adaptación de IST, solución del ejercicio 3.51.8(ii), p. 228; mismo argumento en Nicholson, teorema 6.1.3(1).
-[^signos]: Misma fuente, diapositiva 4, propiedad 3. La primera igualdad se demuestra en la fuente; la igualdad con $\lambda(-v)$ se deja como TPC. Aquí se desarrolla por distributividad y unicidad del opuesto.
+[^aditivos]: FCUL, *ALGA 2026/27*, Aula 17, 26/10/2026, diapositivas 9 y 11. Pruebas de unicidad del neutro y del opuesto. Adaptación a la suma vectorial; coinciden con los argumentos de IST, pp. 37–38 y solución del ejercicio 3.51.8(iv), p. 228. [Aula 17, diap. 9](../course-docs/Aula%2017%20-%20Espa%C3%A7os%20vetoriais.pdf#page=9).
+[^cero-vector]: Aula 18, 28/10/2026, diapositivas 2–3, propiedad 1: prueba incluida en las slides, adaptada usando la cancelación previamente demostrada; también publicada en IST, solución del ejercicio 3.51.8(iii), p. 228. [Aula 18, diap. 2](../course-docs/Aula%2018%20-%20Subespa%C3%A7os%20vetoriais.pdf#page=2).
+[^cero-escalar]: Misma fuente, diapositiva 3, propiedad 2: TPC resuelto. Adaptación de IST, solución del ejercicio 3.51.8(ii), p. 228; mismo argumento en Nicholson, teorema 6.1.3(1). [Aula 18, diap. 3](../course-docs/Aula%2018%20-%20Subespa%C3%A7os%20vetoriais.pdf#page=3).
+[^signos]: Misma fuente, diapositiva 4, propiedad 3. La primera igualdad se demuestra en la fuente; la igualdad con $\lambda(-v)$ se deja como TPC. Aquí se desarrolla por distributividad y unicidad del opuesto. [Aula 18, diap. 4](../course-docs/Aula%2018%20-%20Subespa%C3%A7os%20vetoriais.pdf#page=4).
 [^diferencias]: Misma fuente, diapositiva 4, propiedades 4–5: ambos TPC resueltos mediante definición de resta, distributividad y reglas de signos.
-[^producto-nulo]: Misma fuente, diapositiva 5: prueba incluida. Adaptación del argumento por inverso escalar, también publicado por Nicholson, teorema 6.1.3(3).
+[^producto-nulo]: Misma fuente, diapositiva 5: prueba incluida. Adaptación del argumento por inverso escalar, también publicado por Nicholson, teorema 6.1.3(3). [Aula 18, diap. 5](../course-docs/Aula%2018%20-%20Subespa%C3%A7os%20vetoriais.pdf#page=5).
 
 ### Contraste y procedencia de los desarrollos
 

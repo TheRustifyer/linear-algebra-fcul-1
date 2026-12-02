@@ -1,0 +1,507 @@
+Determine whether each of the following sets, equipped with the
+indicated operations, is a real vector space.
+
+\begin{enumerate}[label=\alph*)]
+
+    \item $\mathbb{R}^{+}$ equipped with the binary operation
+    $\oplus$ and scalar multiplication $\otimes$ defined by
+
+    $$
+        x\oplus y=xy,
+        \qquad
+        \alpha\otimes x=x^\alpha,
+    $$
+
+    for all $x,y\in\mathbb{R}^{+}$ and $\alpha\in\mathbb{R}$.
+
+    \begin{answer}
+
+        Both operations are closed in $\mathbb{R}^{+}$, since
+        $xy>0$ and $x^\alpha>0$.
+
+        \textbf{(A1) Commutativity}
+
+        $$
+            x\oplus y=xy=yx=y\oplus x.
+        $$
+
+        \textbf{(A2) Associativity}
+
+        $$
+            \begin{aligned}
+                (x\oplus y)\oplus z
+                &=(xy)z\\
+                &=x(yz)\\
+                &=x\oplus(y\oplus z).
+            \end{aligned}
+        $$
+
+        \textbf{(A3) Existence of a neutral element}
+
+        We seek $w\in\mathbb{R}^{+}$ such that
+        $x\oplus w=w\oplus x=x$ for every $x\in\mathbb{R}^{+}$.
+
+        $$
+            x\oplus w=x
+            \iff xw=x
+            \iff w=\frac{x}{x}=1.
+        $$
+
+        Since $1\in\mathbb{R}^{+}$,
+
+        $$
+            x\oplus 1=x\cdot 1=1\cdot x=1\oplus x=x.
+        $$
+
+        Therefore, $\boxed{0_V=1}$.
+
+        {\color{red}
+        The zero vector is the neutral element of vector addition,
+        not necessarily the number zero.
+        }
+
+        \textbf{(A4) Existence of an additive inverse}
+
+        For each $x\in\mathbb{R}^{+}$, we seek
+        $w\in\mathbb{R}^{+}$ such that
+        $x\oplus w=w\oplus x=0_V$.
+
+        Since $0_V=1$,
+
+        $$
+            x\oplus w=0_V
+            \iff xw=1
+            \iff w=\frac{1}{x}.
+        $$
+
+        Since $x>0$, we have $\frac{1}{x}\in\mathbb{R}^{+}$.
+
+        $$
+            x\oplus\frac{1}{x}
+            =x\cdot\frac{1}{x}
+            =1
+            =0_V.
+        $$
+
+        By (A1), $\frac{1}{x}\oplus x=0_V$.
+        Therefore, $\boxed{x'=\frac{1}{x}}$.
+
+        \textbf{(E1) Compatibility of scalar multiplication}
+
+        $$
+            \begin{aligned}
+                (\alpha\beta)\otimes x
+                &=x^{\alpha\beta}\\
+                &=(x^\beta)^\alpha\\
+                &=\alpha\otimes(x^\beta)\\
+                &=\alpha\otimes(\beta\otimes x).
+            \end{aligned}
+        $$
+
+        \textbf{(E2) Distributivity over vector addition}
+
+        $$
+            \begin{aligned}
+                \alpha\otimes(x\oplus y)
+                &=\alpha\otimes(xy)\\
+                &=(xy)^\alpha\\
+                &=x^\alpha y^\alpha\\
+                &=x^\alpha\oplus y^\alpha\\
+                &=(\alpha\otimes x)\oplus(\alpha\otimes y).
+            \end{aligned}
+        $$
+
+        \textbf{(E3) Distributivity over scalar addition}
+
+        $$
+            \begin{aligned}
+                (\alpha+\beta)\otimes x
+                &=x^{\alpha+\beta}\\
+                &=x^\alpha x^\beta\\
+                &=x^\alpha\oplus x^\beta\\
+                &=(\alpha\otimes x)\oplus(\beta\otimes x).
+            \end{aligned}
+        $$
+
+        {\color{red}
+        In (E2), the addition inside the parentheses is vector
+        addition. In (E3), it is scalar addition.
+        Operations between scalars remain the usual arithmetic
+        operations of the field $K$.
+        }
+
+        \textbf{(E4) Scalar identity}
+
+        $$
+            1_K\otimes x=x^1=x.
+        $$
+
+        Since all eight axioms are satisfied,
+        $\mathbb{R}^{+}$ equipped with these operations
+        is a real vector space.
+
+    \end{answer}
+
+
+    \item $\mathbb{R}$ equipped with the usual addition
+    and scalar multiplication $\otimes$ defined by
+
+    $$
+        \alpha\otimes x=\alpha^2x,
+    $$
+
+    for all $x\in\mathbb{R}$ and $\alpha\in\mathbb{R}$.
+
+    \begin{answer}
+
+        The usual addition satisfies (A1)--(A4).
+
+        \textbf{(E1)}
+
+        $$
+            \begin{aligned}
+                (\alpha\beta)\otimes x
+                &=(\alpha\beta)^2x\\
+                &=\alpha^2(\beta^2x)\\
+                &=\alpha\otimes(\beta\otimes x).
+            \end{aligned}
+        $$
+
+        \textbf{(E2)}
+
+        $$
+            \begin{aligned}
+                \alpha\otimes(x+y)
+                &=\alpha^2(x+y)\\
+                &=\alpha^2x+\alpha^2y\\
+                &=(\alpha\otimes x)+(\alpha\otimes y).
+            \end{aligned}
+        $$
+
+        \textbf{(E3)}
+
+        $$
+            (\alpha+\beta)\otimes x
+            =\alpha^2x+2\alpha\beta x+\beta^2x,
+        $$
+
+        whereas
+
+        $$
+            (\alpha\otimes x)+(\beta\otimes x)
+            =\alpha^2x+\beta^2x.
+        $$
+
+        Equality requires $2\alpha\beta x=0$,
+        which does not hold in general.
+
+        Taking $\alpha=\beta=x=1$,
+
+        $$
+            (1+1)\otimes 1=4
+            \neq 2=(1\otimes 1)+(1\otimes 1).
+        $$
+
+        Since (E3) fails, $\mathbb{R}$ equipped with these
+        operations is not a real vector space.
+
+    \end{answer}
+
+
+    \item $\mathbb{R}^{2}$ equipped with the usual addition
+    and scalar multiplication $\otimes$ defined by
+
+    $$
+        \alpha\otimes(x,y)=(\alpha x,0),
+    $$
+
+    for all $x,y,\alpha\in\mathbb{R}$.
+
+    \begin{answer}
+
+        The usual addition satisfies (A1)--(A4).
+
+        \textbf{(E1)}
+
+        $$
+            \begin{aligned}
+                (\alpha\beta)\otimes(x,y)
+                &=(\alpha\beta x,0)\\
+                &=\alpha\otimes(\beta x,0)\\
+                &=\alpha\otimes(\beta\otimes(x,y)).
+            \end{aligned}
+        $$
+
+        \textbf{(E2)}
+
+        Let $u=(x_1,y_1)$ and $v=(x_2,y_2)$.
+
+        $$
+            \begin{aligned}
+                \alpha\otimes(u+v)
+                &=(\alpha(x_1+x_2),0)\\
+                &=(\alpha x_1,0)+(\alpha x_2,0)\\
+                &=(\alpha\otimes u)+(\alpha\otimes v).
+            \end{aligned}
+        $$
+
+        \textbf{(E3)}
+
+        $$
+            \begin{aligned}
+                (\alpha+\beta)\otimes(x,y)
+                &=((\alpha+\beta)x,0)\\
+                &=(\alpha x,0)+(\beta x,0)\\
+                &=(\alpha\otimes(x,y))+(\beta\otimes(x,y)).
+            \end{aligned}
+        $$
+
+        \textbf{(E4)}
+
+        $$
+            1_K\otimes(x,y)=(x,0).
+        $$
+
+        Therefore,
+
+        $$
+            1_K\otimes(x,y)=(x,y)\iff y=0.
+        $$
+
+        Taking $(x,y)=(0,1)$,
+
+        $$
+            1_K\otimes(0,1)=(0,0)\neq(0,1).
+        $$
+
+        Since (E4) fails, $\mathbb{R}^{2}$ equipped with these
+        operations is not a real vector space.
+
+    \end{answer}
+
+
+    \item $\mathbb{R}^{2}$ equipped with the usual addition
+    and scalar multiplication $\otimes$ defined by
+
+    $$
+        \alpha\otimes(x,y)=(\alpha x,y),
+    $$
+
+    for all $x,y,\alpha\in\mathbb{R}$.
+
+    \begin{answer}
+
+        The usual addition satisfies (A1)--(A4).
+
+        \textbf{(E1)}
+
+        $$
+            \begin{aligned}
+                (\alpha\beta)\otimes(x,y)
+                &=(\alpha\beta x,y)\\
+                &=\alpha\otimes(\beta x,y)\\
+                &=\alpha\otimes(\beta\otimes(x,y)).
+            \end{aligned}
+        $$
+
+        \textbf{(E2)}
+
+        Let $u=(x_1,y_1)$ and $v=(x_2,y_2)$.
+
+        $$
+            \begin{aligned}
+                \alpha\otimes(u+v)
+                &=(\alpha(x_1+x_2),y_1+y_2)\\
+                &=(\alpha x_1,y_1)+(\alpha x_2,y_2)\\
+                &=(\alpha\otimes u)+(\alpha\otimes v).
+            \end{aligned}
+        $$
+
+        \textbf{(E3)}
+
+        $$
+            (\alpha+\beta)\otimes(x,y)
+            =(\alpha x+\beta x,y),
+        $$
+
+        whereas
+
+        $$
+            \begin{aligned}
+                (\alpha\otimes(x,y))+(\beta\otimes(x,y))
+                &=(\alpha x,y)+(\beta x,y)\\
+                &=(\alpha x+\beta x,2y).
+            \end{aligned}
+        $$
+
+        Equality requires
+
+        $$
+            y=2y\iff y=0.
+        $$
+
+        Taking $\alpha=\beta=1$ and $u=(0,1)$,
+
+        $$
+            (1+1)\otimes u=(0,1)
+            \neq(0,2)=(1\otimes u)+(1\otimes u).
+        $$
+
+        Since (E3) fails, $\mathbb{R}^{2}$ equipped with these
+        operations is not a real vector space.
+
+    \end{answer}
+
+
+    \item The set $\mathbb{R}^{\mathbb{N}}$ of all sequences
+    of real numbers, equipped with the usual addition and
+    scalar multiplication:
+
+    $$
+        (x_n)_{n\in\mathbb{N}}+(y_n)_{n\in\mathbb{N}}
+        =(x_n+y_n)_{n\in\mathbb{N}},
+    $$
+
+    $$
+        \alpha(x_n)_{n\in\mathbb{N}}
+        =(\alpha x_n)_{n\in\mathbb{N}},
+    $$
+
+    for all sequences $(x_n)_{n\in\mathbb{N}}$,
+    $(y_n)_{n\in\mathbb{N}}$ of real numbers and every
+    $\alpha\in\mathbb{R}$.
+
+    \begin{answer}
+
+        Let
+
+        $$
+            u=(x_n)_{n\in\mathbb{N}},
+            \quad
+            v=(y_n)_{n\in\mathbb{N}},
+            \quad
+            w=(z_n)_{n\in\mathbb{N}}.
+        $$
+
+        \textbf{(A1) Commutativity}
+
+        $$
+            \begin{aligned}
+                u+v
+                &=(x_n+y_n)_{n\in\mathbb{N}}\\
+                &=(y_n+x_n)_{n\in\mathbb{N}}\\
+                &=v+u.
+            \end{aligned}
+        $$
+
+        \textbf{(A2) Associativity}
+
+        $$
+            \begin{aligned}
+                (u+v)+w
+                &=((x_n+y_n)+z_n)_{n\in\mathbb{N}}\\
+                &=(x_n+(y_n+z_n))_{n\in\mathbb{N}}\\
+                &=u+(v+w).
+            \end{aligned}
+        $$
+
+        \textbf{(A3) Existence of a neutral element}
+
+        We seek $e=(e_n)_{n\in\mathbb{N}}$ such that
+        $u+e=e+u=u$ for every $u\in\mathbb{R}^{\mathbb{N}}$.
+
+        $$
+            \begin{aligned}
+                u+e=u
+                &\iff x_n+e_n=x_n,\quad\forall n\in\mathbb{N}\\
+                &\iff e_n=0,\quad\forall n\in\mathbb{N}.
+            \end{aligned}
+        $$
+
+        Taking $e=(0)_{n\in\mathbb{N}}$,
+
+        $$
+            u+e=(x_n+0)_{n\in\mathbb{N}}=u.
+        $$
+
+        By (A1), $e+u=u$. Therefore,
+
+        $$
+            \boxed{0_V=(0)_{n\in\mathbb{N}}}.
+        $$
+
+        \textbf{(A4) Existence of an additive inverse}
+
+        For each $u$, we seek $u'=(t_n)_{n\in\mathbb{N}}$
+        such that $u+u'=u'+u=0_V$.
+
+        $$
+            \begin{aligned}
+                u+u'=0_V
+                &\iff x_n+t_n=0,\quad\forall n\in\mathbb{N}\\
+                &\iff t_n=-x_n,\quad\forall n\in\mathbb{N}.
+            \end{aligned}
+        $$
+
+        Taking $u'=(-x_n)_{n\in\mathbb{N}}$,
+
+        $$
+            u+u'=(x_n-x_n)_{n\in\mathbb{N}}=0_V.
+        $$
+
+        By (A1), $u'+u=0_V$. Therefore,
+
+        $$
+            \boxed{-u=(-x_n)_{n\in\mathbb{N}}}.
+        $$
+
+        \textbf{(E1) Compatibility of scalar multiplication}
+
+        $$
+            \begin{aligned}
+                (\alpha\beta)u
+                &=((\alpha\beta)x_n)_{n\in\mathbb{N}}\\
+                &=(\alpha(\beta x_n))_{n\in\mathbb{N}}\\
+                &=\alpha(\beta u).
+            \end{aligned}
+        $$
+
+        \textbf{(E2) Distributivity over vector addition}
+
+        $$
+            \begin{aligned}
+                \alpha(u+v)
+                &=(\alpha(x_n+y_n))_{n\in\mathbb{N}}\\
+                &=(\alpha x_n+\alpha y_n)_{n\in\mathbb{N}}\\
+                &=\alpha u+\alpha v.
+            \end{aligned}
+        $$
+
+        \textbf{(E3) Distributivity over scalar addition}
+
+        $$
+            \begin{aligned}
+                (\alpha+\beta)u
+                &=((\alpha+\beta)x_n)_{n\in\mathbb{N}}\\
+                &=(\alpha x_n+\beta x_n)_{n\in\mathbb{N}}\\
+                &=\alpha u+\beta u.
+            \end{aligned}
+        $$
+
+        \textbf{(E4) Scalar identity}
+
+        $$
+            1_Ku=(1\cdot x_n)_{n\in\mathbb{N}}=u.
+        $$
+
+        Since all eight axioms are satisfied,
+        $\mathbb{R}^{\mathbb{N}}$ is a real vector space.
+
+        {\color{red}
+        The vectors in this space are entire sequences,
+        not their individual terms.
+        }
+
+    \end{answer}
+
+\end{enumerate}
