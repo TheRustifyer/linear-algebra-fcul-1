@@ -2,7 +2,7 @@
   "schema": 1,
   "recipe": "ea47ff4cde1da3af7e7d58af7827098d6e61c1238f763e9de58ae2df5c771ba5",
   "engine": "Argos Translate",
-  "sourceCommit": "ed86343f555cf797c71c96c57183a72af9e6d226",
+  "sourceCommit": "82850753c3ebb7b3426584ca7ded44cb2b5fa8fc",
   "documents": [
     {
       "path": "00 Fundamentos/01 Teoría elemental de conjuntos.md",
@@ -10,39 +10,39 @@
     },
     {
       "path": "01 Matrices y sistemas/00 Prefacio.md",
-      "sourceHash": "c7075011d50b3084604949be8c9050b532db6c133a63503e983b6c9049ac7027"
+      "sourceHash": "d983c46ebbc28134ca63be0adf8dc6953949119f6fb9da9e7e7ec072039c5823"
     },
     {
       "path": "01 Matrices y sistemas/01 Matrices.md",
-      "sourceHash": "9c0ed73007eea2414e2f871a29ca7b99fa6fb51bfb1d859d663f0939dc41b3ab"
+      "sourceHash": "b22c2a88316a504773c7bbab3ded99612d07021097bb34ddf41859f2159779ba"
     },
     {
       "path": "01 Matrices y sistemas/02 Operaciones.md",
-      "sourceHash": "48a0ae45b7da71e0b3d326dc46faf5e8e5b59128567467fafcdd34c132e09ae1"
+      "sourceHash": "7a520dc4a403950a3b33aa05ce41f0f0a44c3cf57f083916e473e150b3e1635e"
     },
     {
       "path": "01 Matrices y sistemas/03 Matrices elementales y operaciones elementales.md",
-      "sourceHash": "3b03c19b3634eda76bf34c992d9f09fe9b52dddbcdb06865c2bdd09521a6756d"
+      "sourceHash": "07c0afdbb730867a9c5c6fe2a407d3124428fce55f6152059d54b4203ab9d534"
     },
     {
       "path": "01 Matrices y sistemas/04 Eliminación de Gauss y Gauss-Jordan.md",
-      "sourceHash": "a30d7bb55dc378dad565c050e3cfa15127fc502a68aadb53c3baab75c03ff38a"
+      "sourceHash": "88ec284c42fe5bd3acd3b01f4db8ecd102ef97e71256a02142d45ec8f23a05af"
     },
     {
       "path": "01 Matrices y sistemas/05 Matrices invertibles y matriz inversa.md",
-      "sourceHash": "50b937bae0899a4d51f1880728298e28aed728de7aab321dfec664b83e40e6fe"
+      "sourceHash": "cb40fb133958a0c187bc936c047066199cf8ee5709d2c2891496e19372b9e8cd"
     },
     {
       "path": "01 Matrices y sistemas/06 Compatibilidad y clasificación de sistemas.md",
-      "sourceHash": "45130c8a048575844a258f8060124521739670fec3905a4f4dc3483b074fac69"
+      "sourceHash": "dcfc2d3ea0b7760bef87894883185be37a5a2e9129efd1795033947138427d35"
     },
     {
       "path": "01 Matrices y sistemas/07 Factorización LU.md",
-      "sourceHash": "bb24494d0273243ab458dd135234e7d8373833d36dd98c2c0842b47247cad987"
+      "sourceHash": "03a2d431caec31dd597f92099718b1804a80d937b7ca62ab469d4424e1a8c646"
     },
     {
       "path": "01 Matrices y sistemas/08 Sistemas de ecuaciones lineales.md",
-      "sourceHash": "e2883c7d5a9095e7301c9927317b6ce8608c3001ed8760f710704d2bb7ba1974"
+      "sourceHash": "c8fbff6bf7b62d1f148b9a9d5590d374f2f3df15de8d54239c579ea6d6da5ecd"
     },
     {
       "path": "01 Matrices y sistemas/09 Interpretaciones de Ax=b.md",
@@ -114,15 +114,15 @@
     },
     {
       "path": "02 Determinantes/01 Definición y cálculo de determinantes.md",
-      "sourceHash": "28e0a619d6d6b68f160da488c344dfec1f6d6ebf5b000e8bf46638cf95fe1f62"
+      "sourceHash": "cb47a0947e969462c76a2bce85a121851a8144408923a78f47dfcc1a710ca407"
     },
     {
       "path": "02 Determinantes/02 Propiedades y aplicaciones.md",
-      "sourceHash": "12c6a497dbb2081d2fcbee7a914387e9f8715703abca15e2d3102519e178e73d"
+      "sourceHash": "a3abfbd1597f2ec230c14d090f30000814e1828b0f541f15a358bf8196324aab"
     },
     {
       "path": "02 Determinantes/03 Interpretación geométrica del determinante.md",
-      "sourceHash": "7292b14dced16199963bf6f486c0b539f758a959bc455b07d3dc8397af2fa080"
+      "sourceHash": "99865636467eea922f6607238759d78184e80470f873c341a749992214112b58"
     },
     {
       "path": "02 Determinantes/Resumen - Determinantes ALGA I.md",
@@ -174,39 +174,39 @@
     },
     {
       "path": "03 Espacios vectoriales/01 Espacios vectoriales y axiomas.md",
-      "sourceHash": "ea7a966bcc2bae43978788d91c400f0368e769410b2b3d6f82e95d189466729f"
+      "sourceHash": "5a0d3e84e99a71b7b97a7c2a62ca8b24225d583c69fb79d9bd178094f5d155b2"
     },
     {
       "path": "03 Espacios vectoriales/02 Propiedades derivadas de los axiomas.md",
-      "sourceHash": "65aefff83b9b53289e3abeeaba65b7773dd151e0d0a534357db296750e3b082b"
+      "sourceHash": "f68c0008d0dcf00aaa1b30aa085a874d5c511831728878872a6bc076fa49f8f9"
     },
     {
       "path": "03 Espacios vectoriales/03 Subespacios vectoriales.md",
-      "sourceHash": "f14dc6b62782f4d0dab7093ab09b0e496f84cc3ad1491841e8e007e1222c6ecd"
+      "sourceHash": "ad3e5f3ce9388cba5bc4325e67e19d50238a34c239a4b2be996bf0b5b78db571"
     },
     {
       "path": "03 Espacios vectoriales/04 Combinaciones lineales y espacio generado.md",
-      "sourceHash": "5b8723f8a6fefca1b9d51490465cd7064c504e9640992bd8ab4acbddcbbed5d3"
+      "sourceHash": "2fda6e517ac4661b5a2fb8d48696625135802db5c53804f398bced7cf8de4229"
     },
     {
       "path": "03 Espacios vectoriales/05 Espacios asociados a una matriz.md",
-      "sourceHash": "f0b918b0bd9379b867e5618b6fdfd59d41c858438d12a9bcd48ac2e54ba6e379"
+      "sourceHash": "44d8a5cf226b0043e8f0c32087fec450041334b680db5b0ee06511aaaf7ccdd4"
     },
     {
       "path": "03 Espacios vectoriales/06 Independencia, bases y coordenadas.md",
-      "sourceHash": "179d9d6173f0db062b111bfea6e10934d4722ce3deba6cb27776eeddcf164b3e"
+      "sourceHash": "7f552022d9b4001d9f3363a7097a6d41c7ed3a0ea3adf2a7042906e939d3f38a"
     },
     {
       "path": "03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz.md",
-      "sourceHash": "ac9c6e5982fc41fad4112d9ae4f2c6db62eb5e04a58526e765bacbd799a873ad"
+      "sourceHash": "d04eda53477d3b44e3875650baec64138afc456e05bfea638f6f60136c175c45"
     },
     {
       "path": "03 Espacios vectoriales/08 Sumas de subespacios y suma directa.md",
-      "sourceHash": "c539728a04b33dc6eea90117a7906c85fc5e453f6a5bcf3680918055efa92f02"
+      "sourceHash": "7ef746ede4a439fe73a9ce8949754c1b4fff8d34f00f8398f82283343d7b14f7"
     },
     {
       "path": "03 Espacios vectoriales/09 Cuatro subespacios fundamentales.md",
-      "sourceHash": "09831e205f464476f19cd12f57a8f447b1a75bc2fe0105af6b5847b0c2917427"
+      "sourceHash": "1cc5c58f0603c776571a99b85ab2ec3dc5dbbfff2b74f8106c82213a0a7d5dba"
     },
     {
       "path": "03 Espacios vectoriales/10 Matrices de rango uno.md",
@@ -218,7 +218,7 @@
     },
     {
       "path": "03 Espacios vectoriales/Resumen - Espacios Vectoriales ALGA I.md",
-      "sourceHash": "ff16412e0ad3538b6ca41950e0aad184fd3a58cc9c0e30563be15a39c520e57d"
+      "sourceHash": "1d4bc1b0262a4080f5b5a58e89b0d7e92802f3830c52c317472ef1200dda1c82"
     },
     {
       "path": "03 Espacios vectoriales/assets/01-circunferencia-cierre.excalidraw.md",
@@ -394,21 +394,21 @@
     },
     {
       "path": "index.md",
-      "sourceHash": "8bdbc82434dee3d7a68b0f3555c168da5e1604c481c7b92eb9f5f7b11b05671e"
+      "sourceHash": "53504b84e22c53ec4442495add88f51d5a12035dc0504aca4d52a86cdfbfa5a0"
     }
   ],
   "stats": {
     "en": {
-      "translated": 1926,
-      "reused": 9429,
+      "translated": 348,
+      "reused": 11200,
       "invalidated": 0,
-      "total": 11355
+      "total": 11548
     },
     "pt": {
-      "translated": 1925,
-      "reused": 9430,
+      "translated": 348,
+      "reused": 11200,
       "invalidated": 0,
-      "total": 11355
+      "total": 11548
     }
   }
 }
