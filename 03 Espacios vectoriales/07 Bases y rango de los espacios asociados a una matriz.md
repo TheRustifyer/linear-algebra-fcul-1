@@ -57,7 +57,7 @@ El [[Matemáticas/Álgebra lineal/Rango de una matriz|rango]] $r(A)$ cuenta los
 >     =\alpha_k(f_k)_{j_k}.
 > $$
 >
-> Como $(f_k)_{j_k}\ne0_K$, se sigue que $\alpha_k=0_K$, en contradicción con su elección. Las filas son independientes. Si $r=0$, la base es la lista vacía. $\blacksquare$
+> Como $(f_k)_{j_k}\ne0_K$, se sigue que $\alpha_k=0_K$, en contradicción con su elección. Las filas son independientes. Si $r=0$, la base es la lista vacía.
 
 
 ```anki
@@ -99,7 +99,7 @@ tags:
 > \sum_j\alpha_j a_j=0_{K^m}.
 > $$
 >
-> Aplicamos $Q^{-1}$ para volver de una relación entre columnas de $R$ a la misma relación entre columnas de $A$. Eso conserva tanto la independencia de las elegidas como la posibilidad de escribir las demás mediante ellas. $\blacksquare$
+> Aplicamos $Q^{-1}$ para volver de una relación entre columnas de $R$ a la misma relación entre columnas de $A$. Eso conserva tanto la independencia de las elegidas como la posibilidad de escribir las demás mediante ellas.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -205,7 +205,7 @@ tags:
 > \alpha_1w_1+\cdots+\alpha_pw_p=0_{K^n},
 > $$
 >
-> la componente que corresponde a la variable libre $j$ es $\alpha_j$. Todas esas componentes son cero, luego todos los coeficientes son cero. Hay $p$ vectores independientes que generan el núcleo. Si $p=0$, solo queda la solución nula y la base es vacía. $\blacksquare$
+> la componente que corresponde a la variable libre $j$ es $\alpha_j$. Todas esas componentes son cero, luego todos los coeficientes son cero. Hay $p$ vectores independientes que generan el núcleo. Si $p=0$, solo queda la solución nula y la base es vacía.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -356,7 +356,7 @@ El núcleo se compara con el espacio fila dentro de $K^n$, mientras que el núcl
 > B=AE.
 > $$
 >
-> El intercambio y el escalado de la identidad dan matrices simétricas. En el reemplazo, trasponer cambia de lugar la única entrada añadida fuera de la diagonal. Así, la traspuesta de una matriz elemental es elemental y toda matriz elemental puede obtenerse haciendo una operación por columnas sobre $I_n$. $\blacksquare$
+> El intercambio y el escalado de la identidad dan matrices simétricas. En el reemplazo, trasponer cambia de lugar la única entrada añadida fuera de la diagonal. Así, la traspuesta de una matriz elemental es elemental y toda matriz elemental puede obtenerse haciendo una operación por columnas sobre $I_n$.
 
 
 ```anki

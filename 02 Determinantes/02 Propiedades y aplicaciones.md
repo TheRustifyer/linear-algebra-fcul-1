@@ -80,7 +80,7 @@ Fijemos $A\in M_n(K)$. Escribimos $A_{i\leftarrow L}$ para sustituir la fila $i$
 > \end{aligned}
 > $$
 >
-> La última línea reconoce los desarrollos por la misma fila en las otras dos matrices. Para $n=1$, la identidad se reduce a $\det([\ell_1+h_1])=\ell_1+h_1$. Quedan cubiertos todos los órdenes. $\blacksquare$[^linealidad]
+> La última línea reconoce los desarrollos por la misma fila en las otras dos matrices. Para $n=1$, la identidad se reduce a $\det([\ell_1+h_1])=\ell_1+h_1$. Quedan cubiertos todos los órdenes.[^linealidad]
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Determinantes
@@ -124,7 +124,7 @@ tags:
 > \end{aligned}
 > $$
 >
-> Las dos sumas son los desarrollos de las matrices con columnas $C$ y $D$, respectivamente. En orden uno, la definición $\det([c_1+d_1])=c_1+d_1$ prueba la misma igualdad. $\blacksquare$[^linealidad]
+> Las dos sumas son los desarrollos de las matrices con columnas $C$ y $D$, respectivamente. En orden uno, la definición $\det([c_1+d_1])=c_1+d_1$ prueba la misma igualdad.[^linealidad]
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Determinantes
@@ -171,7 +171,7 @@ tags:
 > \end{aligned}
 > $$
 >
-> No hemos dividido por $\lambda$, por lo que el argumento incluye $\lambda=0$. Para $n=1$, basta $\det([\lambda\ell_1])=\lambda\ell_1=\lambda\det([\ell_1])$. $\blacksquare$[^linealidad]
+> No hemos dividido por $\lambda$, por lo que el argumento incluye $\lambda=0$. Para $n=1$, basta $\det([\lambda\ell_1])=\lambda\ell_1=\lambda\det([\ell_1])$.[^linealidad]
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Determinantes
@@ -215,7 +215,7 @@ tags:
 > \end{aligned}
 > $$
 >
-> La extracción del factor común vale también para $\lambda=0$. En orden uno, la igualdad es $\det([\lambda c_1])=\lambda\det([c_1])$. $\blacksquare$[^linealidad]
+> La extracción del factor común vale también para $\lambda=0$. En orden uno, la igualdad es $\det([\lambda c_1])=\lambda\det([c_1])$.[^linealidad]
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Determinantes
@@ -425,7 +425,7 @@ tags:
 #### Demostración
 
 > [!demostracion] Demostración
-> Es la [[#Homogeneidad respecto de una fila|homogeneidad por filas]] o la [[#Homogeneidad respecto de una columna|homogeneidad por columnas]], según la operación realizada. Si $\lambda\ne0$, podemos despejar $\det(A)=\det(B)/\lambda$. Para $\lambda=0$, la fila o columna se anula y el determinante resultante vale cero. $\blacksquare$
+> Es la [[#Homogeneidad respecto de una fila|homogeneidad por filas]] o la [[#Homogeneidad respecto de una columna|homogeneidad por columnas]], según la operación realizada. Si $\lambda\ne0$, podemos despejar $\det(A)=\det(B)/\lambda$. Para $\lambda=0$, la fila o columna se anula y el determinante resultante vale cero.
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Determinantes
@@ -464,7 +464,7 @@ tags:
 >
 > La matriz del segundo término tiene dos filas iguales: la $i$ y la $j$. Su determinante es cero, como se demuestra [[#Determinante con dos filas iguales|más abajo]] únicamente a partir del intercambio. Así, $\det(B)=\det(A)+\lambda\cdot0=\det(A)$.
 >
-> Para columnas se distribuye por la columna modificada y el segundo determinante tiene dos columnas iguales. También vale cero. $\blacksquare$
+> Para columnas se distribuye por la columna modificada y el segundo determinante tiene dos columnas iguales. También vale cero.
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Determinantes
@@ -990,7 +990,7 @@ tags:
 > \det(QA)=c\det(A)=0,\qquad \det(Q(AB))=c\det(AB)=0.
 > $$
 >
-> Puesto que $c\ne0$, se obtiene $\det(A)=0$ y $\det(AB)=0$; ambos miembros de la identidad buscada valen entonces cero. Los dos casos prueban la fórmula. $\blacksquare$[^operaciones]
+> Puesto que $c\ne0$, se obtiene $\det(A)=0$ y $\det(AB)=0$; ambos miembros de la identidad buscada valen entonces cero. Los dos casos prueban la fórmula.[^operaciones]
 
 El determinante no es lineal respecto de la suma de matrices. Por ejemplo,
 
@@ -1052,7 +1052,7 @@ tags:
 > 1=\det(I_n)=\det(AA^{-1})=\det(A)\det(A^{-1}).
 > $$
 >
-> Como el producto vale $1$, $\det(A)$ no puede ser cero. Dividiendo por él obtenemos la fórmula. $\blacksquare$[^ist]
+> Como el producto vale $1$, $\det(A)$ no puede ser cero. Dividiendo por él obtenemos la fórmula.[^ist]
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Determinantes
@@ -1123,7 +1123,7 @@ $$
 Si $\det(A)=0$, el sistema no puede tener solución única. Para un término independiente concreto, hay dos posibilidades: es incompatible si $\mathbf b$ no pertenece al [[Matemáticas/Álgebra lineal/Espacios vectoriales/07 Núcleo, imagen, rango y nulidad|espacio columna]]; si pertenece, tiene infinitas soluciones sobre $\mathbb R$ o $\mathbb C$.[^a15]
 
 > [!demostracion]- Otra justificación de la condición necesaria
-> Si $A$ es invertible, $AA^{-1}=I_n$. Por multiplicatividad, $\det(A)\det(A^{-1})=1$. Un producto con un factor cero sería cero, por lo que $\det(A)\ne0$. Este argumento prueba la condición necesaria; la suficiencia ya se ha demostrado por reducción. $\blacksquare$[^ist]
+> Si $A$ es invertible, $AA^{-1}=I_n$. Por multiplicatividad, $\det(A)\det(A^{-1})=1$. Un producto con un factor cero sería cero, por lo que $\det(A)\ne0$. Este argumento prueba la condición necesaria; la suficiencia ya se ha demostrado por reducción.[^ist]
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Determinantes
@@ -1522,7 +1522,7 @@ La fórmula permite calcular una coordenada elegida sin conocer las demás: se c
 > \sum_{i=1}^n b_i\widehat A_{ij}=\det(A_j(B)).
 > $$
 >
-> Sustituimos y obtenemos la fórmula para cada $j$. La división está permitida por la hipótesis $\det(A)\ne0$. $\blacksquare$[^cramer]
+> Sustituimos y obtenemos la fórmula para cada $j$. La división está permitida por la hipótesis $\det(A)\ne0$.[^cramer]
 
 > [!demostracion]- Alternativa por linealidad en una columna
 > La hipótesis $\det(A)\ne0$ hace invertible a $A$, así que el criterio anterior garantiza que $A\mathbf x=B$ tiene una solución única. Tomemos esa solución y fijemos una coordenada $j$. La igualdad del sistema expresa la columna de términos independientes como combinación de las columnas de $A$:

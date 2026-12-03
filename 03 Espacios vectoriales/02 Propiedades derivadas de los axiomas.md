@@ -125,7 +125,7 @@ tags:
 > Como $e'$ es neutro, $e+e'=e$. Como $e$ es neutro, esa misma suma vale $e'$. Así,
 >
 > $$
-> \boxed{e=e+e'=e'.}\qquad\blacksquare
+> \boxed{e=e+e'=e'.}
 > $$
 
 
@@ -160,7 +160,7 @@ tags:
 > u=u+0_V=u+(v+w)=(u+v)+w=0_V+w=w.
 > $$
 >
-> Por tanto, los dos candidatos coinciden. Denotamos este único vector por $-v$. $\blacksquare$
+> Por tanto, los dos candidatos coinciden. Denotamos este único vector por $-v$.
 
 
 ```anki
@@ -197,7 +197,7 @@ tags:
 > x+(z+(-z))=y+(z+(-z)).
 > $$
 >
-> El paréntesis es $0_V$ por la definición de opuesto. La neutralidad del cero da $x=y$. Sólo se han usado axiomas aditivos. $\blacksquare$
+> El paréntesis es $0_V$ por la definición de opuesto. La neutralidad del cero da $x=y$. Sólo se han usado axiomas aditivos.
 
 
 ```anki
@@ -240,7 +240,7 @@ tags:
 > Llamemos $a=\lambda0_V$. Hemos obtenido $a=a+a$, es decir, $0_V+a=a+a$. Cancelando el sumando $a$ resulta $0_V=a$. Por tanto,
 >
 > $$
-> \boxed{\lambda0_V=0_V.}\qquad\blacksquare
+> \boxed{\lambda0_V=0_V.}
 > $$
 
 
@@ -281,7 +281,7 @@ tags:
 > Con $a=0_Kv$, la igualdad vuelve a ser $0_V+a=a+a$. La [[#Cancelación aditiva|cancelación]] da $a=0_V$ y concluye
 >
 > $$
-> \boxed{0_Kv=0_V.}\qquad\blacksquare
+> \boxed{0_Kv=0_V.}
 > $$
 
 
@@ -324,7 +324,7 @@ tags:
 > Así, $(-\lambda)v$ es el opuesto de $\lambda v$. Por su unicidad,
 >
 > $$
-> \boxed{(-\lambda)v=-(\lambda v).}\qquad\blacksquare
+> \boxed{(-\lambda)v=-(\lambda v).}
 > $$
 
 
@@ -362,7 +362,7 @@ tags:
 > \lambda v+\lambda(-v)=\lambda(v+(-v))=\lambda0_V=0_V.
 > $$
 >
-> Por tanto, $\lambda(-v)$ también es el opuesto de $\lambda v$. Su unicidad concluye la igualdad. $\blacksquare$
+> Por tanto, $\lambda(-v)$ también es el opuesto de $\lambda v$. Su unicidad concluye la igualdad.
 
 
 ```anki
@@ -396,7 +396,7 @@ tags:
 > Aplicamos la regla de cambio de signo del escalar con $\lambda=1_K$. Por el axioma de la unidad,
 >
 > $$
-> (-1_K)v=-(1_Kv)=-v.\qquad\blacksquare
+> (-1_K)v=-(1_Kv)=-v.
 > $$
 
 
@@ -450,7 +450,7 @@ Por otro lado, $\lambda v=(-6,2)$ y su opuesto es $(6,-2)$. Los dos cálculos da
 > \end{aligned}
 > $$
 >
-> El último miembro es, por definición, $\alpha u-\alpha v$. $\blacksquare$
+> El último miembro es, por definición, $\alpha u-\alpha v$.
 
 
 ```anki
@@ -491,7 +491,7 @@ tags:
 > \end{aligned}
 > $$
 >
-> Aquí se descompone una diferencia calculada en $K$; en la propiedad anterior se descomponía una diferencia en $V$. $\blacksquare$
+> Aquí se descompone una diferencia calculada en $K$; en la propiedad anterior se descomponía una diferencia en $V$.
 
 
 ```anki
@@ -554,7 +554,7 @@ tags:
 > \lambda^{-1}(\lambda v)=\lambda^{-1}0_V=0_V.
 > $$
 >
-> Por tanto $v=0_V$. Los dos casos cubren todos los escalares y concluyen la equivalencia. $\blacksquare$
+> Por tanto $v=0_V$. Los dos casos cubren todos los escalares y concluyen la equivalencia.
 
 
 ```anki

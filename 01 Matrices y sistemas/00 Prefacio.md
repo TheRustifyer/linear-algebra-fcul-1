@@ -243,7 +243,7 @@ Como los índices eran arbitrarios, la igualdad se cumple para todas las posicio
 Por tanto:
 
 $$
-\boxed{X=Y}\qquad\blacksquare
+\boxed{X=Y}
 $$
 
 ## 6. Ejemplo — Conmutatividad de la suma
@@ -310,7 +310,7 @@ $$
 Como esta igualdad se cumple para todos los índices admisibles, por el criterio de igualdad de matrices:
 
 $$
-\boxed{(A+B)^T=A^T+B^T}\qquad\blacksquare
+\boxed{(A+B)^T=A^T+B^T}
 $$
 
 ## 7. Consideraciones importantes

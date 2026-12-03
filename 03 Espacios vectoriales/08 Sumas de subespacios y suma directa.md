@@ -85,7 +85,7 @@ tags:
 > \in U+W.
 > $$
 >
-> Por el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios vectoriales|criterio de subespacio]], $U+W\le V$. $\blacksquare$
+> Por el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios vectoriales|criterio de subespacio]], $U+W\le V$.
 
 
 ```anki
@@ -116,7 +116,7 @@ tags:
 #### Demostración
 
 > [!demostracion] Demostración
-> La suma [[#La suma de subespacios es un subespacio|es un subespacio]] y contiene a $U$ y $W$, ya que $u=u+0_V$ y $w=0_V+w$. Si un subespacio contiene a ambos, su cierre bajo la suma le obliga a contener cada $u+w$. Así, $U+W$ es el menor subespacio que contiene $U\cup W$. $\blacksquare$
+> La suma [[#La suma de subespacios es un subespacio|es un subespacio]] y contiene a $U$ y $W$, ya que $u=u+0_V$ y $w=0_V+w$. Si un subespacio contiene a ambos, su cierre bajo la suma le obliga a contener cada $u+w$. Así, $U+W$ es el menor subespacio que contiene $U\cup W$.
 
 
 ```anki
@@ -161,7 +161,7 @@ tags:
 >
 > **(4).** Si $U\subseteq W$, al sumar $u\in U$ y $w\in W$ seguimos en $W$, de modo que $U+W\subseteq W$. La inclusión inversa es (3).
 >
-> **(5), (6) y (7).** Aplicamos (4) a las inclusiones $U\subseteq U$, $\{0_V\}\subseteq U$ y $U\subseteq V$. Para (7), usamos también (1) para escribir $V+U=U+V$. $\blacksquare$
+> **(5), (6) y (7).** Aplicamos (4) a las inclusiones $U\subseteq U$, $\{0_V\}\subseteq U$ y $U\subseteq V$. Para (7), usamos también (1) para escribir $V+U=U+V$.
 
 
 ```anki
@@ -287,7 +287,7 @@ tags:
 >
 > El miembro izquierdo pertenece a $U$ y el derecho a $W$. Como son el mismo vector, pertenecen a la intersección y deben ser cero. Así $u_1=u_2$ y $w_1=w_2$.
 >
-> Recíprocamente, si las descomposiciones son únicas y $z\in U\cap W$, entonces $z=z+0_V=0_V+z$ son dos descomposiciones admisibles. La unicidad obliga a $z=0_V$, de modo que la intersección es trivial. $\blacksquare$
+> Recíprocamente, si las descomposiciones son únicas y $z\in U\cap W$, entonces $z=z+0_V=0_V+z$ son dos descomposiciones admisibles. La unicidad obliga a $z=0_V$, de modo que la intersección es trivial.
 
 
 ```anki
@@ -335,7 +335,7 @@ tags:
 >
 > **$2\Longleftrightarrow4$.** El único subespacio de dimensión cero es $\{0_V\}$.
 >
-> **$3\Longleftrightarrow5$.** La lista conjunta genera $U+W$ y tiene $n+p$ vectores. Si es base, ésa es la dimensión de la suma. Si la dimensión ya es $n+p$, el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas#Criterios en dimensión $n$|criterio para una lista generadora de longitud igual a la dimensión]] garantiza que es base. $\blacksquare$
+> **$3\Longleftrightarrow5$.** La lista conjunta genera $U+W$ y tiene $n+p$ vectores. Si es base, ésa es la dimensión de la suma. Si la dimensión ya es $n+p$, el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas#Criterios en dimensión $n$|criterio para una lista generadora de longitud igual a la dimensión]] garantiza que es base.
 
 
 ```anki
@@ -417,7 +417,7 @@ tags:
 > [!demostracion] Demostración · TPC resuelto
 > Sea $W=\langle w_1,\ldots,w_p\rangle$. Los $w_j$ son independientes por ser una sublista de una base de $V$, así que forman una base de $W$.
 >
-> Al reunir las dos bases recuperamos la base de $V$. Su generado es $U+W=V$. Por el [[#Bases y dimensión de una suma directa|criterio de la base conjunta]], esa suma también es directa. $\blacksquare$
+> Al reunir las dos bases recuperamos la base de $V$. Su generado es $U+W=V$. Por el [[#Bases y dimensión de una suma directa|criterio de la base conjunta]], esa suma también es directa.
 
 
 ```anki
@@ -481,7 +481,7 @@ tags:
 > La base de la suma tiene $r+p+q$ vectores, mientras $\dim U=r+p$, $\dim W=r+q$ y $\dim(U\cap W)=r$. Por tanto,
 >
 > $$
-> \dim(U+W)=r+p+q=(r+p)+(r+q)-r.\qquad\blacksquare
+> \dim(U+W)=r+p+q=(r+p)+(r+q)-r.
 > $$
 
 

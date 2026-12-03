@@ -187,7 +187,7 @@ tags:
 > (BA)C=I_nC=C.
 > $$
 >
-> La [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/01 Matrices y sistemas/02 Operaciones#Asociatividad del producto|asociatividad del producto matricial]] garantiza que $B(AC)=(BA)C$. Por tanto, $B=C$: dos inversas de la misma matriz necesariamente coinciden. $\blacksquare$[^unicidad]
+> La [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/01 Matrices y sistemas/02 Operaciones#Asociatividad del producto|asociatividad del producto matricial]] garantiza que $B(AC)=(BA)C$. Por tanto, $B=C$: dos inversas de la misma matriz necesariamente coinciden.[^unicidad]
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Matrices
@@ -295,7 +295,6 @@ Ambos productos son [[Matemáticas/Álgebra lineal/Matriz identidad|la identida
 > $$
 > \boxed{AB=BA=I_n},\qquad
 > \boxed{B=A^{-1},\quad A=B^{-1}}.
-> \qquad\blacksquare
 > $$
 >
 > [^emni]
@@ -346,7 +345,7 @@ Para construir la inversa, aplicamos a $I_n$ la operación que deshace la inicia
 > P_{ij}P_{ij}=I_n.
 > $$
 >
-> Como el candidato a inversa es el propio $P_{ij}$, ambos órdenes producen exactamente este mismo producto. Por la definición de inversa, $P_{ij}^{-1}=P_{ij}$. $\blacksquare$
+> Como el candidato a inversa es el propio $P_{ij}$, ambos órdenes producen exactamente este mismo producto. Por la definición de inversa, $P_{ij}^{-1}=P_{ij}$.
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Matrices
@@ -390,7 +389,7 @@ tags:
 > D_i(\lambda)D_i(\lambda^{-1})=I_n.
 > $$
 >
-> Queda comprobada la [[#Matriz inversa e invertibilidad|inversa]]. $\blacksquare$
+> Queda comprobada la [[#Matriz inversa e invertibilidad|inversa]].
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Matrices
@@ -441,7 +440,7 @@ tags:
 > =E_{ij}(\lambda)E_{ij}(-\lambda).
 > $$
 >
-> Por tanto, cada matriz es la inversa de la otra. $\blacksquare$
+> Por tanto, cada matriz es la inversa de la otra.
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Matrices
@@ -473,7 +472,7 @@ tags:
 #### Demostración
 
 > [!demostracion] Demostración
-> Las igualdades $A^{-1}A=I_n$ y $AA^{-1}=I_n$ muestran que $A$ es una [[#Matriz inversa e invertibilidad|inversa]] de $A^{-1}$. Como [[#Unicidad de la inversa|la inversa es única]], $(A^{-1})^{-1}=A$. $\blacksquare$
+> Las igualdades $A^{-1}A=I_n$ y $AA^{-1}=I_n$ muestran que $A$ es una [[#Matriz inversa e invertibilidad|inversa]] de $A^{-1}$. Como [[#Unicidad de la inversa|la inversa es única]], $(A^{-1})^{-1}=A$.
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Matrices
@@ -524,7 +523,7 @@ tags:
 > =I_n.
 > $$
 >
-> Ambos productos valen $I_n$, por lo que $(AB)^{-1}=B^{-1}A^{-1}$. No se ha intercambiado ningún factor: sólo se han cambiado los paréntesis. $\blacksquare$
+> Ambos productos valen $I_n$, por lo que $(AB)^{-1}=B^{-1}A^{-1}$. No se ha intercambiado ningún factor: sólo se han cambiado los paréntesis.
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Matrices
@@ -579,7 +578,6 @@ tags:
 >
 > $$
 > \boxed{(\alpha A)^{-1}=\alpha^{-1}A^{-1}}.
-> \qquad\blacksquare
 > $$
 
 >[!warning] Cuidado
@@ -634,7 +632,7 @@ tags:
 > Así, $(A^{-1})^T$ es inversa de $A^T$ por los dos lados. Por definición,
 >
 > $$
-> \boxed{(A^T)^{-1}=(A^{-1})^T}.\qquad\blacksquare
+> \boxed{(A^T)^{-1}=(A^{-1})^T}.
 > $$
 
 ```anki
@@ -688,7 +686,7 @@ tags:
 > (A^{-1}A)^*=A^*(A^{-1})^*=I_n.
 > $$
 >
-> Las dos igualdades prueban que $(A^{-1})^*$ es la inversa de $A^*$. $\blacksquare$[^conjugada]
+> Las dos igualdades prueban que $(A^{-1})^*$ es la inversa de $A^*$.[^conjugada]
 
 Para matrices reales, la [[Matemáticas/Álgebra lineal/Conjugada de una matriz|conjugación]] no cambia las entradas: esta propiedad coincide con la de la [[Matemáticas/Álgebra lineal/Transpuesta de una matriz|transpuesta]].
 
@@ -893,7 +891,6 @@ tags:
 >
 > $$
 > \boxed{A\text{ no es invertible}}.
-> \qquad\blacksquare
 > $$
 >
 > [^a7-calculo]
@@ -995,7 +992,6 @@ tags:
 >
 > $$
 > \boxed{A^{-1}=F_p^{-1}\cdots F_1^{-1}}.
-> \qquad\blacksquare
 > $$
 >
 > [^a7-calculo]
@@ -1053,7 +1049,6 @@ tags:
 > $$
 > [A\mid I_n]\xrightarrow[t_1,\ldots,t_p]{}[QA\mid Q]
 > =[I_n\mid A^{-1}].
-> \qquad\blacksquare
 > $$
 >
 > [^a7-calculo]
@@ -1281,7 +1276,6 @@ $$
 >
 > $$
 > \boxed{s=\operatorname{rg}(A)=n}.
-> \qquad\blacksquare
 > $$
 >
 > [^a10][^lateral]
@@ -1401,7 +1395,7 @@ $$
 > A(BB^{-1})=B^{-1},
 > $$
 >
-> de donde $A=B^{-1}$. Así, $A$ también es invertible y $A^{-1}=B$. $\blacksquare$
+> de donde $A=B^{-1}$. Así, $A$ también es invertible y $A^{-1}=B$.
 
 #### Contraejemplo con matrices rectangulares
 
@@ -1470,7 +1464,7 @@ tags:
 >
 > Aplicando la misma propiedad a $CA$ y $B$, concluimos que $B$ es invertible y su inversa es $CA$.
 >
-> Ambos factores de $AB$ son, por tanto, invertibles. $\blacksquare$[^factores]
+> Ambos factores de $AB$ son, por tanto, invertibles.[^factores]
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Matrices

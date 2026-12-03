@@ -193,7 +193,7 @@ tags:
 > (R\mathbf x)_i=0=c_i\qquad\forall i\in\{r+1,\ldots,m\}.
 > $$
 >
-> Así, $R\mathbf x=\mathbf c$ y, por la equivalencia inicial, $A\mathbf x=\mathbf b$. El sistema es [[#Sistema compatible|compatible]]. $\blacksquare$[^a9]
+> Así, $R\mathbf x=\mathbf c$ y, por la equivalencia inicial, $A\mathbf x=\mathbf b$. El sistema es [[#Sistema compatible|compatible]].[^a9]
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Sistemas lineales

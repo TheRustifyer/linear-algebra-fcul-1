@@ -239,7 +239,7 @@ Al multiplicar $EA=U$ por $E^{-1}$ a la izquierda, resulta $A=E^{-1}U=LU$. Por e
 > (PQ)_{ii}=p_{ii}q_{ii}=1\cdot1=1.
 > $$
 >
-> Aplicando este argumento a los factores de $L$, resulta que $L$ es triangular inferior con diagonal de unos y $A=LU$. $\blacksquare$
+> Aplicando este argumento a los factores de $L$, resulta que $L$ es triangular inferior con diagonal de unos y $A=LU$.
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Factorización LU

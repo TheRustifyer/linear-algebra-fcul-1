@@ -7,7 +7,7 @@ tipo:
   - preparatoria
 nivel: universitario-introductorio
 capa: curricular
-fsrs_goal: Comprueba subespacios, decide pertenencia e independencia, calcula bases y rangos por reducción, cambia coordenadas entre bases y distingue suma, intersección y suma directa.
+fsrs_goal: "[[04 Combinaciones lineales y espacio generado]]"
 tags:
   - universidad/alga
   - algebra-lineal

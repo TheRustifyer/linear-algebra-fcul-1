@@ -186,7 +186,7 @@ tags:
 > x=t_1w_1+\cdots+t_pw_p,
 > $$
 >
-> donde $w_j$ es la solución que resulta al tomar $t_j=1_K$ y las demás variables libres iguales a $0_K$. Cualquier elección de los parámetros da una solución, de modo que esos $p$ vectores generan todo el conjunto. Si $p=0$, solo queda $0_{K^n}$, que es lo que genera la lista vacía. $\blacksquare$
+> donde $w_j$ es la solución que resulta al tomar $t_j=1_K$ y las demás variables libres iguales a $0_K$. Cualquier elección de los parámetros da una solución, de modo que esos $p$ vectores generan todo el conjunto. Si $p=0$, solo queda $0_{K^n}$, que es lo que genera la lista vacía.
 
 #### Ejemplos — Reconocer un subespacio por sus ecuaciones
 
@@ -395,7 +395,7 @@ Las [[Matemáticas/Álgebra lineal/Operaciones elementales por filas|operacione
 > v_i\gets v_i+\lambda v_j\ \ (i\ne j).
 > $$
 >
-> En cada caso, los generadores nuevos son combinaciones de los anteriores. La operación inversa permite recuperar los anteriores a partir de los nuevos. Hay inclusión en los dos sentidos, así que el generado se conserva en cada paso y en toda sucesión finita. $\blacksquare$
+> En cada caso, los generadores nuevos son combinaciones de los anteriores. La operación inversa permite recuperar los anteriores a partir de los nuevos. Hay inclusión en los dos sentidos, así que el generado se conserva en cada paso y en toda sucesión finita.
 
 #### Ejemplo — Una operación sobre cada lista
 

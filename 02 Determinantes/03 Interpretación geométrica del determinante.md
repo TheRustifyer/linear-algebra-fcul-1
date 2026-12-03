@@ -350,7 +350,7 @@ Si primero aplicamos $T_B$ y después $T_A$, el resultado es $A(B\mathbf x)=(AB)
 #### Demostración
 
 > [!demostracion] Demostración
-> La [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/02 Determinantes/02 Propiedades y aplicaciones#Producto de matrices|multiplicatividad algebraica]] ya establece la primera igualdad para todas las matrices cuadradas. Al tomar valores absolutos y usar $|ab|=|a||b|$ obtenemos la segunda. No suponemos invertibilidad: un factor cero da una imagen de volumen completo nulo. $\blacksquare$
+> La [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/02 Determinantes/02 Propiedades y aplicaciones#Producto de matrices|multiplicatividad algebraica]] ya establece la primera igualdad para todas las matrices cuadradas. Al tomar valores absolutos y usar $|ab|=|a||b|$ obtenemos la segunda. No suponemos invertibilidad: un factor cero da una imagen de volumen completo nulo.
 
 ### Ejemplo trabajado: composición de escala y reflexión
 
@@ -399,7 +399,7 @@ tags:
 > \end{aligned}
 > $$
 >
-> Con tres columnas, la misma operación da el factor de volumen de cualquier paralelepípedo. El paso a regiones medibles generales requiere la extensión del teorema de volumen; no se deduce únicamente de dibujar un cuadrado. $\blacksquare$[^volumen][^escala]
+> Con tres columnas, la misma operación da el factor de volumen de cualquier paralelepípedo. El paso a regiones medibles generales requiere la extensión del teorema de volumen; no se deduce únicamente de dibujar un cuadrado.[^volumen][^escala]
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Determinantes

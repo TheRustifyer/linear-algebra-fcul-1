@@ -370,7 +370,6 @@ tags:
 > $$
 > \boxed{A\longrightarrow R,\qquad
 > R\text{ en forma escalonada reducida}}.
-> \qquad\blacksquare
 > $$
 >
 > [^existencia-rref]
@@ -468,7 +467,6 @@ ya está escalonada. Tiene un solo [[Física/Grado/1º/Álgebra Lineal y Geometr
 >
 > $$
 > R=R'\quad\Longrightarrow\quad\boxed{r=s}.
-> \qquad\blacksquare
 > $$
 >
 > [^rank]
@@ -493,7 +491,7 @@ ya está escalonada. Tiene un solo [[Física/Grado/1º/Álgebra Lineal y Geometr
 > El rango cuenta [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/01 Matrices y sistemas/04 Eliminación de Gauss y Gauss-Jordan#Pivote|pivotes]], por lo que no puede ser negativo. En una [[Matemáticas/Álgebra lineal/Forma escalonada|forma escalonada]] hay como máximo un [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/01 Matrices y sistemas/04 Eliminación de Gauss y Gauss-Jordan#Pivote|pivote]] por fila y uno por columna. Por tanto, su número no supera ni las $m$ filas ni las $n$ columnas. Así,
 >
 > $$
-> 0\leq\operatorname{rg}(A)\leq\min(m,n).\qquad\blacksquare
+> 0\leq\operatorname{rg}(A)\leq\min(m,n).
 > $$
 >
 > [^a9]

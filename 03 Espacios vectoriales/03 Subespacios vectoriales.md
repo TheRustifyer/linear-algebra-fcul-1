@@ -138,7 +138,7 @@ S2 y S3 exigen que $W$ sea [[Matemáticas/Estructuras algebraicas/Operaciones a
 > \end{aligned}
 > $$
 >
-> Se recuperan S1, S2 y S3, con lo que quedan probadas las equivalencias. $\blacksquare$
+> Se recuperan S1, S2 y S3, con lo que quedan probadas las equivalencias.
 
 
 ```anki
@@ -217,7 +217,7 @@ $$
 > Cada paréntesis es cero porque $u$ y $v$ satisfacen la ecuación del plano. Por tanto, $\alpha u+\beta v\in W$ para cualesquiera $\alpha,\beta\in\mathbb R$. Se cumple la tercera versión del criterio y
 >
 > $$
-> \boxed{W\le\mathbb R^3.}\qquad\blacksquare
+> \boxed{W\le\mathbb R^3.}
 > $$
 
 ### Un sistema homogéneo
@@ -270,7 +270,7 @@ $$
 > \end{aligned}
 > $$
 >
-> Luego $\lambda u\in F$. Las tres condiciones del criterio se cumplen, de modo que $F\le\mathbb R^3$. $\blacksquare$[^sistemas]
+> Luego $\lambda u\in F$. Las tres condiciones del criterio se cumplen, de modo que $F\le\mathbb R^3$.[^sistemas]
 
 ### Cambiar el término independiente
 
@@ -451,7 +451,7 @@ tags:
 > La combinación pertenece a ambos y, por tanto, a su intersección. El criterio de subespacio da
 >
 > $$
-> \boxed{W_1\cap W_2\le V.}\qquad\blacksquare
+> \boxed{W_1\cap W_2\le V.}
 > $$
 
 
@@ -520,7 +520,7 @@ Este vector tiene $y=1$ y $z=1$, así que no pertenece a ninguno de los planos. 
 > \end{aligned}
 > $$
 >
-> En cada línea hemos restado dos vectores del mismo subespacio, por lo que la diferencia pertenece a él. La primera conclusión contradice $v\notin W_1$; la segunda, $u\notin W_2$. Así, cuando ninguno contiene al otro, la unión falla en el *cierre bajo suma*. Queda probado el recíproco. $\blacksquare$
+> En cada línea hemos restado dos vectores del mismo subespacio, por lo que la diferencia pertenece a él. La primera conclusión contradice $v\notin W_1$; la segunda, $u\notin W_2$. Así, cuando ninguno contiene al otro, la unión falla en el *cierre bajo suma*. Queda probado el recíproco.
 
 
 ```anki

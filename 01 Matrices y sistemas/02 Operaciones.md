@@ -274,7 +274,7 @@ tags:
 > Las dos sumas tienen el mismo tamaño y las mismas entradas que $A$. Por el criterio de igualdad,
 >
 > $$
-> \boxed{A+0_{m\times n}=A=0_{m\times n}+A}.\qquad\blacksquare
+> \boxed{A+0_{m\times n}=A=0_{m\times n}+A}.
 > $$
 > [^24][^10]
 
@@ -411,7 +411,7 @@ tags:
 > Como la igualdad se cumple para todos los índices $i,j$, por el criterio de igualdad de matrices:[^15][^10]
 >
 > $$
-> \boxed{(\alpha\beta)A=\alpha(\beta A)}\qquad\blacksquare
+> \boxed{(\alpha\beta)A=\alpha(\beta A)}
 > $$
 
 ```anki
@@ -458,7 +458,7 @@ tags:
 > Como la igualdad se cumple para todos los índices $i,j$, por el criterio de igualdad de matrices:[^15][^10]
 >
 > $$
-> \boxed{\alpha(A+B)=\alpha A+\alpha B}\qquad\blacksquare
+> \boxed{\alpha(A+B)=\alpha A+\alpha B}
 > $$
 
 ```anki
@@ -505,7 +505,7 @@ tags:
 > Como la igualdad se cumple para todos los índices $i,j$, por el criterio de igualdad de matrices:[^15][^10]
 >
 > $$
-> \boxed{(\alpha+\beta)A=\alpha A+\beta A}\qquad\blacksquare
+> \boxed{(\alpha+\beta)A=\alpha A+\beta A}
 > $$
 
 ```anki
@@ -552,7 +552,7 @@ tags:
 > Como la igualdad se cumple para todos los índices $i,j$, por el criterio de igualdad de matrices:[^35]
 >
 > $$
-> \boxed{0_KA=0_{m\times n}}\qquad\blacksquare
+> \boxed{0_KA=0_{m\times n}}
 > $$
 
 ```anki
@@ -612,7 +612,7 @@ tags:
 > Como $-A$ también es un opuesto de $A$, la unicidad permite concluir:[^36]
 >
 > $$
-> \boxed{(-1_K)A=-A}\qquad\blacksquare
+> \boxed{(-1_K)A=-A}
 > $$
 
 ```anki
@@ -2023,7 +2023,7 @@ tags:
 > Como $(\overline A)^T=A^*$, obtenemos
 >
 > $$
-> \boxed{(\alpha A)^*=\overline\alpha\,A^*}.\qquad\blacksquare
+> \boxed{(\alpha A)^*=\overline\alpha\,A^*}.
 > $$
 > [^32]
 

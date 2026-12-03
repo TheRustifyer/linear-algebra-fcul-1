@@ -177,7 +177,7 @@ tags:
 > v_j=-\sum_{i\ne j}\frac{\alpha_i}{\alpha_j}v_i.
 > $$
 >
-> Recíprocamente, si $v_j=\sum_{i\ne j}\beta_iv_i$, pasar todo al mismo miembro da una relación igual a cero con coeficiente $1_K\ne0_K$ en $v_j$. Por tanto la lista es dependiente. El [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Eliminar un generador redundante|criterio de eliminación]] permite retirarlo sin cambiar el generado. $\blacksquare$
+> Recíprocamente, si $v_j=\sum_{i\ne j}\beta_iv_i$, pasar todo al mismo miembro da una relación igual a cero con coeficiente $1_K\ne0_K$ en $v_j$. Por tanto la lista es dependiente. El [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Eliminar un generador redundante|criterio de eliminación]] permite retirarlo sin cambiar el generado.
 
 
 ```anki
@@ -218,7 +218,7 @@ tags:
 > \alpha v=0_V\iff\alpha=0_K\ \lor\ v=0_V.
 > $$
 >
-> Como $v\ne0_V$, solo queda $\alpha=0_K$. Por tanto, $(v)$ es independiente. $\blacksquare$
+> Como $v\ne0_V$, solo queda $\alpha=0_K$. Por tanto, $(v)$ es independiente.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -271,7 +271,7 @@ tags:
 > el coeficiente $\beta$ tiene que ser distinto de cero. Con $\beta=0_K$, la independencia de los $v_i$ obligaría a que todos los $\alpha_i$ fueran cero. Al despejar $w$ queda
 >
 > $$
-> w=-\beta^{-1}\sum_{i=1}^{p}\alpha_i v_i.\qquad\blacksquare
+> w=-\beta^{-1}\sum_{i=1}^{p}\alpha_i v_i.
 > $$
 
 Dos vectores repetidos también dan una relación de dependencia. Si $v_i=v_j$ con $i\ne j$, basta tomar $1_Kv_i+(-1_K)v_j=0_V$ y poner a cero los demás coeficientes. En el [[#Independencia, bases y coordenadas|ejemplo del inicio]], los tres vectores eran distintos y no nulos. Aun así, el tercero era suma de los otros dos.
@@ -350,7 +350,7 @@ Aquí **determinado** significa que hay una sola solución. El sistema es homog�
 >
 > En la forma escalonada de $A$, cada columna sin pivote deja una [[Matemáticas/Álgebra/Sistemas de ecuaciones lineales#7. Sistemas compatibles e interpretación de las variables libres|variable libre]]. Si queda alguna, podemos darle un valor no nulo y obtener una solución distinta de cero. Si hay un pivote en cada columna, la sustitución hacia atrás da cero para todas las incógnitas.
 >
-> Hay $p$ incógnitas y el [[Matemáticas/Álgebra lineal/Rango de una matriz|rango]] cuenta los pivotes. Así, la solución es única exactamente cuando $r(A)=p$. $\blacksquare$
+> Hay $p$ incógnitas y el [[Matemáticas/Álgebra lineal/Rango de una matriz|rango]] cuenta los pivotes. Así, la solución es única exactamente cuando $r(A)=p$.
 
 #### Ejemplos — Un pivote en cada columna
 
@@ -454,7 +454,7 @@ La importancia de reunir ambas propiedades reside en que la generación garantiz
 > - Generación $\longrightarrow$ existencia.
 > - Independencia lineal $\longrightarrow$ unicidad.
 
-Aunque el orden de los vectores no afecta a estas dos propiedades, sí determina la posición que ocupa cada coeficiente cuando escribimos las coordenadas de un vector.
+Si reordenamos los vectores de una base, obtenemos otra base del mismo espacio. El [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Subespacio vectorial generado|generado]] sigue siendo el mismo y la [[#Ceros, repeticiones y sublistas|independencia se conserva al permutar los vectores]]. El orden sí determina dónde se escribe cada coeficiente en la [[#Columna de coordenadas|columna de coordenadas]].[^a21-cierre]
 
 > [!ejemplo] Importancia del orden de una base
 > Consideremos dos bases ordenadas de $\mathbb{R}^2$ formadas por los mismos vectores:
@@ -489,9 +489,7 @@ Aunque el orden de los vectores no afecta a estas dos propiedades, sí determina
 > \end{bmatrix}.
 > $$
 >
-> El vector $v$ no ha cambiado; lo que ha cambiado es el orden en el que expresamos sus coeficientes.
-
-Esta distinción será especialmente importante cuando trabajemos con representaciones matriciales. ==Las coordenadas de un vector dependen de la base elegida y del orden de sus elementos.==bases
+> Al intercambiar los dos vectores de la base, se intercambian las dos coordenadas de $v$.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -522,6 +520,26 @@ tags:
 > Porque cada coordenada es el coeficiente asociado al vector que ocupa la posición correspondiente en la base. Al modificar su orden, cambia el orden de las coordenadas, pero no el vector representado.
 ```
 
+### La base del espacio nulo
+
+La lista vacía $\varnothing$ es independiente. Una relación de dependencia requeriría al menos un coeficiente distinto de cero, y en esa lista no hay coeficientes. Como además [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Qué genera el conjunto vacío|genera]] $\{0_V\}$, la lista vacía es una base del espacio nulo.[^a21-cierre]
+
+La lista $(0_V)$ genera el mismo espacio, pero es [[#Un sistema de un solo vector|linealmente dependiente]]. Quitar su único vector conserva el generado y deja una base.
+
+```anki
+deck: Física::Álgebra Lineal::Espacios vectoriales
+tags:
+  - matematicas
+  - algebra-lineal
+  - bases
+---
+> [!note] Pregunta
+> ¿Por qué la lista vacía es una base de $\{0_V\}$, mientras que $(0_V)$ no lo es?
+===
+> [!important] Respuesta
+> Las dos listas generan $\{0_V\}$. La vacía es independiente porque no hay ningún coeficiente que pueda ser no nulo. La lista $(0_V)$ es dependiente, pues $1_K\,0_V=0_V$.
+```
+
 ### Añadir un vector conservando la independencia
 
 #### Propiedad
@@ -544,7 +562,7 @@ tags:
 > \sum_{i=1}^{p}\alpha_i v_i-w=0_V.
 > $$
 >
-> El coeficiente $-1_K$ de $w$ hace que la relación sea no trivial. Así, la lista ampliada es dependiente exactamente cuando $w$ pertenece al generado. $\blacksquare$
+> El coeficiente $-1_K$ de $w$ hace que la relación sea no trivial. Así, la lista ampliada es dependiente exactamente cuando $w$ pertenece al generado.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -734,7 +752,7 @@ tags:
 > v_j=\alpha_j^{-1}\left(w-\sum_{i\ne j}\alpha_i v_i\right).
 > $$
 >
-> Es una combinación de los vectores de la nueva lista. Cada lista genera a la otra y, por tanto, los dos subespacios coinciden. $\blacksquare$
+> Es una combinación de los vectores de la nueva lista. Cada lista genera a la otra y, por tanto, los dos subespacios coinciden.
 
 
 ```anki
@@ -772,7 +790,7 @@ tags:
 >
 > Algún $b_\ell$ es no nulo. Si todos fueran cero, $t_{j+1}$ sería combinación de $t_1,\ldots,t_j$, en contra de su independencia. El [[#Sustituir un generador|criterio de sustitución]] permite cambiar ese $s_\ell'$ por $t_{j+1}$ y conservar el generado.
 >
-> Tras $m$ sustituciones no queda ningún generador antiguo. Si hubiera un $t_{m+1}$, tendría que ser combinación de $t_1,\ldots,t_m$, de nuevo en contradicción con la independencia. Por tanto $k\le m$. $\blacksquare$
+> Tras $m$ sustituciones no queda ningún generador antiguo. Si hubiera un $t_{m+1}$, tendría que ser combinación de $t_1,\ldots,t_m$, de nuevo en contradicción con la independencia. Por tanto $k\le m$.
 
 
 ```anki
@@ -800,7 +818,7 @@ tags:
 #### Demostración
 
 > [!demostracion] Demostración
-> Como $B$ es independiente y $C$ genera, la cota anterior da $|B|\le|C|$. Intercambiamos los papeles: $C$ es independiente y $B$ genera, luego $|C|\le|B|$. Las dos desigualdades obligan a $|B|=|C|$. $\blacksquare$
+> Como $B$ es independiente y $C$ genera, la cota anterior da $|B|\le|C|$. Intercambiamos los papeles: $C$ es independiente y $B$ genera, luego $|C|\le|B|$. Las dos desigualdades obligan a $|B|=|C|$.
 
 
 ```anki
@@ -823,7 +841,7 @@ tags:
 > [!definicion] Dimensión
 > Si $V$ admite una base finita, su [[Matemáticas/Álgebra lineal/Espacios vectoriales/05 Bases y dimensión#La dimensión está bien definida|dimensión sobre $K$]], $\dim_K V$, es el número de vectores de cualquiera de sus bases. Si no admite una base finita, se dice que tiene dimensión infinita.
 
-El resultado anterior garantiza que el número no depende de la base elegida. El espacio nulo tiene como base la lista vacía y dimensión cero. El espacio $K[x]$ tiene dimensión infinita porque no admite generadores finitos.[^dimension]
+El resultado anterior garantiza que el número no depende de la base elegida. La [[#La base del espacio nulo|base del espacio nulo]] tiene cero vectores, así que $\dim_K\{0_V\}=0$. El espacio $K[x]$ tiene dimensión infinita porque no admite generadores finitos.[^dimension]
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -848,10 +866,10 @@ tags:
   - dimension
 ---
 > [!note] Pregunta
-> ¿Qué base y dimensión tiene el espacio nulo?
+> ¿Qué dimensión tiene el espacio nulo $\{0_V\}$?
 ===
 > [!important] Respuesta
-> La base vacía y dimensión cero. La lista $(0_V)$ no es base, porque es dependiente.
+> Dimensión cero, porque su base es la lista vacía y contiene cero vectores.
 ```
 
 ### Dimensiones de los espacios habituales
@@ -947,7 +965,7 @@ La [[#Cota entre independencia y generación|cota de intercambio]] da dos límit
 >
 > **$2\Rightarrow3$.** Si la lista no generase $V$, podríamos añadirle un vector de $V$ exterior a su generado. Por el [[#Añadir un vector conservando la independencia|criterio de ampliación]], tendríamos $n+1$ vectores independientes, por encima de la cota $n$.
 >
-> **$3\Rightarrow1$.** De la lista generadora se puede [[#Extraer una base de generadores|extraer una base]]. Esa base tiene $n$ vectores. Como la lista inicial ya tenía $n$, no hizo falta retirar ninguno. $\blacksquare$
+> **$3\Rightarrow1$.** De la lista generadora se puede [[#Extraer una base de generadores|extraer una base]]. Esa base tiene $n$ vectores. Como la lista inicial ya tenía $n$, no hizo falta retirar ninguno.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -985,7 +1003,7 @@ Sea $F$ un [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espaci
 > Si $k=n$, los [[#Criterios en dimensión $n$|criterios para una lista de $n$ vectores]] dicen que la lista también es base de $V$. Así,
 >
 > $$
-> F=\langle u_1,\ldots,u_n\rangle=V.\qquad\blacksquare
+> F=\langle u_1,\ldots,u_n\rangle=V.
 > $$
 
 
@@ -1030,7 +1048,7 @@ Las [[Matemáticas/Álgebra lineal/Espacios vectoriales/06 Coordenadas y cambio
 > \sum_{i=1}^n(\alpha_i-\beta_i)b_i=0_V.
 > $$
 >
-> La independencia de $B$ obliga a $\alpha_i-\beta_i=0_K$ para todo $i\in\{1,\ldots,n\}$. Por tanto $\alpha_i=\beta_i$ en cada posición. $\blacksquare$
+> La independencia de $B$ obliga a $\alpha_i-\beta_i=0_K$ para todo $i\in\{1,\ldots,n\}$. Por tanto $\alpha_i=\beta_i$ en cada posición.
 
 
 ```anki
@@ -1137,7 +1155,7 @@ tags:
 > [v]_C=\sum_j\alpha_j[b_j]_C.
 > $$
 >
-> Por la regla de columnas del producto matricial, esto es $P_{C\leftarrow B}[v]_B$ para la matriz indicada. Además, cualquier matriz que cumpla la definición debe enviar $[b_j]_B=e_j$ a $[b_j]_C$. Como multiplicar por $e_j$ selecciona la columna $j$, todas sus columnas quedan determinadas. $\blacksquare$
+> Por la regla de columnas del producto matricial, esto es $P_{C\leftarrow B}[v]_B$ para la matriz indicada. Además, cualquier matriz que cumpla la definición debe enviar $[b_j]_B=e_j$ a $[b_j]_C$. Como multiplicar por $e_j$ selecciona la columna $j$, todas sus columnas quedan determinadas.
 
 
 ```anki
@@ -1196,7 +1214,7 @@ Su producto en ambos órdenes con $P_{C\leftarrow E}$ es $I_2$.
 > =P_{C\leftarrow D}P_{D\leftarrow B}[v]_B.
 > $$
 >
-> Esto vale para todo $v\in V$. Por la unicidad de la [[#Convención de partida y llegada|matriz de cambio]], el producto es $P_{C\leftarrow B}$. $\blacksquare$
+> Esto vale para todo $v\in V$. Por la unicidad de la [[#Convención de partida y llegada|matriz de cambio]], el producto es $P_{C\leftarrow B}$.
 
 
 ```anki
@@ -1233,7 +1251,7 @@ tags:
 > P_{B\leftarrow C}P_{C\leftarrow B}=P_{B\leftarrow B}=I_n.
 > $$
 >
-> Hacer el recorrido en el otro orden da $P_{C\leftarrow B}P_{B\leftarrow C}=I_n$. Ambas matrices son inversas. $\blacksquare$
+> Hacer el recorrido en el otro orden da $P_{C\leftarrow B}P_{B\leftarrow C}=I_n$. Ambas matrices son inversas.
 
 
 ```anki
@@ -1261,6 +1279,8 @@ Las aulas 21–23 desarrollan independencia, bases, coordenadas y dimensión. La
 
 [^a21-independencia-matricial]: Mário Branco, FCUL, *ALGA 2026/27*, Aula 21, «Independência linear — Base», 04/11/2026, diapositiva 6 de 16. Allí se enuncian las tres condiciones equivalentes. La demostración desarrolla el producto por columnas y el recuento de pivotes. Los dos cálculos comparativos son ejemplos añadidos. [Aula 21, diap. 6](../course-docs/Aula%2021%20-%20Independencia%20Linear%20y%20Bases.pdf#page=6).
 [^a21-un-vector]: Misma fuente, diapositiva 7 de 16. El rótulo «Dem.: TPC» corresponde a la proposición completa, incluidos los dos casos de una lista con un único vector. [Aula 21, diap. 7](../course-docs/Aula%2021%20-%20Independencia%20Linear%20y%20Bases.pdf#page=7).
+
+[^a21-cierre]: Mário Branco, FCUL, *ALGA 2026/27*, «Independência linear — Base», Aula 21, diapositiva 16. Archivo «Aula 21 - Independencia Linear y Bases.pdf». Permutación de una base, independencia del sistema vacío y base del espacio nulo.
 
 [^a21-tpc-redundancia]: Aula 21, diapositiva 9. El criterio de dependencia por redundancia se deja como TPC. [Aula 21, diap. 9](../course-docs/Aula%2021%20-%20Independencia%20Linear%20y%20Bases.pdf#page=9).
 [^a21-tpc-listas]: Aula 21, diapositiva 10. Los cinco apartados de la proposición constituyen un solo TPC. [Aula 21, diap. 10](../course-docs/Aula%2021%20-%20Independencia%20Linear%20y%20Bases.pdf#page=10).

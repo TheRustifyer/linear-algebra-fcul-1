@@ -554,7 +554,7 @@ tags:
 > Las componentes coinciden en cualquier posición admisible. Por el criterio de igualdad de vectores,
 >
 > $$
-> \boxed{-(\alpha u)=(-\alpha)u=\alpha(-u)}\qquad\blacksquare
+> \boxed{-(\alpha u)=(-\alpha)u=\alpha(-u)}
 > $$
 
 ```anki
@@ -1786,7 +1786,7 @@ tags:
 > 2a_{ii}=0_K.
 > $$
 >
-> En $\mathbb R$ y $\mathbb C$ podemos dividir por $2$, y obtenemos $a_{ii}=0_K$. El argumento vale para cualquier índice diagonal. $\blacksquare$[^31]
+> En $\mathbb R$ y $\mathbb C$ podemos dividir por $2$, y obtenemos $a_{ii}=0_K$. El argumento vale para cualquier índice diagonal.[^31]
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Matrices
@@ -1946,7 +1946,6 @@ La propiedad explicita una consecuencia de la definición; su prueba se desarrol
 >
 > $$
 > \boxed{h_{ii}\in\mathbb R\qquad\forall i\in\{1,\ldots,n\}.}
-> \qquad\blacksquare
 > $$
 > [^6]
 
@@ -2118,7 +2117,6 @@ tags:
 >
 > $$
 > \boxed{\operatorname{Re}(q_{ii})=0\qquad\forall i\in\{1,\ldots,n\}.}
-> \qquad\blacksquare
 > $$
 > [^antihermiticas]
 

@@ -419,7 +419,7 @@ En cada posición se suman o multiplican elementos de $K$. Para comprobar los ax
 > Como las componentes correspondientes coinciden para toda posición, el criterio de igualdad de tuplas da
 >
 > $$
-> \boxed{(u+v)+w=u+(v+w).}\qquad\blacksquare
+> \boxed{(u+v)+w=u+(v+w).}
 > $$
 
 El vector cero de este espacio es $(0_K,\ldots,0_K)$.

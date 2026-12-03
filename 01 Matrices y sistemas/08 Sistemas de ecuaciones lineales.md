@@ -1360,7 +1360,7 @@ tags:
 > Las dos implicaciones prueban la igualdad de conjuntos:
 >
 > $$
-> \boxed{\operatorname{Sol}(AX=B)=u+\ker(A)}.\qquad\blacksquare
+> \boxed{\operatorname{Sol}(AX=B)=u+\ker(A)}.
 > $$
 
 ```anki

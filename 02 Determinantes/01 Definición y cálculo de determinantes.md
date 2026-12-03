@@ -96,7 +96,7 @@ Con $ad-bc\ne0$ podemos despejar $y$ y, después, $x$. Falta comprobar que la co
 >
 > **Si $a=c=0$**, la incógnita $x$ no aparece. Si existe una solución, podemos cambiar $x$ sin dejar de satisfacer las ecuaciones; por tanto, nunca es única. También $ad-bc=0$.
 >
-> Los tres casos cubren todos los valores de $a$ y $c$. En cada uno se cumple la equivalencia anunciada. $\blacksquare$
+> Los tres casos cubren todos los valores de $a$ y $c$. En cada uno se cumple la equivalencia anunciada.
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Determinantes
@@ -480,7 +480,7 @@ tags:
 > Si $A$ tiene una fila o columna nula, entonces $\det(A)=0$.[^a14]
 
 > [!demostracion] Demostración
-> Desarrollamos por esa fila o columna. Todos los sumandos contienen una entrada igual a cero, de modo que todos valen cero y también su suma. $\blacksquare$
+> Desarrollamos por esa fila o columna. Todos los sumandos contienen una entrada igual a cero, de modo que todos valen cero y también su suma.
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Determinantes
@@ -609,7 +609,7 @@ tags:
 >
 > términos formales. El factor $a_{1j}$ usa la primera fila y la columna $j$. Por hipótesis, cada término del menor usa una entrada de cada fila restante y de cada columna distinta de $j$. Al multiplicarlos queda **una entrada de cada fila y de cada columna original**. Los signos se multiplican y siguen siendo $+1$ o $-1$.
 >
-> Así se prueba el paso de $n-1$ a $n$ y, por inducción, la afirmación vale para todo $n\ge1$. Contamos términos antes de sustituir valores: que algunos sean cero no altera el recuento formal. $\blacksquare$[^recuento]
+> Así se prueba el paso de $n-1$ a $n$ y, por inducción, la afirmación vale para todo $n\ge1$. Contamos términos antes de sustituir valores: que algunos sean cero no altera el recuento formal.[^recuento]
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Determinantes

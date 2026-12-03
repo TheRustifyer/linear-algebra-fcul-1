@@ -146,7 +146,7 @@ tags:
 >
 > Si esto se cumple, para cualquier combinación de filas $s=\sum_i\alpha_if_i$ se tiene $sx=\sum_i\alpha_i(f_ix)=0$. Así, $x$ es ortogonal a todo el espacio fila.
 >
-> Recíprocamente, si $x$ es ortogonal al espacio fila, lo es a cada fila individual, pues cada una pertenece a él. Todas las componentes de $Ax$ son cero, luego $x\in\operatorname{Nul}(A)$. Las dos inclusiones prueban la igualdad. $\blacksquare$
+> Recíprocamente, si $x$ es ortogonal al espacio fila, lo es a cada fila individual, pues cada una pertenece a él. Todas las componentes de $Ax$ son cero, luego $x\in\operatorname{Nul}(A)$. Las dos inclusiones prueban la igualdad.
 
 
 ```anki
@@ -177,7 +177,7 @@ tags:
 #### Demostración
 
 > [!demostracion] Demostración
-> Aplicamos la propiedad anterior a $A^T$. Su espacio fila, leído como espacio de coordenadas, es el generado por las columnas de $A$. Por tanto $A^Ty=0$ equivale a ser ortogonal a cada columna y, por linealidad, a todo su generado. $\blacksquare$
+> Aplicamos la propiedad anterior a $A^T$. Su espacio fila, leído como espacio de coordenadas, es el generado por las columnas de $A$. Por tanto $A^Ty=0$ equivale a ser ortogonal a cada columna y, por linealidad, a todo su generado.
 
 
 ```anki
@@ -223,7 +223,7 @@ Con esa descripción podemos buscar una solución con una condición adicional: 
 > [!demostracion] Demostración
 > La intersección es trivial: si $x$ está en ambos subespacios, es ortogonal a todo el espacio fila y en particular a sí mismo. Entonces $x^Tx=\sum_i x_i^2=0$, lo que sobre $\mathbb R$ obliga a $x=0$.
 >
-> Si $r=r(A)$, las [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz#Las cuatro dimensiones|dimensiones del espacio fila y del núcleo]] suman $r+(n-r)=n$. Por [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Sumas de subespacios y suma directa#Dimensión de una suma|Grassmann]], la suma tiene dimensión $n$; como es subespacio de $\mathbb R^n$, coincide con él. La intersección trivial hace que la suma sea directa. $\blacksquare$
+> Si $r=r(A)$, las [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz#Las cuatro dimensiones|dimensiones del espacio fila y del núcleo]] suman $r+(n-r)=n$. Por [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Sumas de subespacios y suma directa#Dimensión de una suma|Grassmann]], la suma tiene dimensión $n$; como es subespacio de $\mathbb R^n$, coincide con él. La intersección trivial hace que la suma sea directa.
 
 
 ```anki
@@ -257,7 +257,7 @@ tags:
 > Ax_r=A(x_0-x_n)=b-0=b.
 > $$
 >
-> Esto prueba existencia. Si $u,v$ son soluciones del espacio fila, $A(u-v)=0$, luego $u-v$ pertenece al núcleo. También pertenece al espacio fila por cierre. Como la intersección es trivial, $u-v=0$ y $u=v$. $\blacksquare$
+> Esto prueba existencia. Si $u,v$ son soluciones del espacio fila, $A(u-v)=0$, luego $u-v$ pertenece al núcleo. También pertenece al espacio fila por cierre. Como la intersección es trivial, $u-v=0$ y $u=v$.
 
 
 ```anki
@@ -296,7 +296,7 @@ tags:
 > \end{aligned}
 > $$
 >
-> La igualdad sólo ocurre si $z=0$. Por tanto el mínimo es único y se alcanza en $x_r$. $\blacksquare$
+> La igualdad sólo ocurre si $z=0$. Por tanto el mínimo es único y se alcanza en $x_r$.
 
 
 ```anki
@@ -337,7 +337,7 @@ tags:
 >
 > La suma de cuadrados sólo puede ser cero si $Ax=0$. Por tanto $\operatorname{Nul}(A^TA)=\operatorname{Nul}(A)$.
 >
-> La matriz $A^TA$ es cuadrada de orden $n$, así que es invertible si y sólo si su núcleo es trivial. Rango–nulidad da la equivalencia final con $r(A)=n$, es decir, independencia de todas las columnas de $A$. $\blacksquare$
+> La matriz $A^TA$ es cuadrada de orden $n$, así que es invertible si y sólo si su núcleo es trivial. Rango–nulidad da la equivalencia final con $r(A)=n$, es decir, independencia de todas las columnas de $A$.
 
 
 ```anki

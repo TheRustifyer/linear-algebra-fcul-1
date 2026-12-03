@@ -326,7 +326,7 @@ tags:
 > \xrightarrow[L_i\leftarrow L_i-\lambda L_j]{}A.
 > $$
 >
-> En efecto, $(L_i+\lambda L_j)-\lambda L_j=L_i$; las demás filas permanecen iguales. Los tres tipos de operación tienen, por tanto, una operación inversa. $\blacksquare$[^a5]
+> En efecto, $(L_i+\lambda L_j)-\lambda L_j=L_i$; las demás filas permanecen iguales. Los tres tipos de operación tienen, por tanto, una operación inversa.[^a5]
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Sistemas lineales
@@ -681,7 +681,7 @@ Hay tres tipos de operación elemental por filas. Demostramos $EA=t(A)$ para cad
 > (P_{ij}A)_{jk}=a_{ik}.
 > $$
 >
-> Si $r$ es distinta de $i$ y $j$, la fila $r$ de $P_{ij}$ coincide con la fila $r$ de $I_m$, por lo que $(P_{ij}A)_{rk}=a_{rk}$. Así, las filas $i$ y $j$ se intercambian y las restantes quedan iguales. El producto coincide con $B$ en todas las entradas; por el criterio de igualdad de matrices, $P_{ij}A=B$. $\blacksquare$[^emdr]
+> Si $r$ es distinta de $i$ y $j$, la fila $r$ de $P_{ij}$ coincide con la fila $r$ de $I_m$, por lo que $(P_{ij}A)_{rk}=a_{rk}$. Así, las filas $i$ y $j$ se intercambian y las restantes quedan iguales. El producto coincide con $B$ en todas las entradas; por el criterio de igualdad de matrices, $P_{ij}A=B$.[^emdr]
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Sistemas lineales
@@ -728,7 +728,7 @@ tags:
 > (D_i(\lambda)A)_{ik}=\sum_{\ell=1}^{m}(D_i(\lambda))_{i\ell}a_{\ell k}=\lambda a_{ik}.
 > $$
 >
-> Si $r\ne i$, la fila $r$ de $D_i(\lambda)$ no cambia respecto de la identidad, y $(D_i(\lambda)A)_{rk}=a_{rk}$. El producto coincide con $B$ en cada posición: $D_i(\lambda)A=B$. El factor no nulo permite deshacer el escalado. $\blacksquare$[^emdr]
+> Si $r\ne i$, la fila $r$ de $D_i(\lambda)$ no cambia respecto de la identidad, y $(D_i(\lambda)A)_{rk}=a_{rk}$. El producto coincide con $B$ en cada posición: $D_i(\lambda)A=B$. El factor no nulo permite deshacer el escalado.[^emdr]
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Sistemas lineales
@@ -790,7 +790,7 @@ tags:
 > (E_{ij}(\lambda)A)_{ik}=a_{ik}+\lambda a_{jk}.
 > $$
 >
-> Para $r\ne i$, la fila $r$ de $E_{ij}(\lambda)$ sigue siendo la fila $r$ de la identidad, así que $(E_{ij}(\lambda)A)_{rk}=a_{rk}$. El producto tiene las mismas entradas que $B$: $E_{ij}(\lambda)A=B$. La condición $i\ne j$ mantiene intacta la fila fuente, necesaria para deshacer el reemplazo. $\blacksquare$[^emdr]
+> Para $r\ne i$, la fila $r$ de $E_{ij}(\lambda)$ sigue siendo la fila $r$ de la identidad, así que $(E_{ij}(\lambda)A)_{rk}=a_{rk}$. El producto tiene las mismas entradas que $B$: $E_{ij}(\lambda)A=B$. La condición $i\ne j$ mantiene intacta la fila fuente, necesaria para deshacer el reemplazo.[^emdr]
 
 ```anki
 deck: Matemáticas::Álgebra lineal::Sistemas lineales
@@ -928,7 +928,6 @@ $$
 >
 > $$
 > \boxed{B=QA,\qquad Q=E_pE_{p-1}\cdots E_1}.
-> \qquad\blacksquare
 > $$
 >
 > [^a5-composicion][^comp]
