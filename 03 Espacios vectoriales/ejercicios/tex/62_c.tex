@@ -1,0 +1,253 @@
+$$
+W_3=
+\left\{
+    [a_{ij}]\in M_3(\mathbb{R}):
+    a_{11}+a_{23}=0,\quad
+    a_{21}-5a_{33}=0
+\right\}.
+$$
+
+\begin{answer}
+
+    \textbf{Method 1: Subspace criterion.}
+
+    \textbf{S1.}
+
+    $$
+    \begin{cases}
+        0+0=0,\\
+        0-5\cdot0=0
+    \end{cases}
+    \implies
+    0_{M_3(\mathbb{R})}\in W_3.
+    $$
+
+    \textbf{S2.} Let $A=[a_{ij}],B=[b_{ij}]\in W_3$.
+
+    By hypothesis,
+
+    $$
+    \begin{cases}
+        a_{11}+a_{23}=0,\\
+        a_{21}-5a_{33}=0,\\
+        b_{11}+b_{23}=0,\\
+        b_{21}-5b_{33}=0.
+    \end{cases}
+    $$
+
+    For the corresponding entries of $A+B$,
+
+    $$
+    \begin{aligned}
+        &(a_{11}+b_{11})+(a_{23}+b_{23})\\
+        &=\underbrace{(a_{11}+a_{23})}_{=0}
+            +\underbrace{(b_{11}+b_{23})}_{=0}\\
+        &=0,
+    \end{aligned}
+    $$
+
+    and
+
+    $$
+    \begin{aligned}
+        &(a_{21}+b_{21})-5(a_{33}+b_{33})\\
+        &=\underbrace{(a_{21}-5a_{33})}_{=0}
+            +\underbrace{(b_{21}-5b_{33})}_{=0}\\
+        &=0.
+    \end{aligned}
+    $$
+
+    Therefore, $A+B\in W_3$.
+
+    \textbf{S3.} Let $\alpha\in\mathbb{R}$
+    and $A\in W_3$.
+
+    $$
+    \begin{aligned}
+        \alpha a_{11}+\alpha a_{23}
+            &=\alpha(a_{11}+a_{23})=0,\\
+        \alpha a_{21}-5\alpha a_{33}
+            &=\alpha(a_{21}-5a_{33})=0.
+    \end{aligned}
+    $$
+
+    Therefore, $\alpha A\in W_3$.
+
+    $$
+    \boxed{W_3\leq M_3(\mathbb{R})}
+    $$
+
+    \textbf{Method 2: Intersection of subspaces.}
+
+    Let
+
+    $$
+    F=\{[a_{ij}]\in M_3(\mathbb{R}):
+    a_{11}+a_{23}=0\},
+    $$
+
+    $$
+    G=\{[a_{ij}]\in M_3(\mathbb{R}):
+    a_{21}-5a_{33}=0\}.
+    $$
+
+    The previous calculations establish S1, S2
+    and S3 for each condition separately. Hence,
+
+    $$
+    F,G\leq M_3(\mathbb{R}).
+    $$
+
+    Since the intersection of vector subspaces
+    is a vector subspace,
+
+    $$
+    \boxed{W_3=F\cap G\leq M_3(\mathbb{R})}
+    $$
+
+    \textbf{Method 3: Generated subspace.}
+
+    From the defining equations,
+
+    $$
+    \begin{cases}
+        a_{11}+a_{23}=0,\\
+        a_{21}-5a_{33}=0
+    \end{cases}
+    \iff
+    \begin{cases}
+        a_{11}=-a_{23},\\
+        a_{21}=5a_{33}.
+    \end{cases}
+    $$
+
+    Thus, every matrix in $W_3$ has the form
+
+    $$
+    A=
+    \begin{bmatrix}
+        -a_{23} & a_{12} & a_{13}\\
+        5a_{33} & a_{22} & a_{23}\\
+        a_{31} & a_{32} & a_{33}
+    \end{bmatrix}.
+    $$
+
+    The seven free parameters are
+
+    $$
+    a_{12},a_{13},a_{22},a_{23},
+    a_{31},a_{32},a_{33}\in\mathbb{R}.
+    $$
+
+    Separating their contributions,
+
+    $$
+    \begin{aligned}
+    A={}&
+    a_{12}
+    \underbrace{
+    \begin{bmatrix}
+        0&1&0\\0&0&0\\0&0&0
+    \end{bmatrix}}_{A_1}
+    +
+    a_{13}
+    \underbrace{
+    \begin{bmatrix}
+        0&0&1\\0&0&0\\0&0&0
+    \end{bmatrix}}_{A_2}
+    \\[6pt]
+    &+
+    a_{22}
+    \underbrace{
+    \begin{bmatrix}
+        0&0&0\\0&1&0\\0&0&0
+    \end{bmatrix}}_{A_3}
+    +
+    a_{23}
+    \underbrace{
+    \begin{bmatrix}
+        -1&0&0\\0&0&1\\0&0&0
+    \end{bmatrix}}_{A_4}
+    \\[6pt]
+    &+
+    a_{31}
+    \underbrace{
+    \begin{bmatrix}
+        0&0&0\\0&0&0\\1&0&0
+    \end{bmatrix}}_{A_5}
+    +
+    a_{32}
+    \underbrace{
+    \begin{bmatrix}
+        0&0&0\\0&0&0\\0&1&0
+    \end{bmatrix}}_{A_6}
+    \\[6pt]
+    &+
+    a_{33}
+    \underbrace{
+    \begin{bmatrix}
+        0&0&0\\5&0&0\\0&0&1
+    \end{bmatrix}}_{A_7}.
+    \end{aligned}
+    $$
+
+    Since all seven parameters range freely
+    over $\mathbb{R}$,
+
+    $$
+    W_3=\langle A_1,A_2,A_3,A_4,A_5,A_6,A_7\rangle.
+    $$
+
+    Therefore,
+
+    $$
+    \boxed{W_3\leq M_3(\mathbb{R})}
+    $$
+
+    \textbf{Additional result: Basis and dimension.}
+
+    Consider
+
+    $$
+    \alpha_1A_1+\cdots+\alpha_7A_7
+    =0_{M_3(\mathbb{R})}.
+    $$
+
+    Equivalently,
+
+    $$
+    \begin{bmatrix}
+        -\alpha_4 & \alpha_1 & \alpha_2\\
+        5\alpha_7 & \alpha_3 & \alpha_4\\
+        \alpha_5 & \alpha_6 & \alpha_7
+    \end{bmatrix}
+    =
+    \begin{bmatrix}
+        0&0&0\\
+        0&0&0\\
+        0&0&0
+    \end{bmatrix}.
+    $$
+
+    By equality of matrices,
+
+    $$
+    \alpha_1=\alpha_2=\cdots=\alpha_7=0.
+    $$
+
+    Hence, the generators are linearly independent.
+
+    $$
+    \boxed{\mathcal{B}_{W_3}=(A_1,\ldots,A_7)}
+    \qquad
+    \boxed{\dim_{\mathbb{R}}W_3=7}
+    $$
+
+    \textcolor{red}{
+    Note: the two independent linear constraints
+    eliminate two degrees of freedom from the
+    nine-dimensional ambient space. There are
+    seven free parameters, not two.
+    }
+
+\end{answer}

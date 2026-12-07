@@ -1,0 +1,57 @@
+$$
+W_4=
+\left\{
+    [a_{ij}]\in M_3(\mathbb{R}):
+    a_{11}=a_{12}=a_{13}
+\right\}.
+$$
+
+\begin{answer}
+
+    Every matrix in $W_4$ has the form
+
+    $$
+    A=
+    \begin{bmatrix}
+        t&t&t\\
+        a_{21}&a_{22}&a_{23}\\
+        a_{31}&a_{32}&a_{33}
+    \end{bmatrix},
+    $$
+
+    where all seven parameters belong to
+    $\mathbb{R}$.
+
+    Let $E_{ij}$ denote the matrix whose
+    $(i,j)$ entry is $1$ and whose remaining
+    entries are zero.
+
+    Then,
+
+    $$
+    \begin{aligned}
+    A={}&t(E_{11}+E_{12}+E_{13})\\
+        &+a_{21}E_{21}+a_{22}E_{22}+a_{23}E_{23}\\
+        &+a_{31}E_{31}+a_{32}E_{32}+a_{33}E_{33}.
+    \end{aligned}
+    $$
+
+    Hence,
+
+    $$
+    \begin{aligned}
+    W_4=\langle
+        &E_{11}+E_{12}+E_{13},\\
+        &E_{21},E_{22},E_{23},\\
+        &E_{31},E_{32},E_{33}
+    \rangle.
+    \end{aligned}
+    $$
+
+    Since every span is a vector subspace,
+
+    $$
+    \boxed{W_4\leq M_3(\mathbb{R})}
+    $$
+
+\end{answer}

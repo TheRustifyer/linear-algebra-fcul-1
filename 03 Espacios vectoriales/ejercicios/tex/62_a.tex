@@ -1,0 +1,166 @@
+$$
+W_1=
+\left\{
+    \begin{bmatrix}
+        0 & x & y\\
+        -x & 2y & 0\\
+        2x & 0 & -y
+    \end{bmatrix}
+    :x,y\in\mathbb{R}
+\right\}.
+$$
+
+\begin{answer}
+
+    \textbf{Method 1: Subspace criterion.}
+
+    \textbf{S1.} Taking $x=y=0$,
+
+    $$
+    \begin{bmatrix}
+        0 & 0 & 0\\
+        0 & 0 & 0\\
+        0 & 0 & 0
+    \end{bmatrix}
+    \in W_1.
+    $$
+
+    \textbf{S2.} Let $A,B\in W_1$, where
+
+    $$
+    A=
+    \begin{bmatrix}
+        0 & x & y\\
+        -x & 2y & 0\\
+        2x & 0 & -y
+    \end{bmatrix},
+    \quad
+    B=
+    \begin{bmatrix}
+        0 & a & b\\
+        -a & 2b & 0\\
+        2a & 0 & -b
+    \end{bmatrix},
+    $$
+
+    with $x,y,a,b\in\mathbb{R}$.
+
+    $$
+    A+B=
+    \begin{bmatrix}
+        0 & x+a & y+b\\
+        -(x+a) & 2(y+b) & 0\\
+        2(x+a) & 0 & -(y+b)
+    \end{bmatrix}.
+    $$
+
+    Since $x+a,y+b\in\mathbb{R}$,
+
+    $$
+    A+B\in W_1.
+    $$
+
+    \textbf{S3.} Let $\alpha\in\mathbb{R}$ and
+    $A\in W_1$.
+
+    $$
+    \alpha A=
+    \begin{bmatrix}
+        0 & \alpha x & \alpha y\\
+        -\alpha x & 2\alpha y & 0\\
+        2\alpha x & 0 & -\alpha y
+    \end{bmatrix}.
+    $$
+
+    Since $\alpha x,\alpha y\in\mathbb{R}$,
+
+    $$
+    \alpha A\in W_1.
+    $$
+
+    Therefore,
+
+    $$
+    \boxed{W_1\leq M_3(\mathbb{R})}
+    $$
+
+    \textbf{Method 2: Generated subspace.}
+
+    Any matrix $A\in W_1$ can be expressed as
+
+    $$
+    A=
+    x\underbrace{
+    \begin{bmatrix}
+        0 & 1 & 0\\
+        -1 & 0 & 0\\
+        2 & 0 & 0
+    \end{bmatrix}}_{A_1}
+    +
+    y\underbrace{
+    \begin{bmatrix}
+        0 & 0 & 1\\
+        0 & 2 & 0\\
+        0 & 0 & -1
+    \end{bmatrix}}_{A_2}.
+    $$
+
+    Hence,
+
+    $$
+    \begin{aligned}
+        W_1
+        &=\{xA_1+yA_2:x,y\in\mathbb{R}\}\\
+        &=\langle A_1,A_2\rangle.
+    \end{aligned}
+    $$
+
+    Since every span is a vector subspace,
+
+    $$
+    \boxed{
+        W_1=\langle A_1,A_2\rangle
+        \leq M_3(\mathbb{R})
+    }
+    $$
+
+    \textbf{Additional result: Basis and dimension.}
+
+    To check linear independence, consider
+
+    $$
+    \alpha A_1+\beta A_2=0_{M_3(\mathbb{R})}.
+    $$
+
+    Equivalently,
+
+    $$
+    \begin{bmatrix}
+        0 & \alpha & \beta\\
+        -\alpha & 2\beta & 0\\
+        2\alpha & 0 & -\beta
+    \end{bmatrix}
+    =
+    \begin{bmatrix}
+        0 & 0 & 0\\
+        0 & 0 & 0\\
+        0 & 0 & 0
+    \end{bmatrix}.
+    $$
+
+    By equality of matrices,
+
+    $$
+    \alpha=\beta=0.
+    $$
+
+    Thus, $(A_1,A_2)$ is linearly independent
+    and generates $W_1$.
+
+    $$
+    \boxed{\mathcal{B}_{W_1}=(A_1,A_2)}
+    \qquad
+    \boxed{\dim_{\mathbb{R}}W_1=2}
+    $$
+
+\end{answer}
