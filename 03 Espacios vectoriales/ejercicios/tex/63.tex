@@ -1,0 +1,179 @@
+Determine, with justification, whether:
+
+\begin{enumerate}[label=\alph*)]
+
+    \item $V=\{A\in M_3(\mathbb{R}):A+A^T=0\}$
+    is a vector subspace of the real vector space
+    $M_3(\mathbb{R})$.
+
+    \begin{answer}
+
+        By definition,
+
+        $$
+        A+A^T=0
+        \iff A^T=-A
+        \iff a_{ji}=-a_{ij}.
+        $$
+
+        For the diagonal entries,
+
+        $$
+        a_{ii}=-a_{ii}
+        \implies 2a_{ii}=0
+        \implies a_{ii}=0.
+        $$
+
+        Therefore, every matrix $A\in V$ has the form
+
+        $$
+        A=
+        \begin{bmatrix}
+            0&a&b\\
+            -a&0&c\\
+            -b&-c&0
+        \end{bmatrix},
+        \qquad a,b,c\in\mathbb{R}.
+        $$
+
+        Separating the free parameters,
+
+        $$
+        A=
+        a\underbrace{
+        \begin{bmatrix}
+            0&1&0\\
+            -1&0&0\\
+            0&0&0
+        \end{bmatrix}}_{A_1}
+        +
+        b\underbrace{
+        \begin{bmatrix}
+            0&0&1\\
+            0&0&0\\
+            -1&0&0
+        \end{bmatrix}}_{A_2}
+        +
+        c\underbrace{
+        \begin{bmatrix}
+            0&0&0\\
+            0&0&1\\
+            0&-1&0
+        \end{bmatrix}}_{A_3}.
+        $$
+
+        Hence,
+
+        $$
+        V=\langle A_1,A_2,A_3\rangle.
+        $$
+
+        Since every generated subspace is a vector subspace,
+
+        $$
+        \boxed{V\leq M_3(\mathbb{R})}
+        $$
+
+    \end{answer}
+
+
+    \item $W=\{A\in M_3(\mathbb{C}):
+    A+\overline{A}^{T}=0\}$
+    is a vector subspace of the complex vector space
+    $M_3(\mathbb{C})$.
+
+    \begin{answer}
+
+        \textbf{S3.} Consider $\alpha=i\in\mathbb{C}$ and
+
+        $$
+        A=
+        \begin{bmatrix}
+            i&0&0\\
+            0&0&0\\
+            0&0&0
+        \end{bmatrix}.
+        $$
+
+        We have
+
+        $$
+        A+\overline{A}^{T}
+        =
+        \begin{bmatrix}
+            i&0&0\\
+            0&0&0\\
+            0&0&0
+        \end{bmatrix}
+        +
+        \begin{bmatrix}
+            -i&0&0\\
+            0&0&0\\
+            0&0&0
+        \end{bmatrix}
+        =0.
+        $$
+
+        Therefore, $A\in W$.
+
+        However,
+
+        $$
+        \alpha A=
+        \begin{bmatrix}
+            -1&0&0\\
+            0&0&0\\
+            0&0&0
+        \end{bmatrix},
+        $$
+
+        and
+
+        $$
+        \begin{aligned}
+        \alpha A+\overline{(\alpha A)}^T
+        &=
+        \begin{bmatrix}
+            -1&0&0\\
+            0&0&0\\
+            0&0&0
+        \end{bmatrix}
+        +
+        \begin{bmatrix}
+            -1&0&0\\
+            0&0&0\\
+            0&0&0
+        \end{bmatrix}\\[6pt]
+        &=
+        \begin{bmatrix}
+            -2&0&0\\
+            0&0&0\\
+            0&0&0
+        \end{bmatrix}
+        \neq 0.
+        \end{aligned}
+        $$
+
+        Thus,
+
+        $$
+        A\in W,\quad \alpha\in\mathbb{C},
+        \quad \alpha A\notin W.
+        $$
+
+        S3 is not satisfied.
+
+        $$
+        \boxed{W\not\leq M_3(\mathbb{C})}
+        $$
+
+        \textcolor{red}{
+        Note: the choice of the scalar field matters.
+        The set of skew-Hermitian matrices is a real
+        vector subspace of $M_3(\mathbb{C})$ considered
+        over $\mathbb{R}$, but not a complex vector subspace.
+        }
+
+    \end{answer}
+
+\end{enumerate}
