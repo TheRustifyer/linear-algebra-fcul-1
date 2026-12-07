@@ -2,7 +2,7 @@
   "schema": 1,
   "recipe": "ea47ff4cde1da3af7e7d58af7827098d6e61c1238f763e9de58ae2df5c771ba5",
   "engine": "Argos Translate",
-  "sourceCommit": "82850753c3ebb7b3426584ca7ded44cb2b5fa8fc",
+  "sourceCommit": "2b022028a6ee6e4527a6bd5510f0659b513b7a82",
   "documents": [
     {
       "path": "00 Fundamentos/01 Teoría elemental de conjuntos.md",
@@ -174,7 +174,7 @@
     },
     {
       "path": "03 Espacios vectoriales/01 Espacios vectoriales y axiomas.md",
-      "sourceHash": "5a0d3e84e99a71b7b97a7c2a62ca8b24225d583c69fb79d9bd178094f5d155b2"
+      "sourceHash": "c5848f3a1ad2ecaafeacb89eff9051a085c45ab0aed0c9c50c5f219a1b0d67c7"
     },
     {
       "path": "03 Espacios vectoriales/02 Propiedades derivadas de los axiomas.md",
@@ -186,39 +186,43 @@
     },
     {
       "path": "03 Espacios vectoriales/04 Combinaciones lineales y espacio generado.md",
-      "sourceHash": "2fda6e517ac4661b5a2fb8d48696625135802db5c53804f398bced7cf8de4229"
+      "sourceHash": "7f3047a2cca79019d4c5cda70dbbb0edc8142fc231f4b76bf8d4e4216a38024c"
     },
     {
       "path": "03 Espacios vectoriales/05 Espacios asociados a una matriz.md",
-      "sourceHash": "44d8a5cf226b0043e8f0c32087fec450041334b680db5b0ee06511aaaf7ccdd4"
+      "sourceHash": "c39ca7ffc58799d840b609e9f3af8cbf471c76f705bc6895ef8a73acb9f1c377"
     },
     {
-      "path": "03 Espacios vectoriales/06 Independencia, bases y coordenadas.md",
-      "sourceHash": "7f552022d9b4001d9f3363a7097a6d41c7ed3a0ea3adf2a7042906e939d3f38a"
+      "path": "03 Espacios vectoriales/06 Independencia y dependencia lineal.md",
+      "sourceHash": "af4f333e9bbf17f5a0aa73997bf6fdb684770a5813c4642517e2074dc82e1904"
     },
     {
-      "path": "03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz.md",
-      "sourceHash": "d04eda53477d3b44e3875650baec64138afc456e05bfea638f6f60136c175c45"
+      "path": "03 Espacios vectoriales/07 Bases, dimensión y coordenadas.md",
+      "sourceHash": "fa64d579eec3a2ceec47f6f948f882b0ea4dce932926fa6641807fae13479387"
     },
     {
-      "path": "03 Espacios vectoriales/08 Sumas de subespacios y suma directa.md",
-      "sourceHash": "7ef746ede4a439fe73a9ce8949754c1b4fff8d34f00f8398f82283343d7b14f7"
+      "path": "03 Espacios vectoriales/08 Bases y rango de los espacios asociados a una matriz.md",
+      "sourceHash": "fbf59af6ba3bf8ffc3b08279a574cf03b5b01f9347296d85d16fe473a38878f3"
     },
     {
-      "path": "03 Espacios vectoriales/09 Cuatro subespacios fundamentales.md",
-      "sourceHash": "1cc5c58f0603c776571a99b85ab2ec3dc5dbbfff2b74f8106c82213a0a7d5dba"
+      "path": "03 Espacios vectoriales/09 Sumas de subespacios y suma directa.md",
+      "sourceHash": "2f82024f89c9164dfea166f04854336906dc58f26a1b0d3b21fbe0d487ba7d9e"
     },
     {
-      "path": "03 Espacios vectoriales/10 Matrices de rango uno.md",
+      "path": "03 Espacios vectoriales/10 Ortogonalidad.md",
+      "sourceHash": "1fe0329281d2c3326a4c9f15c91e8b60748c30d0b63dd11ba85a6160182998fb"
+    },
+    {
+      "path": "03 Espacios vectoriales/11 Matrices de rango uno.md",
       "sourceHash": "a84854071e652fe974e45309f7b921912b298bd778b6d223cec7f8473bd1c8c7"
     },
     {
-      "path": "03 Espacios vectoriales/11 Grafos, redes y matrices de incidencia.md",
+      "path": "03 Espacios vectoriales/12 Grafos, redes y matrices de incidencia.md",
       "sourceHash": "ef21b4450b3910fbaa047b91c6818f478ca72a30810182670120690c8826eb2c"
     },
     {
       "path": "03 Espacios vectoriales/Resumen - Espacios Vectoriales ALGA I.md",
-      "sourceHash": "1d4bc1b0262a4080f5b5a58e89b0d7e92802f3830c52c317472ef1200dda1c82"
+      "sourceHash": "06555a97f7a024cdbca94fc4fa86ba11079b7dbd94a5f0241a1a6c97e92bf0df"
     },
     {
       "path": "03 Espacios vectoriales/assets/01-circunferencia-cierre.excalidraw.md",
@@ -278,11 +282,11 @@
     },
     {
       "path": "04 Transformaciones lineales/02 Transformaciones, núcleo e imagen.md",
-      "sourceHash": "4f7a7af68d085c01387d0e68021060af2e9062200310c993b8e10dbb3a407487"
+      "sourceHash": "b0fbf7f2c1d38e4643aecbfaf72b993fb00fdff09ef06a7411491bfa43c6b337"
     },
     {
       "path": "04 Transformaciones lineales/03 Representación matricial e isomorfismos.md",
-      "sourceHash": "9ad608b405bf55f8d04d3e9d7c16705c48efafb241b3462177191ac93eaa8bc2"
+      "sourceHash": "b3c99f935c7d86c5af53189435dc702777c796854ece968a079ae6b2340b7df3"
     },
     {
       "path": "04 Transformaciones lineales/04 Transformaciones geométricas y composición.md",
@@ -390,25 +394,25 @@
     },
     {
       "path": "assets/anki/ALGA — Tarjetas de ampliación.md",
-      "sourceHash": "1ff21800e72c8d8e4a736ea68a9bbb4d5368ad9a8ccdd3804804e33578092752"
+      "sourceHash": "07e44ff69de49d19b66e17478e1cdb5039b73a5f5231397b9b8f8eec1fdfa3eb"
     },
     {
       "path": "index.md",
-      "sourceHash": "53504b84e22c53ec4442495add88f51d5a12035dc0504aca4d52a86cdfbfa5a0"
+      "sourceHash": "dbfb6d6c4f73e048a5b8bc6e17a0668b1412d75df87244f0469ec7956400dc29"
     }
   ],
   "stats": {
     "en": {
-      "translated": 348,
-      "reused": 11200,
+      "translated": 2223,
+      "reused": 10470,
       "invalidated": 0,
-      "total": 11548
+      "total": 12693
     },
     "pt": {
-      "translated": 348,
-      "reused": 11200,
+      "translated": 2223,
+      "reused": 10470,
       "invalidated": 0,
-      "total": 11548
+      "total": 12693
     }
   }
 }
