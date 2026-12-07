@@ -1,0 +1,80 @@
+Determine, with justification, whether, in the real
+vector space $\mathcal{F}(\mathbb{R})$:
+
+\begin{enumerate}[label=\alph*)]
+
+    \item The function $\cos(2x)$ is a linear combination
+    of $\sin^2(x)$ and $\cos^2(x)$.
+
+    \begin{answer}
+
+        By the double-angle trigonometric identity,
+
+        $$
+        \cos(2x)=\cos^2(x)-\sin^2(x).
+        $$
+
+        Therefore,
+
+        $$
+        \cos(2x)=(-1)\sin^2(x)+1\cos^2(x),
+        \qquad \forall x\in\mathbb{R}.
+        $$
+
+        Hence,
+
+        $$
+        \boxed{
+            \cos(2x)\in
+            \langle\sin^2(x),\cos^2(x)\rangle
+        }
+        $$
+
+    \end{answer}
+
+
+    \item The function $\cos(x)$ is a linear combination
+    of $\sin^2(x)$ and $\cos^2(x)$.
+
+    \begin{answer}
+
+        Suppose there exist $\alpha,\beta\in\mathbb{R}$
+        such that
+
+        $$
+        \cos(x)=\alpha\sin^2(x)+\beta\cos^2(x),
+        \qquad \forall x\in\mathbb{R}.
+        $$
+
+        Taking $x=0$,
+
+        $$
+        1=\alpha\cdot0+\beta\cdot1
+        \implies\beta=1.
+        $$
+
+        Taking $x=\pi$,
+
+        $$
+        -1=\alpha\cdot0+\beta\cdot1
+        \implies\beta=-1.
+        $$
+
+        We obtain a contradiction. Therefore,
+
+        $$
+        \boxed{
+            \cos(x)\notin
+            \langle\sin^2(x),\cos^2(x)\rangle
+        }
+        $$
+
+        \textcolor{red}{
+            Equality of functions must hold for every
+            element of their domain. A single
+            contradiction is sufficient to disprove it.
+        }
+
+    \end{answer}
+
+\end{enumerate}
