@@ -1,0 +1,66 @@
+$(-5,3,-5)$ is a linear combination of
+$(4,-6,1)$, $(1,-2,-1)$ and $(-1,0,-4)$.
+
+\begin{answer}
+
+    Reordering the generators to simplify Gaussian
+    elimination,
+
+    $$
+    [A|B]=
+    \left[
+    \begin{array}{rrr|r}
+        -1&1&4&-5\\
+        0&-2&-6&3\\
+        -4&-1&1&-5
+    \end{array}
+    \right]
+    $$
+
+    $$
+    \xrightarrow{L_3\leftarrow L_3-4L_1}
+    \left[
+    \begin{array}{rrr|r}
+        -1&1&4&-5\\
+        0&-2&-6&3\\
+        0&-5&-15&15
+    \end{array}
+    \right]
+    $$
+
+    $$
+    \xrightarrow{L_3\leftarrow 2L_3}
+    \left[
+    \begin{array}{rrr|r}
+        -1&1&4&-5\\
+        0&-2&-6&3\\
+        0&-10&-30&30
+    \end{array}
+    \right]
+    $$
+
+    $$
+    \xrightarrow{L_3\leftarrow L_3-5L_2}
+    \left[
+    \begin{array}{rrr|r}
+        -1&1&4&-5\\
+        0&-2&-6&3\\
+        0&0&0&15
+    \end{array}
+    \right].
+    $$
+
+    By the Rouché--Capelli theorem,
+
+    $$
+    r(A)=2<r([A|B])=3\implies\text{SI}.
+    $$
+
+    Therefore,
+
+    $$
+    \boxed{(-5,3,-5)\notin
+    \langle(4,-6,1),(1,-2,-1),(-1,0,-4)\rangle}
+    $$
+
+\end{answer}

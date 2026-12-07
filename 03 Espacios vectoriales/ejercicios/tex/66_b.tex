@@ -1,0 +1,95 @@
+$(-8,5,-7)$ is a linear combination of
+$(2,-1,1)$ and $(1,0,-2)$.
+
+\begin{answer}
+
+    Let $\alpha,\beta\in\mathbb{R}$.
+
+    $$
+    \alpha(2,-1,1)+\beta(1,0,-2)=(-8,5,-7).
+    $$
+
+    Applying Gaussian elimination,
+
+    $$
+    [A|B]=
+    \left[
+    \begin{array}{rr|r}
+        2&1&-8\\
+        -1&0&5\\
+        1&-2&-7
+    \end{array}
+    \right]
+    \xrightarrow{L_1\leftrightarrow L_3}
+    \left[
+    \begin{array}{rr|r}
+        1&-2&-7\\
+        -1&0&5\\
+        2&1&-8
+    \end{array}
+    \right]
+    $$
+
+    $$
+    \xrightarrow{L_2\leftrightarrow L_3}
+    \left[
+    \begin{array}{rr|r}
+        1&-2&-7\\
+        2&1&-8\\
+        -1&0&5
+    \end{array}
+    \right]
+    \xrightarrow{L_2\leftarrow L_2-2L_1}
+    \left[
+    \begin{array}{rr|r}
+        1&-2&-7\\
+        0&5&6\\
+        -1&0&5
+    \end{array}
+    \right]
+    $$
+
+    $$
+    \xrightarrow{L_3\leftarrow L_3+L_1}
+    \left[
+    \begin{array}{rr|r}
+        1&-2&-7\\
+        0&5&6\\
+        0&-2&-2
+    \end{array}
+    \right]
+    \xrightarrow{L_3\leftarrow 5L_3}
+    \left[
+    \begin{array}{rr|r}
+        1&-2&-7\\
+        0&5&6\\
+        0&-10&-10
+    \end{array}
+    \right]
+    $$
+
+    $$
+    \xrightarrow{L_3\leftarrow L_3+2L_2}
+    \left[
+    \begin{array}{rr|r}
+        1&-2&-7\\
+        0&5&6\\
+        0&0&2
+    \end{array}
+    \right].
+    $$
+
+    By the Rouché--Capelli theorem,
+
+    $$
+    r(A)=2<r([A|B])=3\implies\text{SI}.
+    $$
+
+    Therefore,
+
+    $$
+    \boxed{(-8,5,-7)\notin
+    \langle(2,-1,1),(1,0,-2)\rangle}
+    $$
+
+\end{answer}

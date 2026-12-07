@@ -1,0 +1,55 @@
+$(-5,3,-5)$ is a linear combination of
+$(1,0,1)$, $(0,1,-1)$, $(1,0,-1)$ and $(2,-1,1)$.
+
+\begin{answer}
+
+    Let $\alpha,\beta,\gamma,\delta\in\mathbb{R}$.
+
+    $$
+    \alpha(1,0,1)+\beta(0,1,-1)
+    +\gamma(1,0,-1)+\delta(2,-1,1)
+    =(-5,3,-5).
+    $$
+
+    Equating components,
+
+    $$
+    \begin{cases}
+        \alpha+\gamma+2\delta=-5,\\
+        \beta-\delta=3,\\
+        \alpha-\beta-\gamma+\delta=-5.
+    \end{cases}
+    $$
+
+    Taking $\delta=0$, we obtain
+
+    $$
+    \begin{cases}
+        \alpha+\gamma=-5,\\
+        \beta=3,\\
+        \alpha-\gamma=-2
+    \end{cases}
+    \iff
+    \begin{cases}
+        \alpha=-\dfrac{7}{2},\\
+        \beta=3,\\
+        \gamma=-\dfrac{3}{2}.
+    \end{cases}
+    $$
+
+    Therefore,
+
+    $$
+    (-5,3,-5)=
+    -\frac{7}{2}(1,0,1)
+    +3(0,1,-1)
+    -\frac{3}{2}(1,0,-1)
+    +0(2,-1,1).
+    $$
+
+    $$
+    \boxed{(-5,3,-5)\in
+    \langle(1,0,1),(0,1,-1),(1,0,-1),(2,-1,1)\rangle}
+    $$
+
+\end{answer}
