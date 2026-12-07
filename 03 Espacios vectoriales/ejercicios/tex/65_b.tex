@@ -1,0 +1,46 @@
+$$
+F_2=\{f\in\mathcal{F}(\mathbb{R}):
+\forall x\in\mathbb{R},\ f(x)=f(x+2\pi)\}.
+$$
+
+\begin{answer}
+
+    \textbf{S1.} The zero function satisfies
+
+    $$
+    0(x)=0(x+2\pi)=0.
+    $$
+
+    Hence, $0_{\mathcal{F}(\mathbb{R})}\in F_2$.
+
+    \textbf{S2.} Let $f,g\in F_2$.
+
+    $$
+    \begin{aligned}
+        (f+g)(x+2\pi)
+        &=f(x+2\pi)+g(x+2\pi)\\
+        &=f(x)+g(x)\\
+        &=(f+g)(x).
+    \end{aligned}
+    $$
+
+    Hence, $f+g\in F_2$.
+
+    \textbf{S3.} Let $f\in F_2$ and $\alpha\in\mathbb{R}$.
+
+    $$
+    \begin{aligned}
+        (\alpha f)(x+2\pi)
+        &=\alpha f(x+2\pi)\\
+        &=\alpha f(x)\\
+        &=(\alpha f)(x).
+    \end{aligned}
+    $$
+
+    Hence, $\alpha f\in F_2$.
+
+    $$
+    \boxed{F_2\leq\mathcal{F}(\mathbb{R})}
+    $$
+
+\end{answer}

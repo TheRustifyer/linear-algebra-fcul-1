@@ -1,0 +1,44 @@
+$$
+F_1=\{f\in\mathcal{F}(\mathbb{R}):
+\forall x\in\mathbb{R},\ f(-x)=-f(x)\}.
+$$
+
+\begin{answer}
+
+    \textbf{S1.} For the zero function,
+
+    $$
+    0=-0\implies 0_{\mathcal{F}(\mathbb{R})}\in F_1.
+    $$
+
+    \textbf{S2.} Let $f,g\in F_1$. Then,
+
+    $$
+    \begin{aligned}
+        (f+g)(-x)
+        &=f(-x)+g(-x)\\
+        &=-f(x)-g(x)\\
+        &=-(f+g)(x).
+    \end{aligned}
+    $$
+
+    Hence, $f+g\in F_1$.
+
+    \textbf{S3.} Let $f\in F_1$ and $\alpha\in\mathbb{R}$.
+
+    $$
+    \begin{aligned}
+        (\alpha f)(-x)
+        &=\alpha f(-x)\\
+        &=-\alpha f(x)\\
+        &=-(\alpha f)(x).
+    \end{aligned}
+    $$
+
+    Hence, $\alpha f\in F_1$.
+
+    $$
+    \boxed{F_1\leq\mathcal{F}(\mathbb{R})}
+    $$
+
+\end{answer}

@@ -1,0 +1,60 @@
+$$
+F_5=\left\{
+    f\in\mathcal{F}(\mathbb{R}):
+    \begin{array}{l}
+        f\text{ is twice differentiable},\\
+        f''(x)-f'(x)+f(x)=\sin(x),\
+        \forall x\in\mathbb{R}
+    \end{array}
+\right\}.
+$$
+
+Verify that $f(x)=\cos(x)\in F_5$.
+
+\begin{answer}
+
+    \textbf{S1.} For the zero function,
+
+    $$
+    0-0+0=0\neq\sin\left(\frac{\pi}{2}\right).
+    $$
+
+    Therefore,
+
+    $$
+    0_{\mathcal{F}(\mathbb{R})}\notin F_5.
+    $$
+
+    S1 is not satisfied.
+
+    $$
+    \boxed{F_5\not\leq\mathcal{F}(\mathbb{R})}
+    $$
+
+    \textbf{Verification.}
+
+    $$
+    \begin{cases}
+        f(x)=\cos(x),\\
+        f'(x)=-\sin(x),\\
+        f''(x)=-\cos(x).
+    \end{cases}
+    $$
+
+    Substituting,
+
+    $$
+    \begin{aligned}
+        f''(x)-f'(x)+f(x)
+        &=-\cos(x)+\sin(x)+\cos(x)\\
+        &=\sin(x).
+    \end{aligned}
+    $$
+
+    Therefore,
+
+    $$
+    \boxed{\cos(x)\in F_5}
+    $$
+
+\end{answer}
