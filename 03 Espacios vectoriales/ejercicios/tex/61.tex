@@ -1,0 +1,566 @@
+Consider the real vector space $\mathbb{R}^3$.
+Determine, with justification, whether each of the following
+sets is a vector subspace of $\mathbb{R}^3$.
+
+\begin{enumerate}[label=\alph*)]
+
+    \item $V_1=\{(x,y,z)\in\mathbb{R}^3:x-y+z=0\}$.
+
+    \begin{answer}
+
+        \textbf{S1.} Since
+
+        $$
+        0-0+0=0,
+        $$
+
+        we have $0_{\mathbb{R}^3}\in V_1$.
+
+        \textbf{S2.} Let $u=(x_1,y_1,z_1)$ and
+        $v=(x_2,y_2,z_2)$ belong to $V_1$.
+
+        $$
+        u,v\in V_1\implies
+        \begin{cases}
+            x_1-y_1+z_1=0,\\
+            x_2-y_2+z_2=0.
+        \end{cases}
+        $$
+
+        $$
+        \begin{aligned}
+            u+v&=(x_1+x_2,y_1+y_2,z_1+z_2).
+        \end{aligned}
+        $$
+
+        Hence,
+
+        $$
+        \begin{aligned}
+            &(x_1+x_2)-(y_1+y_2)+(z_1+z_2)\\
+            &=\underbrace{(x_1-y_1+z_1)}_{=0}
+             +\underbrace{(x_2-y_2+z_2)}_{=0}\\
+            &=0.
+        \end{aligned}
+        $$
+
+        Therefore, $u+v\in V_1$.
+
+        \textbf{S3.} Let $\alpha\in\mathbb{R}$ and
+        $u=(x,y,z)\in V_1$.
+
+        $$
+        \alpha u=(\alpha x,\alpha y,\alpha z).
+        $$
+
+        $$
+        \alpha x-\alpha y+\alpha z
+        =\alpha\underbrace{(x-y+z)}_{=0}=0.
+        $$
+
+        Therefore, $\alpha u\in V_1$.
+
+        $$
+        \boxed{V_1\leq\mathbb{R}^3}
+        $$
+
+    \end{answer}
+
+
+    \item $V_2=\{(x,y,z)\in\mathbb{R}^3:
+    x-y+z=0,\ x+y-2z=0\}$.
+
+    \begin{answer}
+
+        $V_2$ is the solution space of the homogeneous
+        system
+
+        $$
+        \begin{cases}
+            x-y+z=0,\\
+            x+y-2z=0.
+        \end{cases}
+        $$
+
+        Its coefficient matrix is
+
+        $$
+        A=
+        \begin{bmatrix}
+            1 & -1 & 1\\
+            1 & 1 & -2
+        \end{bmatrix}.
+        $$
+
+        Since the null space of a matrix is a vector subspace,
+
+        $$
+        V_2=N(A)\leq\mathbb{R}^3.
+        $$
+
+        $$
+        \boxed{V_2\leq\mathbb{R}^3}
+        $$
+
+    \end{answer}
+
+
+    \item $V_3=\{(x,y,z)\in\mathbb{R}^3:
+    x-y+z=0,\ x+y-2z=1\}$.
+
+    \begin{answer}
+
+        \textbf{S1.}
+
+        $$
+        \begin{cases}
+            0-0+0=0,\\
+            0+0-2\cdot0\neq1.
+        \end{cases}
+        $$
+
+        Therefore,
+
+        $$
+        0_{\mathbb{R}^3}\notin V_3.
+        $$
+
+        S1 is not satisfied.
+
+        $$
+        \boxed{V_3\not\leq\mathbb{R}^3}
+        $$
+
+    \end{answer}
+
+
+    \item $V_4=\{(x,y,z)\in\mathbb{R}^3:
+    x\in\mathbb{Q}\}$.
+
+    \begin{answer}
+
+        \textbf{S1.}
+
+        $$
+        0=\frac{0}{1}\in\mathbb{Q}
+        \implies 0_{\mathbb{R}^3}\in V_4.
+        $$
+
+        \textbf{S2.} Let $u=(x_1,y_1,z_1)$ and
+        $v=(x_2,y_2,z_2)$ belong to $V_4$.
+
+        $$
+        x_1,x_2\in\mathbb{Q}
+        \implies
+        \exists a,b,c,d\in\mathbb{Z},\quad b,d\neq0:
+        $$
+
+        $$
+        x_1=\frac{a}{b},
+        \qquad
+        x_2=\frac{c}{d}.
+        $$
+
+        Hence,
+
+        $$
+        x_1+x_2=\frac{ad+bc}{bd}\in\mathbb{Q},
+        $$
+
+        since $ad+bc\in\mathbb{Z}$ and
+        $bd\in\mathbb{Z}\setminus\{0\}$.
+
+        Therefore, $u+v\in V_4$.
+
+        \textbf{S3.} Consider
+
+        $$
+        u=(1,0,0)\in V_4,
+        \qquad
+        \alpha=\sqrt{2}\in\mathbb{R}.
+        $$
+
+        Then,
+
+        $$
+        \alpha u=(\sqrt{2},0,0).
+        $$
+
+        Since $\sqrt{2}\notin\mathbb{Q}$,
+
+        $$
+        \alpha u\notin V_4.
+        $$
+
+        S3 is not satisfied.
+
+        $$
+        \boxed{V_4\not\leq\mathbb{R}^3}
+        $$
+
+        \textcolor{red}{
+        Note: the field of scalars is $\mathbb{R}$,
+        not $\mathbb{Q}$. The same set would be a
+        vector subspace of $\mathbb{R}^3$ if considered
+        over $\mathbb{Q}$.
+        }
+
+    \end{answer}
+
+
+    \item $V_5=\{(x,y,z)\in\mathbb{R}^3:
+    |x|=|y|\}$.
+
+    \begin{answer}
+
+        \textbf{S1.}
+
+        $$
+        |0|=|0|\implies 0_{\mathbb{R}^3}\in V_5.
+        $$
+
+        \textbf{S2.} Consider
+
+        $$
+        u=(1,1,0)\in V_5,
+        \qquad
+        v=(1,-1,0)\in V_5.
+        $$
+
+        However,
+
+        $$
+        u+v=(2,0,0).
+        $$
+
+        Since $|2|\neq|0|$,
+
+        $$
+        u+v\notin V_5.
+        $$
+
+        S2 is not satisfied.
+
+        $$
+        \boxed{V_5\not\leq\mathbb{R}^3}
+        $$
+
+        \textcolor{red}{
+        Note: $|x|=|y|\iff x=y\lor x=-y$.
+        Thus, $V_5$ is the union of two distinct
+        planes through the origin. Although each
+        plane is a vector subspace, their union
+        is not.
+        }
+
+    \end{answer}
+
+
+    \item $V_6=\{(x,y,z)\in\mathbb{R}^3:xy\geq0\}$.
+
+    \begin{answer}
+
+        \textbf{S2.} Consider
+
+        $$
+        u=(1,2,0)\in V_6,
+        \qquad
+        v=(-2,-1,0)\in V_6,
+        $$
+
+        since
+
+        $$
+        1\cdot2=2\geq0,
+        \qquad
+        (-2)(-1)=2\geq0.
+        $$
+
+        However,
+
+        $$
+        u+v=(-1,1,0),
+        $$
+
+        and
+
+        $$
+        (-1)\cdot1=-1<0.
+        $$
+
+        Therefore, $u+v\notin V_6$.
+
+        S2 is not satisfied.
+
+        $$
+        \boxed{V_6\not\leq\mathbb{R}^3}
+        $$
+
+    \end{answer}
+
+
+    \item $V_7=\{(0,a,b):a,b\in\mathbb{R}\}$.
+
+    \begin{answer}
+
+        For all $a,b\in\mathbb{R}$,
+
+        $$
+        (0,a,b)=a(0,1,0)+b(0,0,1).
+        $$
+
+        Hence,
+
+        $$
+        V_7=\langle(0,1,0),(0,0,1)\rangle.
+        $$
+
+        Since the span of a system of vectors is
+        a vector subspace,
+
+        $$
+        \boxed{V_7\leq\mathbb{R}^3}
+        $$
+
+    \end{answer}
+
+
+    \item $V_8=\{(1,a,b):a,b\in\mathbb{R}\}$.
+
+    \begin{answer}
+
+        \textbf{S1.}
+
+        $$
+        \nexists a,b\in\mathbb{R}:
+        (1,a,b)=(0,0,0).
+        $$
+
+        Therefore,
+
+        $$
+        0_{\mathbb{R}^3}\notin V_8.
+        $$
+
+        S1 is not satisfied.
+
+        $$
+        \boxed{V_8\not\leq\mathbb{R}^3}
+        $$
+
+    \end{answer}
+
+
+    \item $V_9=\{(0,0,0),(0,1,0),(0,-1,0)\}$.
+
+    \begin{answer}
+
+        \textbf{S3.} Consider
+
+        $$
+        u=(0,1,0)\in V_9,
+        \qquad
+        \alpha=2\in\mathbb{R}.
+        $$
+
+        Then,
+
+        $$
+        \alpha u=(0,2,0)\notin V_9.
+        $$
+
+        S3 is not satisfied.
+
+        $$
+        \boxed{V_9\not\leq\mathbb{R}^3}
+        $$
+
+    \end{answer}
+
+
+    \item $V_{10}=\{(2a,b,-3a):a,b\in\mathbb{R}\}$.
+
+    \begin{answer}
+
+        \textbf{S1.} Taking $a=b=0$,
+
+        $$
+        (2\cdot0,0,-3\cdot0)=(0,0,0).
+        $$
+
+        Therefore, $0_{\mathbb{R}^3}\in V_{10}$.
+
+        \textbf{S2.} Let $u,v\in V_{10}$, where
+
+        $$
+        \begin{aligned}
+            u&=(2a,b,-3a),\\
+            v&=(2c,d,-3c),
+        \end{aligned}
+        \qquad a,b,c,d\in\mathbb{R}.
+        $$
+
+        $$
+        \begin{aligned}
+            u+v
+            &=(2a,b,-3a)+(2c,d,-3c)\\
+            &=(2a+2c,b+d,-3a-3c)\\
+            &=(2(a+c),b+d,-3(a+c)).
+        \end{aligned}
+        $$
+
+        Let
+
+        $$
+        \begin{cases}
+            a'=a+c\in\mathbb{R},\\
+            b'=b+d\in\mathbb{R}.
+        \end{cases}
+        $$
+
+        Hence,
+
+        $$
+        u+v=(2a',b',-3a')\in V_{10}.
+        $$
+
+        \textbf{S3.} Let $\alpha\in\mathbb{R}$ and
+        $u=(2a,b,-3a)\in V_{10}$.
+
+        $$
+        \begin{aligned}
+            \alpha u
+            &=\alpha(2a,b,-3a)\\
+            &=(2\alpha a,\alpha b,-3\alpha a).
+        \end{aligned}
+        $$
+
+        Let
+
+        $$
+        \begin{cases}
+            a'=\alpha a\in\mathbb{R},\\
+            b'=\alpha b\in\mathbb{R}.
+        \end{cases}
+        $$
+
+        Hence,
+
+        $$
+        \alpha u=(2a',b',-3a')\in V_{10}.
+        $$
+
+        $$
+        \boxed{V_{10}\leq\mathbb{R}^3}
+        $$
+
+        \textbf{Alternative proof using spans.}
+
+        $$
+        (2a,b,-3a)=a(2,0,-3)+b(0,1,0).
+        $$
+
+        Therefore,
+
+        $$
+        V_{10}=\langle(2,0,-3),(0,1,0)\rangle.
+        $$
+
+        Since every span is a vector subspace,
+
+        $$
+        \boxed{V_{10}\leq\mathbb{R}^3}
+        $$
+
+    \end{answer}
+
+
+    \item $V_{11}=\{(x,y,z)\in\mathbb{R}^3:
+    x+2y=0\land z=0\}$.
+
+    \begin{answer}
+
+        $$
+        \begin{cases}
+            x+2y=0,\\
+            z=0
+        \end{cases}
+        \iff
+        \begin{cases}
+            x=-2y,\\
+            z=0.
+        \end{cases}
+        $$
+
+        Therefore,
+
+        $$
+        \begin{aligned}
+            V_{11}
+            &=\{(-2y,y,0):y\in\mathbb{R}\}\\
+            &=\{y(-2,1,0):y\in\mathbb{R}\}\\
+            &=\langle(-2,1,0)\rangle.
+        \end{aligned}
+        $$
+
+        Since every span is a vector subspace,
+
+        $$
+        \boxed{V_{11}\leq\mathbb{R}^3}
+        $$
+
+    \end{answer}
+
+
+    \item $V_{12}=\{(x,y,z)\in\mathbb{R}^3:
+    x+2y=0\lor z=0\}$.
+
+    \begin{answer}
+
+        \textbf{S2.} Consider
+
+        $$
+        u=(1,0,0)\in V_{12},
+        \qquad
+        v=(0,0,1)\in V_{12}.
+        $$
+
+        The vector $u$ satisfies $z=0$, whereas
+        $v$ satisfies $x+2y=0$.
+
+        However,
+
+        $$
+        u+v=(1,0,1).
+        $$
+
+        $$
+        \begin{cases}
+            1+2\cdot0\neq0,\\
+            1\neq0.
+        \end{cases}
+        $$
+
+        Therefore,
+
+        $$
+        u+v\notin V_{12}.
+        $$
+
+        S2 is not satisfied.
+
+        $$
+        \boxed{V_{12}\not\leq\mathbb{R}^3}
+        $$
+
+        \textcolor{red}{
+        Note: unlike the previous case, the logical
+        disjunction $\lor$ describes the union of
+        two subspaces rather than their intersection.
+        An intersection of subspaces is always a
+        subspace; a union is not necessarily one.
+        }
+
+    \end{answer}
+
+\end{enumerate}
