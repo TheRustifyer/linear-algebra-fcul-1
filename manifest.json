@@ -2,7 +2,7 @@
   "schema": 1,
   "recipe": "ea47ff4cde1da3af7e7d58af7827098d6e61c1238f763e9de58ae2df5c771ba5",
   "engine": "Argos Translate",
-  "sourceCommit": "2b022028a6ee6e4527a6bd5510f0659b513b7a82",
+  "sourceCommit": "eacd2a76d3e7d15d4eb87397f91adce5356faf96",
   "documents": [
     {
       "path": "00 Fundamentos/01 Teoría elemental de conjuntos.md",
@@ -403,14 +403,14 @@
   ],
   "stats": {
     "en": {
-      "translated": 2223,
-      "reused": 10470,
+      "translated": 0,
+      "reused": 12693,
       "invalidated": 0,
       "total": 12693
     },
     "pt": {
-      "translated": 2223,
-      "reused": 10470,
+      "translated": 0,
+      "reused": 12693,
       "invalidated": 0,
       "total": 12693
     }
