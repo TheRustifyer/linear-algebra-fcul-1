@@ -16,7 +16,7 @@ estado: borrador
 capa: curricular
 requiere:
   - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/04 Transformaciones lineales/01 Aplicaciones entre conjuntos|Aplicaciones entre conjuntos]]"
-  - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas|Independencia, bases y coordenadas]]"
+  - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases, dimensión y coordenadas|Bases, dimensión y coordenadas]]"
 desbloquea:
   - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/04 Transformaciones lineales/03 Representación matricial e isomorfismos|Representación matricial e isomorfismos]]"
 relacionado:

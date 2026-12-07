@@ -409,7 +409,7 @@ tags:
 
 ## Espacios asociados — cuatro dimensiones
 
-[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz#Las cuatro dimensiones|Desarrollo del concepto]].
+[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Bases y rango de los espacios asociados a una matriz#Rango y dimensión de los espacios asociados a una matriz|Desarrollo del concepto]].
 
 ```anki
 id: null
@@ -427,3 +427,73 @@ tags:
 ```
 
 ^cuatro-dimensiones
+
+## Intersección a partir de generadores
+
+[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/09 Sumas de subespacios y suma directa#Calcular la intersección desde generadores|Desarrollo del concepto]].
+
+```anki
+deck: Física::Álgebra Lineal::Espacios vectoriales
+tags:
+  - matematicas
+  - algebra-lineal
+  - sumas
+---
+> [!note] Pregunta
+> ¿Cómo calculamos una base de la intersección de dos subespacios de $K^n$ dados por generadores?
+===
+> [!important] Respuesta
+> Igualamos una combinación lineal de los generadores del primero con otra de los del segundo:
+>
+> $$\sum_i a_i u_i=\sum_j b_j w_j.$$
+>
+> Resolvemos el sistema homogéneo resultante. Para cada vector de una base de su núcleo, sustituimos los coeficientes en una de las dos combinaciones. Así obtenemos generadores de la intersección, de los que extraemos una base.
+```
+
+^interseccion-desde-generadores
+
+## Grassmann — base de la intersección
+
+[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/09 Sumas de subespacios y suma directa#Dimensión de una suma|Desarrollo del concepto]].
+
+```anki
+deck: Física::Álgebra Lineal::Espacios vectoriales
+tags:
+  - matematicas
+  - algebra-lineal
+  - dimension
+---
+> [!note] Pregunta
+> ¿Por qué se resta $\dim(U\cap W)$ al sumar las dimensiones de $U$ y $W$ en la fórmula de Grassmann?
+===
+> [!important] Respuesta
+> Podemos completar una misma base de $U\cap W$ hasta formar bases de $U$ y de $W$.
+>
+> Los vectores de esa base común aparecen en las dos bases, pero sólo una vez en la base de $U+W$. Restar su número evita contarlos dos veces.
+```
+
+^grassmann-base-interseccion
+
+## Suma como generado de la unión
+
+[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/09 Sumas de subespacios y suma directa#La suma es el generado de la unión|Desarrollo del concepto]].
+
+```anki
+deck: Física::Álgebra Lineal::Espacios vectoriales
+tags:
+  - matematicas
+  - algebra-lineal
+  - sumas
+---
+> [!note] Pregunta
+> ¿Cuál es el menor subespacio de $V$ que contiene simultáneamente a $U$ y a $W$?
+===
+> [!important] Respuesta
+> Su suma:
+>
+> $$U+W=\langle U\cup W\rangle.$$
+>
+> Cualquier subespacio que contenga a $U$ y $W$ debe contener también todas las sumas $u+w$ de sus vectores.
+```
+
+^suma-como-generado-union

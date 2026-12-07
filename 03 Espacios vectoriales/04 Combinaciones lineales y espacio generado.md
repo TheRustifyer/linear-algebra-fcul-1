@@ -15,7 +15,7 @@ capa: curricular
 requiere:
   - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios vectoriales|Subespacios vectoriales]]"
 desbloquea:
-  - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas|Independencia, bases y coordenadas]]"
+  - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia y dependencia lineal|Independencia y dependencia lineal]]"
 relacionado:
   - "[[Matemáticas/Álgebra lineal/Espacios vectoriales/03 Combinaciones lineales y espacio generado|Combinaciones lineales y espacio generado]]"
 fsrs_goal: Expresa vectores como combinaciones lineales, caracteriza el generado como menor subespacio, compara y simplifica generadores y decide pertenencia resolviendo un sistema compatible.
@@ -1389,7 +1389,7 @@ $$
 
 Cuando existe <u>un sistema formado por un número finito de vectores cuyas combinaciones lineales permiten construir cualquier vector del espacio, decimos que dicho espacio es</u> **finitamente generado**.^[Aula 19, diaps. 11–12.]
 
-Sin embargo, que un sistema genere todo el espacio no significa que necesitemos todos sus vectores. Algunos pueden construirse a partir de los demás y, por tanto, resultar redundantes. Para distinguir qué generadores podemos eliminar y cuáles necesitamos conservar, introduciremos el concepto de [[06 Independencia, bases y coordenadas|independencia lineal]].
+Sin embargo, que un sistema genere todo el espacio no significa que necesitemos todos sus vectores. Algunos pueden construirse a partir de los demás y, por tanto, resultar redundantes. Para distinguir qué generadores podemos eliminar y cuáles necesitamos conservar, introduciremos el concepto de [[06 Independencia y dependencia lineal|independencia lineal]].
 
 ## Generar espacios de polinomios
 

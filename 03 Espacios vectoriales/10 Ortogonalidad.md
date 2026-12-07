@@ -16,8 +16,8 @@ estado: borrador
 capa: curricular
 alcance: ampliación curricular externa
 requiere:
-  - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Sumas de subespacios y suma directa|Sumas de subespacios y suma directa]]"
-  - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz|Bases y rango de los espacios asociados a una matriz]]"
+  - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/09 Sumas de subespacios y suma directa|Sumas de subespacios y suma directa]]"
+  - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Bases y rango de los espacios asociados a una matriz|Bases y rango de los espacios asociados a una matriz]]"
   - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz|Espacios asociados a una matriz]]"
 relacionado:
   - "[[Matemáticas/Álgebra lineal/Matrices|Matrices]]"
@@ -46,7 +46,7 @@ da un ejemplo sencillo: para $b=(3,6)^T$, las soluciones forman la recta $x_1+x_
 
 ## Complementos ortogonales de los espacios de una matriz
 
-Para una matriz real $A$ de tamaño $m\times n$ hay dos pares que podemos comparar. En $\mathbb R^n$ están el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Espacio fila|espacio fila]] y el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Núcleo o espacio nulo|núcleo]]. En $\mathbb R^m$ están el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Espacio columna|espacio columna]] y el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Núcleo izquierdo|núcleo izquierdo]]. Ya conocemos [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz#Las cuatro dimensiones|sus dimensiones]]; el producto escalar permite averiguar cómo quedan situados.[^cuatro]
+Para una matriz real $A$ de tamaño $m\times n$ hay dos pares que podemos comparar. En $\mathbb R^n$ están el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Espacio fila|espacio fila]] y el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Núcleo o espacio nulo|núcleo]]. En $\mathbb R^m$ están el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Espacio columna|espacio columna]] y el [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/05 Espacios asociados a una matriz#Núcleo izquierdo|núcleo izquierdo]]. Ya conocemos [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Bases y rango de los espacios asociados a una matriz#Rango y dimensión de los espacios asociados a una matriz|sus dimensiones]]; el producto escalar permite averiguar cómo quedan situados.[^cuatro]
 
 ### Producto escalar euclídeo
 
@@ -223,7 +223,7 @@ Con esa descripción podemos buscar una solución con una condición adicional: 
 > [!demostracion] Demostración
 > La intersección es trivial: si $x$ está en ambos subespacios, es ortogonal a todo el espacio fila y en particular a sí mismo. Entonces $x^Tx=\sum_i x_i^2=0$, lo que sobre $\mathbb R$ obliga a $x=0$.
 >
-> Si $r=r(A)$, las [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz#Las cuatro dimensiones|dimensiones del espacio fila y del núcleo]] suman $r+(n-r)=n$. Por [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Sumas de subespacios y suma directa#Dimensión de una suma|Grassmann]], la suma tiene dimensión $n$; como es subespacio de $\mathbb R^n$, coincide con él. La intersección trivial hace que la suma sea directa.
+> Si $r=r(A)$, las [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Bases y rango de los espacios asociados a una matriz#Relación entre el rango y la dimensión del núcleo|dimensiones del espacio fila y del núcleo]] suman $r+(n-r)=n$. Por [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/09 Sumas de subespacios y suma directa#Dimensión de una suma|Grassmann]], la suma tiene dimensión $n$; como es subespacio de $\mathbb R^n$, coincide con él. La intersección trivial hace que la suma sea directa.
 
 
 ```anki

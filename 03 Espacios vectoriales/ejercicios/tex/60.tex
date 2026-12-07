@@ -1,0 +1,109 @@
+Let $V$ be a vector space over $K$. Let $u,v,w\in V$ and
+$\alpha,\beta\in K$. Show that:
+
+\begin{enumerate}[label=\alph*)]
+
+    \item If $u+w=v+w$, then $u=v$.
+
+    \begin{answer}
+
+        By A4,
+
+        $$
+        \exists!\,w'\in V:\quad w+w'=0_V,
+        \qquad w':=-w.
+        $$
+
+        Therefore,
+
+        $$
+        \begin{aligned}
+            u+w &= v+w \\[4pt]
+            (u+w)+(-w) &= (v+w)+(-w) \\[4pt]
+            u+(w+(-w)) &= v+(w+(-w)) && \text{(A2)} \\[4pt]
+            u+0_V &= v+0_V && \text{(A4)} \\[4pt]
+            u &= v && \text{(A3)}
+        \end{aligned}
+        $$
+
+        $$
+        \boxed{u=v}
+        $$
+
+    \end{answer}
+
+    \item If $\alpha u=\alpha v$ and $\alpha\neq0_K$,
+    then $u=v$.
+
+    \begin{answer}
+
+        Since $K$ is a field,
+
+        $$
+        \alpha\neq0_K
+        \implies
+        \exists!\,\alpha'\in K:\quad
+        \alpha\alpha'=1_K,
+        \qquad \alpha':=\alpha^{-1}.
+        $$
+
+        Therefore,
+
+        $$
+        \begin{aligned}
+            \alpha u &= \alpha v \\[4pt]
+            \alpha^{-1}(\alpha u)
+                &= \alpha^{-1}(\alpha v) \\[4pt]
+            (\alpha^{-1}\alpha)u
+                &= (\alpha^{-1}\alpha)v && \text{(E1)} \\[4pt]
+            1_Ku &= 1_Kv \\[4pt]
+            u &= v && \text{(E4)}
+        \end{aligned}
+        $$
+
+        $$
+        \boxed{u=v}
+        $$
+
+    \end{answer}
+
+    \item If $\alpha u=\beta u$ and $u\neq0_V$,
+    then $\alpha=\beta$.
+
+    \begin{answer}
+
+        $$
+        \begin{aligned}
+            \alpha u &= \beta u \\[4pt]
+            \alpha u+(-(\beta u))
+                &= \beta u+(-(\beta u)) \\[4pt]
+            \alpha u+(-(\beta u))
+                &= 0_V && \text{(A4)} \\[4pt]
+            \alpha u+(-\beta)u
+                &= 0_V \\[4pt]
+            (\alpha+(-\beta))u
+                &= 0_V && \text{(E3)} \\[4pt]
+            (\alpha-\beta)u
+                &= 0_V
+        \end{aligned}
+        $$
+
+        By the zero-product property,
+
+        $$
+        \begin{aligned}
+            (\alpha-\beta)u=0_V
+                &\iff (\alpha-\beta=0_K)\lor(u=0_V) \\[4pt]
+                &\overset{u\neq0_V}{\implies}
+                    \alpha-\beta=0_K \\[4pt]
+                &\implies \alpha=\beta.
+        \end{aligned}
+        $$
+
+        $$
+        \boxed{\alpha=\beta}
+        $$
+
+    \end{answer}
+
+\end{enumerate}

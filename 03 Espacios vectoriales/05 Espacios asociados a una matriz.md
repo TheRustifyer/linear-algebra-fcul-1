@@ -16,8 +16,8 @@ requiere:
   - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios vectoriales|Subespacios vectoriales]]"
   - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado|Combinaciones lineales y espacio generado]]"
 desbloquea:
-  - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas|Independencia, bases y coordenadas]]"
-  - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz|Bases y rango de los espacios asociados a una matriz]]"
+  - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia y dependencia lineal|Independencia y dependencia lineal]]"
+  - "[[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Bases y rango de los espacios asociados a una matriz|Bases y rango de los espacios asociados a una matriz]]"
 relacionado:
   - "[[Matemáticas/Álgebra lineal/Matrices|Matrices]]"
   - "[[Matemáticas/Álgebra lineal/Espacios vectoriales/07 Núcleo, imagen, rango y nulidad|Núcleo, imagen, rango y nulidad]]"
@@ -32,11 +32,13 @@ tags:
 
 # Espacios asociados a una matriz
 
-Resolver $Ax=b$ permite averiguar [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Combinación lineal y compatibilidad|qué coeficientes producen el vector]] $b$ al combinar las columnas de $A$. Si tomamos $b=0$, buscamos todas las elecciones de coeficientes para las que la combinación vale cero.
+Las soluciones de un sistema de ecuaciones lineales $Ax=b$ son los coeficientes de las combinaciones lineales de las columnas de $A$ que dan lugar al vector $b$.
+
+En particular, las soluciones del sistema homogéneo $Ax=0$ nos permiten conocer todas las relaciones lineales entre las columnas de $A$.
 
 ## Del sistema homogéneo a la matriz
 
-Consideremos este [[Matemáticas/Álgebra/Sistemas de ecuaciones lineales#8. Sistemas homogéneos|sistema homogéneo]] sobre $\mathbb R$:[^sistema]
+Tomemos un sistema homogéneo de tres ecuaciones y cuatro incógnitas sobre $\mathbb R$.^[Aula 20, diap. 5. El ejemplo procede del Aula 10, diaps. 5–6.]
 
 $$
 \begin{cases}
@@ -46,21 +48,109 @@ x_1-2x_2-x_4=0,\\
 \end{cases}
 $$
 
-Al escribir los coeficientes de cada ecuación en el orden $x_1,x_2,x_3,x_4$, obtenemos una fila. Los coeficientes de las incógnitas que no aparecen son cero. Así, la primera fila es $(1,-2,0,-1)$ y la [[Matemáticas/Álgebra lineal/Matriz ampliada#Construcción desde $A\mathbf x=\mathbf b$|matriz de coeficientes]] es
+Cada fila de la matriz recoge los coeficientes de una ecuación, respetando el orden de las incógnitas $x_1,x_2,x_3,x_4$. Si alguna de ellas no aparece en una ecuación, su coeficiente es cero.
+
+La matriz de coeficientes del sistema es, por tanto,
 
 $$
-A=\begin{bmatrix}
+A=
+\begin{bmatrix}
 1&-2&0&-1\\
 -3&4&-2&-1\\
 -1&0&-2&-3
+\end{bmatrix}
+\in M_{3\times4}(\mathbb R).
+$$
+
+El sistema puede escribirse en forma matricial como
+
+$$
+\underbrace{
+\begin{bmatrix}
+1&-2&0&-1\\
+-3&4&-2&-1\\
+-1&0&-2&-3
+\end{bmatrix}
+}_{A}
+\underbrace{
+\begin{bmatrix}
+x_1\\x_2\\x_3\\x_4
+\end{bmatrix}
+}_{x}
+=
+\underbrace{
+\begin{bmatrix}
+0\\0\\0
+\end{bmatrix}
+}_{0_{\mathbb R^3}}
+$$
+
+> [!note] Reducción de sistemas homogéneos
+> La columna de términos independientes de la matriz ampliada $[A\mid 0_{\mathbb R^3}]$ permanece nula durante la eliminación de Gauss. Para resolver un sistema homogéneo basta, por tanto, con operar sobre la matriz de coeficientes $A$.^[Aula 20, diap. 5, reducción del ejemplo. El Aula 10, diap. 5, muestra las operaciones.]
+
+### Interpretación por filas y por columnas
+
+Hasta ahora hemos trabajado principalmente con las filas de una matriz, pues cada una representa los coeficientes de una ecuación del sistema. Sin embargo, para estudiar las combinaciones lineales de vectores, nos interesa también interpretar la matriz por columnas.
+
+En nuestro ejemplo, podemos escribir
+
+$$
+A=[v_1\ v_2\ v_3\ v_4],
+$$
+
+donde
+
+$$
+v_1=
+\begin{bmatrix}
+1\\-3\\-1
+\end{bmatrix},
+\quad
+v_2=
+\begin{bmatrix}
+-2\\4\\0
+\end{bmatrix},
+\quad
+v_3=
+\begin{bmatrix}
+0\\-2\\-2
+\end{bmatrix},
+\quad
+v_4=
+\begin{bmatrix}
+-1\\-1\\-3
 \end{bmatrix}.
 $$
 
-El sistema se escribe $Ax=0_{\mathbb R^3}$, con $x=(x_1,x_2,x_3,x_4)^T$ y tres ceros en el segundo miembro, uno por ecuación. Cuando trabajamos con la [[Matemáticas/Álgebra lineal/Matriz ampliada|matriz ampliada]] $[A\mid 0_{\mathbb R^3}]$, esa última columna permanece nula durante la reducción. Para resolver el homogéneo basta operar sobre $A$.
+El producto matricial $Ax$ es una combinación lineal de estos cuatro vectores. Resolver el sistema homogéneo equivale, por tanto, a determinar los valores de $x_1,x_2,x_3,x_4$ que satisfacen
+
+$$
+x_1v_1+x_2v_2+x_3v_3+x_4v_4=0_{\mathbb R^3}.
+$$
+
+Las filas de $A$ son vectores de $\mathbb R^4$, mientras que sus columnas son vectores de $\mathbb R^3$. Esta distinción es importante porque los subespacios generados por las filas y por las columnas de una misma matriz no tienen por qué pertenecer al mismo espacio vectorial.^[Aula 20, diaps. 8 y 10, espacios ambientes y ejemplo.]
+
 
 ![Una fila de A tiene cuatro componentes y una columna tiene tres. La figura señala la primera fila y la primera columna.](assets/05-espacios-asociados-matriz.svg)
 
 *La primera fila reúne los coeficientes de una ecuación. La primera columna reúne los coeficientes de $x_1$ en las tres ecuaciones.* [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/assets/05-espacios-asociados-matriz.excalidraw|Dibujo editable]].
+
+## Dimensiones de un sistema matricial
+
+> [!definición]
+> Sea $A\in M_{m\times n}(K)$. Los tamaños del sistema $Ax=0_{K^m}$ se leen en el producto.^[Aula 20, diaps. 8–9. Los tamaños se muestran aquí de forma explícita.]
+>
+> $$
+> \underbrace{A}_{m\times n}
+> \underbrace{x}_{n\times 1}
+> =
+> \underbrace{0_{K^m}}_{m\times 1}
+> $$
+>
+> - $m$ ecuaciones y $n$ incógnitas.
+> - $m$ vectores fila pertenecientes a $K^n$.
+> - $n$ vectores columna pertenecientes a $K^m$.
+> - Un vector de incógnitas $x\in K^n$.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -81,24 +171,37 @@ tags:
 ### Núcleo o espacio nulo
 
 > [!definicion] Núcleo de una matriz
-> Sea $A\in M_{m\times n}(K)$. El **[[Matemáticas/Álgebra lineal/Espacios vectoriales/07 Núcleo, imagen, rango y nulidad|núcleo o espacio nulo]]** $N(A)$ es el conjunto solución del sistema homogéneo cuya matriz de coeficientes es $A$.[^matrices]
+> Sea $A\in M_{m\times n}(K)$. Llamamos **núcleo o espacio nulo** de $A$, denotado por $N(A)$, al conjunto de todas las soluciones del sistema homogéneo cuya matriz de coeficientes es $A$.^[Aula 20, diap. 8, definición.]
 >
 > $$
-> N(A)=\left\{(a_1,\ldots,a_n)\in K^n:
-> A\begin{bmatrix}a_1\\a_2\\\vdots\\a_n\end{bmatrix}=0_{K^m}\right\}.
+> N(A)=\left\{(a_1,\ldots,a_n)\in K^n:A\begin{bmatrix}a_1\\a_2\\\vdots\\a_n\end{bmatrix}=0_{K^m}\right\}
+> $$
+>
+> Si representamos el vector de incógnitas mediante $x\in K^n$, podemos expresar la misma definición de forma más compacta.^[Aula 20, diap. 9, las dos escrituras del núcleo.]
+>
+> $$
+> \boxed{N(A)=\ker A=\operatorname{Nul}(A)=\{x\in K^n:Ax=0_{K^m}\}}
 > $$
 
-Si escribimos $x\in K^n$ como columna al multiplicar, la misma definición queda
+<u>Si interpretamos $A$ por columnas, los elementos de su núcleo son los coeficientes de las combinaciones lineales que dan el vector nulo.</u>
 
-$$
-N(A)=\ker A=\operatorname{Nul}(A)=\{x\in K^n:Ax=0_{K^m}\}.
-$$
+Conviene distinguir el espacio al que pertenecen las soluciones del espacio al que pertenece el resultado del producto matricial:
 
-El cero de la derecha tiene $m$ componentes. Los elementos del núcleo son los propios valores de las **$n$ incógnitas**, por lo que $N(A)$ es un subespacio de $K^n$ sobre $K$.
+- El vector de incógnitas $x$ tiene $n$ componentes, una por cada columna de $A$.
+- El vector nulo $0_{K^m}$ tiene $m$ componentes, una por cada fila de $A$.
+
+> [!important] Espacio al que pertenece el núcleo
+> Aunque el resultado del producto $Ax$ pertenece a $K^m$, los elementos del núcleo son los vectores $x$ que satisfacen el sistema homogéneo, no el resultado de dicho producto.
+>
+> Por tanto, el núcleo es un subespacio vectorial de $K^n$ sobre $K$:
+>
+> $$
+> \boxed{N(A)\leq K^n}
+> $$.
 
 #### Ejemplo — Resolver el sistema de cuatro incógnitas
 
-Sumamos a $L_2$ tres veces $L_1$, y a $L_3$ una vez $L_1$. Las dos últimas filas coinciden. Al restar $L_2$ de $L_3$ aparece una fila nula:
+Sumamos a $L_2$ tres veces $L_1$, y a $L_3$ una vez $L_1$. Las dos últimas filas coinciden. Al restar $L_2$ de $L_3$ aparece una fila nula.^[Aula 10, diap. 5, reducción por filas. Se recupera en el Aula 20, diaps. 5 y 10.]
 
 $$
 A\xrightarrow[L_3\gets L_3+L_1]{L_2\gets L_2+3L_1}
@@ -135,7 +238,7 @@ $$
 \end{aligned}
 $$
 
-Las dos primeras componentes se obtienen de las ecuaciones. Las otras dos pueden tomar cualquier valor real. La expresión abarca así todas las soluciones, y el núcleo es
+Las dos primeras componentes se obtienen de las ecuaciones. Las otras dos pueden tomar cualquier valor real. La expresión abarca así todas las soluciones. Su conjunto es el núcleo de $A$.^[Aula 20, diap. 5, solución del sistema, y diap. 10, lectura como núcleo. Véase también Aula 10, diap. 6.]
 
 $$
 \boxed{N(A)=\langle(-2,-1,1,0),\,(-3,-2,0,1)\rangle\le\mathbb R^4.}
@@ -160,12 +263,12 @@ tags:
 #### Propiedad
 
 > [!teorema] Un generador por variable libre
-> El conjunto solución de un sistema lineal homogéneo de $n$ incógnitas sobre $K$ es un subespacio de $K^n$ sobre $K$. Si el sistema tiene $p$ [[Matemáticas/Álgebra lineal/Forma escalonada reducida|variables libres]], su **grado de indeterminación** es $p$ y se obtiene una lista de $p$ generadores del conjunto solución.[^sistema]
+> El conjunto solución de un sistema lineal homogéneo de $n$ incógnitas sobre $K$ es un subespacio de $K^n$ sobre $K$. Si el sistema tiene $p$ [[Matemáticas/Álgebra lineal/Forma escalonada reducida|variables libres]], su **grado de indeterminación** es $p$ y se obtiene una lista de $p$ generadores del conjunto solución.^[Aula 20, diap. 6, proposición.]
 
 #### Demostración
 
-> [!demostracion] Demostración
-> Sea $A\in M_{m\times n}(K)$ la matriz de coeficientes. El vector $0_{K^n}$ es solución, ya que $A0_{K^n}=0_{K^m}$.
+> [!opcional]- Contenido opcional extra
+> Sea $A\in M_{m\times n}(K)$ la matriz de coeficientes. El vector $0_{K^n}$ es solución, ya que $A0_{K^n}=0_{K^m}$.^[Aula 20, diap. 6, enunciado. La prueba por cierre y la lectura de los parámetros se desarrollan aquí.]
 >
 > Si $u,v$ son soluciones y $\alpha,\beta\in K$, las [[Matemáticas/Álgebra lineal/Producto matricial|propiedades del producto matricial]] dan
 >
@@ -191,12 +294,17 @@ tags:
 #### Ejemplos — Reconocer un subespacio por sus ecuaciones
 
 > [!ejemplo] Dos ecuaciones en tres incógnitas y una ecuación en cuatro
-> El conjunto $F=\{(x,y,z)\in\mathbb R^3:x+y=0,\ y+2z=0\}$ ya se comprobó [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios vectoriales#Un sistema homogéneo|mediante el criterio de subespacio]]. Aquí basta reconocer que sus dos ecuaciones son lineales y homogéneas. Por tanto, $F\le\mathbb R^3$.
+> El conjunto $F=\{(x,y,z)\in\mathbb R^3:x+y=0,\ y+2z=0\}$ ya se comprobó [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/03 Subespacios vectoriales#Un sistema homogéneo|mediante el criterio de subespacio]]. Aquí basta reconocer que sus dos ecuaciones son lineales y homogéneas. Por tanto, $F\le\mathbb R^3$.^[Aula 20, diap. 7, primer ejemplo.]
 >
-> Para $G=\{(x_1,x_2,x_3,x_4)\in\mathbb R^4:3x_1-5x_2+x_3-8x_4=0\}$ basta el mismo argumento. Hay una sola ecuación, pero sus soluciones tienen cuatro componentes. Por tanto, $G\le\mathbb R^4$.[^sistema]
+> Para $G=\{(x_1,x_2,x_3,x_4)\in\mathbb R^4:3x_1-5x_2+x_3-8x_4=0\}$ basta el mismo argumento. Hay una sola ecuación, pero sus soluciones tienen cuatro componentes. Por tanto, $G\le\mathbb R^4$.^[Aula 20, diap. 7, segundo ejemplo.]
 
-> [!warning] El término independiente importa
-> Si $b\ne 0_{K^m}$, el vector $0_{K^n}$ no resuelve $Ax=b$. Aunque el sistema sea compatible, sus soluciones no forman un subespacio de $K^n$.
+> [!warning] El sistema debe ser homogéneo
+> Si $b\neq 0_{K^m}$, el vector nulo $0_{K^n}$ no es solución de $Ax=b$, pues $A0_{K^n}=0_{K^m}\neq b$.
+>
+> Aunque el sistema sea compatible, su conjunto de soluciones no contiene al vector nulo y, por tanto, no es un subespacio vectorial de $K^n$.
+
+>[!danger] Cuidado
+>**No confundas compatibilidad con estructura de subespacio:** que un sistema tenga soluciones no significa que su conjunto de soluciones constituya un espacio vectorial.
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -243,15 +351,15 @@ tags:
 ### Espacio fila
 
 > [!definicion] Espacio fila
-> Sea $A\in M_{m\times n}(K)$ y sean $f_1,\ldots,f_m$ sus filas, leídas como vectores de $K^n$. El **espacio fila** es el [[Matemáticas/Álgebra lineal/Espacios vectoriales/03 Combinaciones lineales y espacio generado|subespacio que generan]] sobre $K$.[^matrices]
+> Sea $A\in M_{m\times n}(K)$ y sean $f_1,\ldots,f_m$ sus filas, leídas como vectores de $K^n$. El **espacio fila** es el [[Matemáticas/Álgebra lineal/Espacios vectoriales/03 Combinaciones lineales y espacio generado|subespacio que generan]] sobre $K$.^[Aula 20, diap. 8, definición.]
 >
 > $$
 > L(A)=\operatorname{Row}(A)=\langle f_1,\ldots,f_m\rangle\le K^n.
 > $$
 >
-> Otra notación para el mismo espacio es $R(A)$.
+> Otra notación para el mismo espacio es $R(A)$.^[Aula 20, diap. 8, notación alternativa.]
 
-En el sistema de cuatro incógnitas, cada fila reúne cuatro coeficientes. Las tres filas de la matriz **original** dan directamente
+En el sistema de cuatro incógnitas, cada fila reúne cuatro coeficientes. Las tres filas de la matriz **original** sirven como generadores del espacio fila.^[Aula 20, diap. 10, cálculo de $L(A)$.]
 
 $$
 L(A)=\langle(1,-2,0,-1),\,(-3,4,-2,-1),\,(-1,0,-2,-3)\rangle\le\mathbb R^4.
@@ -279,7 +387,7 @@ $$
 L(A)=C(A^T).
 $$
 
-Esta igualdad permite comparar ambos rangos una vez que sepamos [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases y rango de los espacios asociados a una matriz#Igualdad de los rangos fila y columna|cómo se calculan las bases de los espacios fila y columna]].[^a23-traspuesta]
+Esta igualdad permite comparar ambos rangos una vez que sepamos [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/08 Bases y rango de los espacios asociados a una matriz#Cálculo de bases mediante eliminación de Gauss|cómo se calculan las bases de los espacios fila y columna]].^[Aula 23, segunda parte, diap. 14.]
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -298,13 +406,13 @@ tags:
 ### Espacio columna
 
 > [!definicion] Espacio columna
-> Sea $A\in M_{m\times n}(K)$ y sean $c_1,\ldots,c_n$ sus columnas, leídas como vectores de $K^m$. El **espacio columna** es el subespacio que generan sobre $K$.[^matrices]
+> Sea $A\in M_{m\times n}(K)$ y sean $c_1,\ldots,c_n$ sus columnas, leídas como vectores de $K^m$. El **espacio columna** es el subespacio que generan sobre $K$.^[Aula 20, diap. 8, definición.]
 >
 > $$
 > C(A)=\operatorname{Col}(A)=\langle c_1,\ldots,c_n\rangle\le K^m.
 > $$
 
-Si leemos la misma matriz $A$ de arriba abajo, obtenemos cuatro columnas de tres componentes:
+La misma matriz $A$ tiene cuatro columnas de tres componentes. Esas cuatro columnas generan $C(A)$.^[Aula 20, diap. 10, cálculo de $C(A)$.]
 
 $$
 C(A)=\langle(1,-3,-1),\,(-2,4,0),\,(0,-2,-2),\,(-1,-1,-3)\rangle\le\mathbb R^3.
@@ -316,7 +424,9 @@ $$
 Ax=x_1c_1+\cdots+x_nc_n.
 $$
 
-Así, $C(A)$ reúne todos los vectores que puede producir el producto $Ax$. Para decidir si una columna dada $b\in K^m$ pertenece a $C(A)$, buscamos los coeficientes que la producen. Son las incógnitas del sistema $Ax=b$.[^pertenencia]
+Así, $C(A)$ reúne todos los vectores que puede producir el producto $Ax$. Para decidir si una columna dada $b\in K^m$ pertenece a $C(A)$, buscamos los coeficientes que la producen. Son las incógnitas del sistema $Ax=b$.^[Aula 20, diap. 14, equivalencia entre pertenencia a $C(A)$ y compatibilidad.]
+
+La [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Combinación lineal y compatibilidad|igualdad de rangos]] da otro criterio para decidir la pertenencia. El [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Cómo determinar si un vector es combinación lineal de un sistema|ejemplo con cuatro generadores]] se resuelve reduciendo la matriz ampliada.^[Aula 20, diaps. 13–14. El ejemplo de la diap. 13 recupera el del Aula 19, diap. 6.]
 
 ```anki
 deck: Física::Álgebra Lineal::Espacios vectoriales
@@ -365,41 +475,58 @@ tags:
 
 ### Operaciones elementales y conservación de espacios
 
-Las [[Matemáticas/Álgebra lineal/Operaciones elementales por filas|operaciones elementales por filas]] tienen su versión por columnas: intercambiar dos columnas, multiplicar una por un escalar no nulo o sumarle un múltiplo de otra.
+Las [[03 Matrices elementales y operaciones elementales|transformaciones elementales por filas]] pueden aplicarse también por columnas: intercambiar dos columnas, multiplicar una columna por un escalar no nulo o sumarle un múltiplo de otra.^[Aula 20, diap. 11, operaciones por columnas.]
+
+Como las filas y las columnas de una matriz son, a su vez, sistemas de vectores, podemos aplicarles las propiedades de conservación del subespacio generado que ya hemos demostrado.
 
 #### Propiedad
 
-> [!teorema] Conservación del espacio fila y del espacio columna
-> Sean $A,B\in M_{m\times n}(K)$.[^operaciones]
+> [!propiedad] Conservación del espacio fila y del espacio columna
+> Sean $A,B\in M_{m\times n}(K)$.^[Aula 20, diap. 11, proposición.]
 >
-> **Por filas.** Si $B$ se obtiene de $A$ con una sucesión finita de operaciones elementales por filas, entonces
->
-> $$
-> \boxed{L(A)=L(B)}.
-> $$
->
-> **Por columnas.** Si la sucesión actúa sobre columnas, entonces
+> **Por filas.** Si $B$ se obtiene de $A$ mediante una sucesión finita de operaciones elementales por filas, ambas matrices tienen el mismo espacio fila:
 >
 > $$
-> \boxed{C(A)=C(B)}.
+> \boxed{L(A)=L(B)}
+> $$
+>
+> **Por columnas.** Si $B$ se obtiene de $A$ mediante una sucesión finita de operaciones elementales por columnas, ambas matrices tienen el mismo espacio columna:
+>
+> $$
+> \boxed{C(A)=C(B)}
 > $$
 
 #### Demostración
 
-> [!demostracion] Demostración
-> Para $L(A)$, los generadores son las filas; para $C(A)$, son las columnas. En el caso correspondiente, cada operación matricial es una de las [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Transformaciones que conservan el generado|tres transformaciones de una lista de generadores]]:
+> [!demostracion] Conservación de los espacios fila y columna
+> Los generadores de $L(A)$ son las filas de $A$, mientras que los de $C(A)$ son sus columnas.
+>
+> Si denotamos estos generadores por $v_1,\ldots,v_p$, las operaciones elementales se corresponden con las tres transformaciones que ya conocemos:
 >
 > $$
-> v_i\leftrightarrow v_j,\qquad
-> v_i\gets\lambda v_i\ \ (\lambda\ne0_K),\qquad
-> v_i\gets v_i+\lambda v_j\ \ (i\ne j).
+> \begin{aligned}
+> v_i&\leftrightarrow v_j,\\[4pt]
+> v_i&\leftarrow\lambda v_i,
+> \qquad \lambda\neq 0_K,\\[4pt]
+> v_i&\leftarrow v_i+\lambda v_j,
+> \qquad i\neq j.
+> \end{aligned}
 > $$
 >
-> En cada caso, los generadores nuevos son combinaciones de los anteriores. La operación inversa permite recuperar los anteriores a partir de los nuevos. Hay inclusión en los dos sentidos, así que el generado se conserva en cada paso y en toda sucesión finita.
+> En los tres casos podemos expresar los nuevos generadores como combinaciones lineales de los originales. Como las operaciones son reversibles, también podemos recuperar los generadores originales mediante combinaciones lineales de los nuevos.
+>
+> Por el criterio de igualdad de espacios generados, ambos sistemas generan el mismo subespacio. Esta igualdad se conserva al encadenar un número finito de transformaciones.^[Aula 20, diap. 11, enunciado. La prueba aplica las transformaciones de generadores del Aula 20, diap. 3.]
+
+Esta propiedad explica por qué podemos utilizar la eliminación de Gauss para simplificar los generadores del espacio fila de una matriz. Aunque las filas de la matriz escalonada sean distintas de las originales, sus combinaciones lineales siguen generando el mismo subespacio.
+
+> [!warning] No confundir los espacios que se conservan
+> Las operaciones elementales por filas conservan el espacio fila, pero no necesariamente el espacio columna. Del mismo modo, las operaciones por columnas conservan el espacio columna, pero no necesariamente el espacio fila.
+>
+> Lo que sí conservan ambos tipos de operaciones es el rango de la matriz.
 
 #### Ejemplo — Una operación sobre cada lista
 
-En ambos cálculos partimos de la misma matriz $D$.[^operaciones-ejemplo]
+En ambos cálculos partimos de la misma matriz $D$.^[Aula 20, diap. 12, los dos ejemplos.]
 
 $$
 D=\begin{bmatrix}
@@ -409,7 +536,7 @@ D=\begin{bmatrix}
 \end{bmatrix}.
 $$
 
-Al aplicar $L_1\gets L_1+7L_2$ cambia solo la primera fila:
+Al aplicar $L_1\gets L_1+7L_2$ cambia solo la primera fila.^[Aula 20, diap. 12, operación por filas. Se corrige el signo de la última entrada de la segunda fila, que sigue siendo $-1$.]
 
 $$
 D\xrightarrow{L_1\gets L_1+7L_2}
@@ -422,7 +549,7 @@ $$
 
 La fila $(5,6,1,-4)$ se obtiene de las originales, y al restarle siete veces la segunda volvemos a $(-2,-8,1,3)$. De ahí $L(D_f)=L(D)$.
 
-Si aplicamos $C_4\gets C_4+C_2$ a $D$, cambia solo la cuarta columna:
+Si aplicamos $C_4\gets C_4+C_2$ a $D$, cambia solo la cuarta columna.^[Aula 20, diap. 12, operación por columnas. En la matriz, la segunda columna es $(-8,2,-3)^T$. En la igualdad de generados de la diapositiva se imprime $+3$ en su última componente.]
 
 $$
 D\xrightarrow{C_4\gets C_4+C_2}
@@ -465,13 +592,16 @@ El [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vecto
 
 ## 📚 Fuentes
 
-[^a23-traspuesta]: FCUL, *ALGA 2026/27*, Aula 23, segunda parte, diapositiva 14: identidad $L(A)=C(A^T)$ usada para comparar los rangos. [Aula 23 (2.ª parte), diap. 14](../course-docs/Aula%2023%20-%20Subespac%CC%A7os%20de%20Kn.pdf#page=14).
+### Diapositivas de Mário Branco · FCUL, ALGA 2026/27
 
-[^sistema]: FCUL, *ALGA 2026/27*, Aula 20, «Subespaços de $K^n$», 02/11/2026, diapositivas 5–7: ejemplo del sistema de cuatro incógnitas, proposición sobre el grado de indeterminación y ejemplos $F$ y $G$. La prueba explicita la comprobación de subespacio y la lectura de los parámetros. [Aula 20, diap. 5](../course-docs/Aula%2020%20-%20Sub%20Kn.pdf#page=5).
-[^matrices]: Misma fuente, diapositivas 8–10: definiciones, escritura del núcleo por componentes, espacios ambientes y cálculo con la matriz de tres filas y cuatro columnas. Contraste con [Instituto Superior Técnico, *Álgebra Linear*](https://fenix.tecnico.ulisboa.pt/downloadFile/563568428979297/ApontamentosInteg.pdf), §§3.8, 3.13 y 3.18, y con [Margalit y Rabinoff, *Interactive Linear Algebra*, §2.6](https://textbooks.math.gatech.edu/ila/subspaces.html), subespacios, núcleo y espacio columna. [Aula 20, diap. 8](../course-docs/Aula%2020%20-%20Sub%20Kn.pdf#page=8) · [Aula 20, diap. 10](../course-docs/Aula%2020%20-%20Sub%20Kn.pdf#page=10).
-[^pertenencia]: FCUL, *ALGA 2026/27*, Aula 20, diapositiva 14: equivalencia entre pertenencia al espacio columna, compatibilidad e igualdad de rangos. El criterio por rangos se demuestra en [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/04 Combinaciones lineales y espacio generado#Combinación lineal y compatibilidad|Combinación lineal y compatibilidad]]. [Aula 20, diap. 14](../course-docs/Aula%2020%20-%20Sub%20Kn.pdf#page=14).
-[^operaciones]: Misma fuente, diapositiva 11: invariancia del espacio fila o columna bajo las operaciones correspondientes. La demostración aplica el criterio de igualdad de espacios generados. [Aula 20, diap. 11](../course-docs/Aula%2020%20-%20Sub%20Kn.pdf#page=11).
-[^operaciones-ejemplo]: Misma fuente, diapositiva 12. En la matriz resultante de $L_1\gets L_1+7L_2$ aparece $+1$ en la última entrada de la segunda fila. Se conserva $-1$, como en la matriz inicial y en la igualdad de generados de la propia diapositiva: la operación solo cambia la primera fila. [Aula 20, diap. 12](../course-docs/Aula%2020%20-%20Sub%20Kn.pdf#page=12).
+- **Aula 20 · [Subespaços de Kⁿ](../course-docs/Aula%2020%20-%20Sub%20Kn.pdf)** (02/11/2026). [diap. 5](../course-docs/Aula%2020%20-%20Sub%20Kn.pdf#page=5) · [diap. 6](../course-docs/Aula%2020%20-%20Sub%20Kn.pdf#page=6) · [diap. 7](../course-docs/Aula%2020%20-%20Sub%20Kn.pdf#page=7) · [diap. 8](../course-docs/Aula%2020%20-%20Sub%20Kn.pdf#page=8) · [diap. 9](../course-docs/Aula%2020%20-%20Sub%20Kn.pdf#page=9) · [diap. 10](../course-docs/Aula%2020%20-%20Sub%20Kn.pdf#page=10) · [diap. 11](../course-docs/Aula%2020%20-%20Sub%20Kn.pdf#page=11) · [diap. 12](../course-docs/Aula%2020%20-%20Sub%20Kn.pdf#page=12) · [diap. 13](../course-docs/Aula%2020%20-%20Sub%20Kn.pdf#page=13) · [diap. 14](../course-docs/Aula%2020%20-%20Sub%20Kn.pdf#page=14).
+- **Aula 10 · [Sistemas de equações lineares](../course-docs/ALGA-2026-27-AulasTeo-slides-Aula10-Sistemas-impressao.pdf)** (09/10/2026). [diap. 5](../course-docs/ALGA-2026-27-AulasTeo-slides-Aula10-Sistemas-impressao.pdf#page=5) · [diap. 6](../course-docs/ALGA-2026-27-AulasTeo-slides-Aula10-Sistemas-impressao.pdf#page=6).
+- **Aula 23 · [Subespaços de Kⁿ, segunda parte](../course-docs/Aula%2023%20-%20Subespac%CC%A7os%20de%20Kn.pdf)** (09/11/2026). [diap. 14](../course-docs/Aula%2023%20-%20Subespac%CC%A7os%20de%20Kn.pdf#page=14).
+
+### Contraste académico
+
+- Instituto Superior Técnico, [*Álgebra Linear*](https://fenix.tecnico.ulisboa.pt/downloadFile/563568428979297/ApontamentosInteg.pdf), §§3.8, 3.13 y 3.18. Subespacios, espacios generados y espacios asociados a una matriz.
+- Margalit y Rabinoff, [*Interactive Linear Algebra*, §2.6](https://textbooks.math.gatech.edu/ila/subspaces.html). Subespacios, núcleo y espacio columna.
 
 [^mit-nucleo-izquierdo]: Gilbert Strang, MIT OpenCourseWare, [*The Four Fundamental Subspaces*, sesión 10](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/62a9db9eeab190694d40afe4734068ca_MIT18_06SCF11_Ses1.10sum.pdf), pp. 1–2: definición de núcleo izquierdo y lectura como relación entre filas. El ejemplo usa la matriz del Aula 20.
 

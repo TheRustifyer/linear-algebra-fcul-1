@@ -621,7 +621,7 @@ El conjunto $\mathbb C$ admite tanto escalares complejos como reales. La suma ha
 > \dim_{\mathbb R}\mathbb C=2.
 > $$
 >
-> Análogamente, $\dim_{\mathbb C}\mathbb C^n=n$ y $\dim_{\mathbb R}\mathbb C^n=2n$. Las bases que justifican estas igualdades se estudian en [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/06 Independencia, bases y coordenadas|Independencia, bases y coordenadas]].[^cuerpo]
+> Análogamente, $\dim_{\mathbb C}\mathbb C^n=n$ y $\dim_{\mathbb R}\mathbb C^n=2n$. Las bases que justifican estas igualdades se estudian en [[Física/Grado/1º/Álgebra Lineal y Geometría Analítica/03 Espacios vectoriales/07 Bases, dimensión y coordenadas|Bases, dimensión y coordenadas]].[^cuerpo]
 >
 > Al considerar ambos espacios sobre $\mathbb R$, $\mathbb R^n$ es un [[Matemáticas/Álgebra lineal/Espacios vectoriales/02 Subespacios vectoriales#El criterio de subespacio|subespacio]] de $\mathbb C^n$: contiene el vector cero, y sus sumas y múltiplos reales siguen teniendo todas las componentes reales.
 >
