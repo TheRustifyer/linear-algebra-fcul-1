@@ -1,0 +1,56 @@
+$$
+E_1=
+\left\{
+    ax^3+bx^2+cx+d\in\mathbb{R}_3[x]:
+    \begin{array}{l}
+        2a-5c=0\\
+        b-c+d=0
+    \end{array}
+\right\}.
+$$
+
+\begin{answer}
+
+    From the defining equations,
+
+    $$
+    \begin{cases}
+        2a-5c=0,\\
+        b-c+d=0
+    \end{cases}
+    \iff
+    \begin{cases}
+        a=\dfrac{5}{2}c,\\
+        d=c-b.
+    \end{cases}
+    $$
+
+    Therefore, every polynomial $p(x)\in E_1$
+    has the form
+
+    $$
+    \begin{aligned}
+        p(x)
+        &=\frac{5}{2}cx^3+bx^2+cx+c-b\\
+        &=b(x^2-1)
+        +c\left(\frac{5}{2}x^3+x+1\right).
+    \end{aligned}
+    $$
+
+    Since $b,c$ range freely over $\mathbb{R}$,
+
+    $$
+    E_1=
+    \left\langle
+        x^2-1,\frac{5}{2}x^3+x+1
+    \right\rangle.
+    $$
+
+    Since the span of a system of vectors
+    is a vector subspace,
+
+    $$
+    \boxed{E_1\leq\mathbb{R}_3[x]}
+    $$
+
+\end{answer}
